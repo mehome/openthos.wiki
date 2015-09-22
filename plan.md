@@ -17,7 +17,6 @@
  - 在qemu上进行实验，然后在真机上进行实验
   
 
-  
 2. 将android-x86进行配置修改等内容，并且使其可以与windows通过uefi引导启动
  
  - 理解android-x86 对android的修改，先从kernel开始分析　
