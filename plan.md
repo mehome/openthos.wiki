@@ -1,8 +1,8 @@
 最终实现目标：
 ==========
 1. Android可以在基于Intel Skylake架构的桌面CPU＋intel h110/h170主板上正常运行
-2. Android/windows双系统启动
-3. Android-x86提供windows系统恢复功能
+1. Android/windows双系统启动
+1. Android-x86提供windows系统恢复功能
 
 初步安排：
 ==========
