@@ -6,7 +6,7 @@
 
 初步安排：
 ==========
- 1. 将windows+linux通过uefi的形式可以正常双系统启动
+ 1.将windows+linux通过uefi的形式可以正常双系统启动
  
  - 了解uefi引导启动的相关设置配置需要
  
@@ -17,7 +17,7 @@
  - 在qemu上进行实验，然后在真机上进行实验
   
 
- 2. 将android-x86进行配置修改等内容，并且使其可以与windows通过uefi引导启动
+ 2.将android-x86进行配置修改等内容，并且使其可以与windows通过uefi引导启动
  
  - 理解android-x86 对android的修改，先从kernel开始分析　
  
@@ -27,7 +27,7 @@
  
  - 完成相关数据共享区等的分配实现
 
- 3. recovery app对恢复功能的实现（android-x86中）
+ 3.recovery app对恢复功能的实现（android-x86中）
  
  - 使用wimlib来实现系统还原的主要功能，同时recovery　app要实现从OEM网站（URL可配置）下载系统wim文件并展开的功能
  
