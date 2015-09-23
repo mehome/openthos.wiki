@@ -9,6 +9,7 @@
  1.将windows+linux通过uefi的形式可以正常双系统启动
  
  - 了解uefi引导启动的相关设置配置需要
+   
    - 找一个已经编译好的efi的镜像（暂时不需自己从源码编译）
 　    - 可以参考的开源的efi的网络列表？
    - 用qemu运行， qemu [-kvm-enable] -bios=编译好的efi的镜像 ....
