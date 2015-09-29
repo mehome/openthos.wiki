@@ -48,11 +48,7 @@ Unbuntu15.04的发行版ISO，已经支持UEFI模式安装了，所以，我们�
 
 #####3.2 4.4-r3UFI安装
 
-根据Android-x86官网提供的镜像下载列表我们可以找到支持UEFI安装方式的android-4.4-r3.img版本镜像。该镜像为DD镜像，在Windows使用UltraISO是无法烧制DD镜像的。
-
-在此我使用的是一款名为rufus（https://rufus.akeo.ie/）的镜像制作软件。该软件会根据所选镜像文件的内容进行不同的烧制方式，能够很简单的制作DD镜像。镜像制作完毕后
-
-无需修改启动方式，在UEFI模式下即可进行安装。
+根据Android-x86官网提供的镜像下载列表我们可以找到支持UEFI安装方式的android-4.4-r3.img版本镜像。该镜像为DD镜像，在Windows使用UltraISO是无法烧制DD镜像的。在此我使用的是一款名为rufus（https://rufus.akeo.ie/）的镜像制作软件。该软件会根据所选镜像文件的内容进行不同的烧制方式，能够很简单的制作DD镜像。镜像制作完毕后无需修改启动方式，在UEFI模式下即可进行安装。
 
 
 
