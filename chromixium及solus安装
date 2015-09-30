@@ -40,4 +40,4 @@ sudo pisi it -c system.devel
 curl http://vps.maxsoft.ro/solus/getlibpng12.sh | sudo bash
 安装完成后需要到http://wps-community.rog/downloads页面下载Linux绿色版（扩展名为tar.xz的版本）。
 下载好后解压到任意目录之后，即可通过使用终端运行wps目录下的et，wpp，wps分别进入wps表格，wps幻灯片和wps文档并进行使用。
-对于字体缺失的情况通过终端执行install_fonts即可安装所需字体。
+对于字体缺失的情况通过终端执行install_fonts即可安装所需字体。另外由于一些授权原因，有很多符号字体wps没有提供给Linux版本。反复遇到遇到符号字体缺失提示忽略即可
