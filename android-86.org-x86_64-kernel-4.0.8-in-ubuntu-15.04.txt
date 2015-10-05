@@ -32,3 +32,10 @@ make menuconfig
 qemu-system-x86_64 -kernel arch/x86_64/boot/bzImage -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio
 
 可以看到输出了，但在启动init　ramdisk时出错
+
+＃ add ramdisk
+在kernel目录下执行
+mkinitramfs -o initrd.img
+qemu-system-x86_64 -kernel arch/x86_64/boot/bzImage -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio -initrd initrd.img -serial stdio
+
+这样就可以进入shell了。
