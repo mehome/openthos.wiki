@@ -48,6 +48,9 @@ make iso_img -jX
 
 -生成ISO
 
+安装 squashfs-tools可以减少iso size
+sudo apt-get install squashfs-tools
+
 我一共进行了三次ISO的编译最初一次使用了编译好的kernel并使用prebuilt命令对kernel进行指定并编译。生成的ISO无法进入live系统，也无法进行安装。初步判断是kernel的问题。
 
 第二次编译使用了android-x86_usr版本作为编译目标，生成的ISO镜像可以进入系统和进行安装。但不管是live系统还是安装好的系统均在进入系统后即呈现无响应状态，任何按键均无反应。初步判断为编译目标选择上出了问题。
