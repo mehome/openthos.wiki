@@ -39,3 +39,8 @@ mkinitramfs -o initrd.img
 qemu-system-x86_64 -kernel arch/x86_64/boot/bzImage -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio -initrd initrd.img -serial stdio
 
 这样就可以进入shell了。
+
+在android-x86中编译某模块，且显示详细编译信息的方法,比如kernel
+
+cd android-repo
+mm kernel showcommands -j4
