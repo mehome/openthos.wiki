@@ -1,9 +1,9 @@
-##镜像定制
+## 镜像定制
 
 对镜像的定制主要是对install.img文件和system.sfs文件的定制。在Windows下获取这两个文件的方法是通过7zip或UltraIso等软件打开编译好的img镜像并提取，linux下可以通过mount编译好的img镜像来提取，下面分别介绍对这两文件的定制方法。
 （*本文中有一部分内容涉及源码中的bootable/newinstaller/Android.mk文件，不明之处可以看之前我写过的对该文件的初步分析）
 
--system文件定制
+#### system文件定制
 
 --1.system.sfs文件修改方法
 
@@ -77,7 +77,7 @@ sfs文件系统的全名为squashfs，为了解压该文件我们需要安装对
 
 
 
--install文件定制
+#### install文件定制
 
 --1.install文件的修改方法
 
