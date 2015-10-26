@@ -9,7 +9,6 @@ import android.annotation.SuppressLint;
 import android.app.Fragment;
 import android.os.AsyncTask;
 import android.os.Bundle;
-import android.os.Environment;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -17,6 +16,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ProgressBar;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
@@ -34,9 +34,11 @@ public class ConfigTab extends Fragment {
     private EditText command;
     private EditText sourcefile;
     private EditText wimfile;
+    private EditText url;
     private TextView jindu;
     private File file;
     private ProgressBar cmd_progress;
+    private Button save;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
@@ -47,6 +49,8 @@ public class ConfigTab extends Fragment {
         wimfile = (EditText) view.findViewById(R.id.wimfile);
         jindu = (TextView) view.findViewById(R.id.jindu);
         cmd_progress = (ProgressBar) view.findViewById(R.id.cmd_progress);
+        save = (Button) getActivity().findViewById(R.id.save);
+        url = (EditText) view.findViewById(R.id.url);
         View.OnClickListener createlistener = new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -55,7 +59,15 @@ public class ConfigTab extends Fragment {
                 mt.execute(cmd);
             }
         };
+        View.OnClickListener savelistener = new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                saveConfig(file);
+                Toast.makeText(getActivity(), "保存成功", Toast.LENGTH_LONG).show();
+            }
+        };
         create.setOnClickListener(createlistener);
+        save.setOnClickListener(savelistener);
         setConfig();
         //读取或创建配置文件
 
@@ -151,7 +163,7 @@ public class ConfigTab extends Fragment {
         }
     }
     private void setConfig() {
-        String configname = Environment.getRootDirectory().getAbsolutePath() + File.separator + "recovery.config";
+        String configname = "/storage/emulated/legacy/tsing_recovery/recovery.config";
         file = new File(configname);
         if (file.exists()) {
             getConfig(file);
@@ -163,10 +175,11 @@ public class ConfigTab extends Fragment {
         FileWriter fw;
         BufferedWriter bw;
         try {
-            StringBuffer config = new StringBuffer("配置文件" + "\n");
+            StringBuffer config = new StringBuffer("");
             config.append(sourcefile.getText().toString() + "\n");
             config.append(wimfile.getText().toString() + "\n");
-            fw = new FileWriter(file, true);//
+            config.append(url.getText().toString());
+            fw = new FileWriter(file);//
             // 创建FileWriter对象，用来写入字符流
             bw = new BufferedWriter(fw); // 将缓冲对文件的输出
             //String myreadline = datetime + "[]" + str;
@@ -198,6 +211,7 @@ public class ConfigTab extends Fragment {
             String[] x = temp.toString().split("\n");
             sourcefile.setText(x[0]);
             wimfile.setText(x[1]);
+            url.setText(x[2]);
             br.close();
             fr.close();
 

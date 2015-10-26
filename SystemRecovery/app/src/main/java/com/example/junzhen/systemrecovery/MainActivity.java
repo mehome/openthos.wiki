@@ -74,6 +74,7 @@ public class MainActivity extends Activity implements OnClickListener {
     private LinearLayout chooselayout;
     private TextView wancheng;
 
+
     private updateUIThread mUpdateUIThread = null;
     /*private String url = "http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.2/release/ubuntukylin-14.04.2-desktop-amd64.iso";*/
     private String url = "http://dl.sj.91.com/business/91soft/91assistant_Andphone101.apk";
@@ -228,7 +229,6 @@ public class MainActivity extends Activity implements OnClickListener {
         cancle_bt = (Button) view.findViewById(R.id.cancelimage);
         chooseimageid = (EditText) view.findViewById(R.id.chooseimageid);
         wiminfo = (TextView) view.findViewById(R.id.wiminfo);
-        //Toast.makeText(getApplication(),Environment.getRootDirectory().getAbsolutePath() + File.separator + "test/windows.wim",Toast.LENGTH_LONG).show();
         String path = "/storage/emulated/legacy/tsing_recovery/windows.wim";
         if (fileIsExists(path)) {
             str = exec("wimlib-imagex-32 info "+path + "\n");
