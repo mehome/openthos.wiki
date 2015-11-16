@@ -126,7 +126,7 @@ make ARCH=x86_64 CC="${CROSS_COMPILE}gcc -mno-android" bzImage  -j16
 
 第二种编译方法的运行
 //设置　android-sdk的执行路径，这样才能用位于ools/emulator tools/monitor  platform-tools/adb
-more chysetupenv-android-sdk.sh
+$more chysetupenv-android-sdk.sh  //chysetupenv-android-sdk.s文件内容如下
 export PATH=$PATH:/media/chyyuu/opt2/Android/Sdk/tools:/media/chyyuu/opt2/tools/android-studio/bin:/media/chyyuu/opt2/Android/Sdk/platform-tools
 
 //option 可以通过tools/monitor 来创建一个avd for x86-64 virtual machine
