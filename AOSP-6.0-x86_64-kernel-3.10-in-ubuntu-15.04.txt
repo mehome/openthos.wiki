@@ -124,10 +124,34 @@ export CROSS_COMPILE=$AOSP_TREE/prebuilts/gcc/linux-x86/x86/x86_64-linux-android
 make ARCH=x86_64 x86_64_emu_defconfig
 make ARCH=x86_64 CC="${CROSS_COMPILE}gcc -mno-android" bzImage  -j16
 
+$ more ustc-aosp-build-kernel.sh
+----------------------------------
+export AOSP_TREE=/media/chyyuu/opt2/ustc-aosp
+export CROSS_COMPILE=$AOSP_TREE/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9/bin/x86_64-linux-android-
+make mrproper
+make ARCH=x86_64 O=../build-ustc-goldfish-kernel x86_64_emu_defconfig
+cd ../build-ustc-goldfish-kernel
+make ARCH=x86_64 CC="${CROSS_COMPILE}gcc -mno-android" bzImage  -j16
+
+$ more tuna-aosp-build-kernel.sh
+----------------------------------
+export AOSP_TREE=/media/chyyuu/opt2/tuna-aosp
+export CROSS_COMPILE=$AOSP_TREE/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9/bin/x86_64-linux-android-
+make mrproper
+make ARCH=x86_64 O=../build-tuna-goldfish-kernel x86_64_emu_defconfig
+cd ../build-tuna-goldfish-kernel
+make ARCH=x86_64 CC="${CROSS_COMPILE}gcc -mno-android" bzImage  -j16
+
+
+
 第二种编译方法的运行
 //设置　android-sdk的执行路径，这样才能用位于ools/emulator tools/monitor  platform-tools/adb
 $more chysetupenv-android-sdk.sh  //chysetupenv-android-sdk.s文件内容如下
 export PATH=$PATH:/media/chyyuu/opt2/Android/Sdk/tools:/media/chyyuu/opt2/tools/android-studio/bin:/media/chyyuu/opt2/Android/Sdk/platform-tools
+
+
+
+
 
 //option 可以通过tools/monitor 来创建一个avd for x86-64 virtual machine
 
@@ -146,6 +170,13 @@ emulator: UpdateChecker: skipped version check
 第二种运行方法　（用AOSP的emulator）
 
 emulator -avd chy4 -kernel kernel-related/goldfish/arch/x86_64/boot/bzImage -show-kernel -system android-repo/out/target/product/generic/system.img -sysdir android-repo/out/target/product/generic -ramdisk android-repo/out/target/product/generic/ramdisk.img -data android-repo/out/target/product/generic/userdata.img 
+
+
+更完整的路径　都在/opt2/中
+emulator -avd chy4 -kernel /media/chyyuu/opt2/kernel-src/build-ustc-goldfish-kernel/arch/x86_64/boot/bzImage -show-kernel -system /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/system.img -sysdir /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ -ramdisk /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ramdisk.img -data /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/userdata.img 
+
+
+emulator -avd chy4 -kernel /media/chyyuu/opt2/kernel-src/build-tuna-goldfish-kernel/arch/x86_64/boot/bzImage -show-kernel -system /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/system.img -sysdir /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ -ramdisk /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ramdisk.img -data /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/userdata.img 
 
 [    0.267224] Failed to execute /init
 [    0.267247] Kernel panic - not syncing: No init found.  Try passing init= option to kernel. See Linux Documentation/init.txt for guidance.
