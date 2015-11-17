@@ -1,3 +1,20 @@
+repo
+==========
+查看可切换的分支
+=============
+cd .repo/manifests
+git branch -a | cut -d / -f 3
+
+
+以 gingerbread-release 分支为例
+repo init -b gingerbread-release 
+repo sync (not needed if your local copy is up to date)
+repo start gingerbread-release --all 
+查看当前的分支
+repo branches
+
+
+
 Showing and Following Renames or Copies
 ========================================
 git log --name-status -M   即　--find-renames[=n] (-M[n])
