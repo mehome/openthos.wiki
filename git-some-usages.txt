@@ -1,0 +1,34 @@
+Showing and Following Renames or Copies
+========================================
+git log --name-status -M   即　--find-renames[=n] (-M[n])
+git log --follow  bar :: o have Git follow a file past a rename, only works when you give a single file to follow
+git log --find-copies[=n] (-C[n]) :: does the same for detecting copies
+  -CC (or --find-copies-harder) will consider all files in a commit as potential 
+  sources of copying, while plain -C considers only files that changed in that commit.
+
+Searching for Changes: The “pickaxe”
+====================================
+git log -S string  :: lists commits that changed the number of occurrences of string in at least one file
+git log -G pattern  :: does the same with a regular expression.
+ADD --name-status, Git shows only those files that triggered the listing
+ADD --pickaxe-all, then Git shows all files touched by the listed commits.
+
+Showing Diffs
+=============
+git log -p ::shows the “patch” or “diff” associated with each commit
+-m ::Shows each pairwise diff between the merge and its parents.
+-c  ::Shows the differences with all parents simultaneously in a merged format
+--cc :: Implies -c and further simplifies the diff by showing only conflicts
+
+Comparing Branches
+==================
+git log --cherry-pick  :: takes this into account by omitting commits that have identical diffs.
+git log master...other    得到 E,D,C, 3,2,1
+git log --cherry-pick master...other 得到 E,C,3,1
+$ git log --cherry-mark --left-right master...other
+< e5feb479 E
+< 070e87e5 D
+= 9b0e3dc5 C
+> 6f70a016 3
+= 0badfe94 2
+> 15f47204 1
