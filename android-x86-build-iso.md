@@ -59,3 +59,88 @@ sudo apt-get install syslinux-utils
 第二次编译使用了android-x86_usr版本作为编译目标，生成的ISO镜像可以进入系统和进行安装。但不管是live系统还是安装好的系统均在进入系统后即呈现无响应状态，任何按键均无反应。初步判断为编译目标选择上出了问题。
 
 第三次在对编译系统进行彻底初始化（在主目录使用make clean，在kernel目录使用make mrproper）后通过一次make完成对系统和kernel的编译并以android-x86_eng为目标生成iso。这次生成的iso在安装和live系统上都没有问题，安装完成的系统除去部分部件无法驱动大多数功能都能够实现，今后会对make成功和失败的原因中再作探讨。
+
+
+
+## 在ubuntu 15.04 x86-64上实验 android-x86-5.1.1+kernel-4.0.9（陈渝）
+源码是从sf上取得
+--------------------
+mkdir android-repo
+cd android-repo
+repo init -u git://gitscm.sf.net/gitroot/android-x86/manifest -b lollipop-x86
+repo sync
+
+开始配置
+--------------------
+自己的配置
+cd ..
+. ./chysetenv.sh
+
+export PATH=/backup/android-related/git-repo:$PATH
+export USE_CCACHE=1
+export CCACHE_DIR=/backup/android-related/ccache
+/backup/android-related/android-repo/prebuilts/misc/linux-x86/ccache/ccache -M 30G
+
+export ANDROID_PRODUCT_OUT=/backup/android-related/android-repo/out/target/product/generic
+export EMULATOR_X86=/backup/android-related/android-repo/prebuilts/android-emulator/linux-x86_64
+ANDROID_PRODUCT_OUT_BIN=/backup/android-related/android-repo/out/host/linux-x86/bin
+export PATH=$PATH:$ANDROID_PRODUCT_OUT_BIN:$ANDROID_PRODUCT_OUT:$EMULATOR_X86
+
+这是为之前AOSP准备的，现在部分内容其实没用，比如EMULATOR_X86，也许就前面4行有用
+
+开始编译了
+--------------------
+cd android-repo
+source build/envsetup.sh
+lunch android-x86-eng #选择10 x86-32 系统
+make -j16 iso_img
+
+就完成了！ 可以直接用virtualbox使用生成的img，在不安装模式下是可以基本正常工作的。
+
+定制内核
+---------------------
+make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 android-x86_defconfig #选择缺省android-x86配置
+make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 menuconfig #可以自己做些定制
+make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 -j16  #编译成功内核
+
+注意：
+DO NOT make in kernel/ directly. If you do so, try
+$ make -C kernel distclean
+$ rm -rf $OUT/obj/kernel 
+
+
+生成的iso的grub.cfg（真实名字是isolinux.cfg）的内容
+-----------------------
+default vesamenu.c32
+timeout 600
+
+menu background android-x86.png
+menu title Android-x86 Live & Installation CD 5.1-rc1
+menu color border 0 #ffffffff #00000000
+menu color sel 7 #ffffff00 #ff000000
+menu color title 0 #ffffffff #00000000
+menu color tabmsg 0 #ffffffff #00000000
+menu color unsel 0 #ffffffff #00000000
+menu color hotsel 0 #ffffff00 #ff000000
+menu color hotkey 7 #ffffff00 #00000000
+
+label livem
+	menu label Live CD - ^Run Android-x86 without installation
+	kernel /kernel
+	append initrd=/initrd.img root=/dev/ram0 androidboot.hardware=android_x86 quiet SRC= DATA=
+
+label vesa
+	menu label Live CD - ^VESA mode
+	kernel /kernel
+	append initrd=/initrd.img root=/dev/ram0 androidboot.hardware=android_x86 quiet nomodeset vga=788 SRC= DATA=
+
+label debug
+	menu label Live CD - ^Debug mode
+	kernel /kernel
+	append initrd=/initrd.img root=/dev/ram0 androidboot.hardware=android_x86 vga=788 DEBUG=2 SRC= DATA=
+
+label install
+	menu label Installation - ^Install Android-x86 to harddisk
+	kernel /kernel
+	append initrd=/initrd.img root=/dev/ram0 androidboot.hardware=android_x86 INSTALL=1 DEBUG=
+
