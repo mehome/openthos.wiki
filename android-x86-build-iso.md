@@ -100,6 +100,7 @@ make -j16 iso_img
 定制内核
 ---------------------
 make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 android-x86_defconfig #选择缺省android-x86配置
+make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 android-x86_defconfig
 make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 menuconfig #可以自己做些定制
 make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 -j16  #编译成功内核
 
@@ -107,6 +108,26 @@ make -C kernel O=/backup/android-related/android-repo/out/obj2 ARCH=x86 -j16  #�
 DO NOT make in kernel/ directly. If you do so, try
 $ make -C kernel distclean
 $ rm -rf $OUT/obj/kernel 
+
+
+用qemu-system-i386测试
+----------------------
+1 qemu-system-i386 -m 2G -cdrom /backup/android-related/android-repo/out/target/product/x86/android_x86.iso -serial stdio >/backup/temp/logq
+
+
+2 qemu-system-i386 -kernel kernel -cdrom android_x86.iso  -append "initrd=/initrd.img root=/dev/ram0  console=ttyS0 androidboot.hardware=android_x86 DEBUG=2 SRC= DATA=" -no-reboot  -serial stdio
+kernel是编译出来的内核
+
+
+3 qemu-system-i386 -kernel kernel -cdrom android_x86.iso -initrd  /home/chyyuu/develop/xly_qemu_debug_linux/rootfs_32.img.gz -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -no-reboot  -serial stdio
+
+对kernel-4.3的测试，在qemu中，没有看到QEMU-CDROM, 所以没法找到cdrom, 之后参考
+https://wiki.gentoo.org/wiki/CDROM
+https://bbs.archlinux.org/viewtopic.php?id=99127
+https://www.suse.com/documentation/sles-12/book_virt/data/cha_qemu_running_devices.html
+
+增加了config中的选项，具体可以参考4.3的android-x86_defconfig.chy1和chy2的区别。
+然后，就可以识别到QEMU CDROM了，就可以采用1的方式到shell了！
 
 
 生成的iso的grub.cfg（真实名字是isolinux.cfg）的内容
