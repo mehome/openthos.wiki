@@ -123,6 +123,33 @@ Cupcake	1.5	API level 3, NDK 1
 (no code name)	1.0	API level 1
 ```
 
+
+## android-x86 分支
+ls -la android-x86-repo/.repo/manifests.git/refs/remotes/origin/
+
+android-5.1.1_r19
+android-5.1.1_r20
+android-5.1.1_r22
+android-5.1.1_r23
+android-5.1.1_r24
+android-6.0.0_r1
+android-cts-5.1_r3
+android-cts-6.0_r1
+cupcake-x86
+donut-x86
+eclair-x86
+froyo-x86
+gingerbread-x86
+honeycomb-x86
+ics-x86
+jb-x86
+kitkat-x86
+lollipop-x86
+marshmallow-cts-dev
+marshmallow-dev
+marshmallow-x86
+
+
 ### Source Code Tags and Builds
 ```
 uild	Branch	Version	Supported devices
