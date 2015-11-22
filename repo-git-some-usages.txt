@@ -1,5 +1,16 @@
 repo
 ==========
+Android使用Git作为代码管理工具，开发了Gerrit进行代码审核以便更好的对代码进行集中式管理，还开发了Repo命令行工具，对Git部分命令封装，将百多个Git库有效的进行组织。要想克隆和管理这百多个Git库，还真不是一件简单的事情。
+
+如果了解了Repo的实现，参考《Using Repo and Git》 http://source.android.com/source/git-repo.html , 建立一个本地的 android 版本库镜像还是
+不难的：
+    下载 repo bootstrap 脚本
+    $ curl http://android.git.kernel.org/repo >~/bin/repo
+    $ chmod a+x ~/bin/repo
+    $ export PATH=$PATH:~/bin
+
+提供--mirror参数调用repo init，建立 git 版本库克隆
+
 查看可切换的分支
 =============
 cd .repo/manifests
@@ -14,6 +25,90 @@ repo start gingerbread-release --all
 repo branches
 
 
+
+1.    下载 repo 的地址: http://android.git.kernel.org/repo ，可以用 wget http://android.git.kernel.org/repo 或者 curl http://android.git.kernel.org/repo>~/bin/repo  来下载 repo , 
+
+Repo脚本授权：chmod a+x ~/bin/repo 
+2.    用repo sync 在抓去 android source code 的时候，会经常出现一些错误导致 repo sync 中断，每次都要手动开始。可以用如下的命令，来自动重复：   $?=1;   while [$? -ne 0 ] ; do  repo sync ; done
+
+一下脚本借鉴别人，用个脚本更爽 
+
+reposync.sh
+#!/bin/bash  
+echo "======start repo sync======"  
+repo sync  
+while [ $? == 1 ]; do  
+echo "======sync failed, re-sync again======"  
+sleep 3  
+repo sync  
+done
+3.     repo help [ command ] , 显示command 的详细的帮助信息内容
+
+4.    repo init -u URL ,  在当前目录安装 repository ，会在当前目录创建一个目录 ".repo"  -u 参数指定一个URL，从这个URL 中取得repository 的 manifest 文件。   repo init -u git://android.git.kernel.org/platform/manifest.git
+
+              可以用 -m 参数来选择 repository 中的某一个特定的 manifest 文件，如果不具体指定，那么表示为默认的 namifest 文件 (default.xml)    repoinit -u git://android.git.kernel.org/platform/manifest.git -m dalvik-plus.xml
+
+             可以用 -b 参数来指定某个manifest 分支。
+
+              repo init -ugit://android.git.kernel.org/platform/manifest.git -b release-1.0
+
+             可以用命令: repo help init 来获取 repo init 的其他用法
+
+       4. repo sync [project-list]
+
+           下载最新本地工作文件，更新成功，这本地文件和repository 中的代码是一样的。可以指定需要更新的project ，如果不指定任何参数，会同步整个所有的项目。
+
+          如果是第一次运行 repo sync ，则这个命令相当于 git clone ，会把 repository 中的所有内容都拷贝到本地。如果不是第一次运行 repo sync ，则相当于 git remote update ;  git rebaseorigin/branch .  repo sync 会更新 .repo 下面的文件。如果在merge 的过程中出现冲突，这需要手动运行  git  rebase --continue
+
+     5. repo update[ project-list ]
+
+     上传修改的代码，如果你本地的代码有所修改，那么在运行 repo sync 的时候，会提示你上传修改的代码，所有修改的代码分支会上传到 Gerrit (基于web 的代码review 系统), Gerrit 受到上传的代码，会转换为一个个变更，从而可以让人们来review 修改的代码。
+
+      6. repo diff [ project-list ]
+
+       显示提交的代码和当前工作目录代码之间的差异。
+
+      7. repo download  target revision
+
+       下载特定的修改版本到本地，例如:  repo downloadpltform/frameworks/base 1241 下载修改版本为 1241 的代码
+
+      8. repo start newbranchname
+
+       创建新的branch分支。 "." 代表当前工作的branch 分支。
+
+      9.  repo prune [project list]
+
+       删除已经merge 的 project
+
+     10. repo foreach [ project-lists] -c command
+
+      对每一个 project 运行 command 命令
+
+     11. repo status
+
+      显示 project 的状态
+      
+
+最近在使用Android的repo和git的过程中遇到了很多莫名奇妙的问题，现在记录一下，便于自己以后的查用。
+
+1.repo sync中遇到error:......checkout ....接一串hashnumber
+
+解决方法：进到它说提示的目录中，用git status显示文件，将修改过的文件删除掉，再重新repo sync
+
+2.repo sync中遇到：contains uncommitted changes
+
+解决方法：进到它说提示的目录中，使用git reset --hard命令
+
+3. 怎么对repo下的所有project执行git命令
+
+解决方法：repo forall -c git checkout -b    //该条命令会对repo下的project执行切换branch的命令
+
+4. 怎么切换到你想要的branch
+
+解决方法：git checkout branchName，比如 git checkout testBranch
+
+git
+=============
 
 Showing and Following Renames or Copies
 ========================================
