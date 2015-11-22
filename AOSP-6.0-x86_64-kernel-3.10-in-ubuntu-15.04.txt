@@ -244,7 +244,7 @@ The java_version is supposed to extract "1.7.0_79" using grep. The caret at the 
 The grep works accidentally when the "java version" happens to be on the first line. This is probably why "unset _JAVA_OPTIONS" was added in java_version_str, because it was causing similar problems.
 
 The simplest solution is to follow the current band-aid solution by adding "unset JAVA_TOOL_OPTIONS" to java_version_str:
-
+in LINE 139,140
 java_version_str := $(shell unset _JAVA_OPTIONS && unset JAVA_TOOL_OPTIONS && java -version 2>&1)
 javac_version_str := $(shell unset _JAVA_OPTIONS && unset JAVA_TOOL_OPTIONS && javac -version 2>&1)
 
