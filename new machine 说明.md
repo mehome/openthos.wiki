@@ -12,6 +12,16 @@
 
 源码路径：~/android-related/android-source/
 
+编译命令：
+
+. /build/envsetup.sh
+
+lunch
+
+选择android-x86 or android-x86-64
+
+make -j16 efi_img
+
 镜像.img生成后，做启动u盘，直接插入u盘
 
 umount /dev/sdb1(u盘的)
