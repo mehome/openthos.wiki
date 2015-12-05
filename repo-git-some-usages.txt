@@ -28,6 +28,10 @@ repo branches
 
 1.    下载 repo 的地址: http://android.git.kernel.org/repo ，可以用 wget http://android.git.kernel.org/repo 或者 curl http://android.git.kernel.org/repo>~/bin/repo  来下载 repo , 
 
+由于官网被墙，目前可以使用的repo脚本下载方法如下（两者选一）：
+$ git clone git://git.omapzoom.org/git-repo.git
+$ git clone git://aosp.tuna.tsinghua.edu.cn/android/git-repo.git/ 
+
 Repo脚本授权：chmod a+x ~/bin/repo 
 2.    用repo sync 在抓去 android source code 的时候，会经常出现一些错误导致 repo sync 中断，每次都要手动开始。可以用如下的命令，来自动重复：   $?=1;   while [$? -ne 0 ] ; do  repo sync ; done
 

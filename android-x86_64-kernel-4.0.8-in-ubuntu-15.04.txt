@@ -40,6 +40,16 @@ qemu-system-x86_64 -kernel arch/x86_64/boot/bzImage -append "root=/dev/ram rdini
 
 这样就可以进入shell了。
 
+hwz method
+==============
+ I was trying to run Android_x86 4.4 rc-3 images with qemu-kvm. However, I always get black screen using "-vga std" option. If I change the "-vga" option to "cirrus" or "spice", everything works fine. I tried both Qemu 2.3 and 2.4, neither of them works. I have a project base on Qemu "-vga std" driver, I need to manage "-vga std" to work. What can I do to resolve the problem? 
+ 
+qemu-kvm -sdl -m 2048 -vga std -soundhw ac97 -net nic,model=e1000 -net user \ 
+        -hda $HOME/qemu/android.img \ 
+        -boot menu=on \ 
+        -cdrom android_x86.iso 
+        
+
 在android-x86中编译某模块，且显示详细编译信息的方法,比如kernel
 
 cd android-repo
