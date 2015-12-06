@@ -1,4 +1,6 @@
 ## 20151205
+compile android-x86-64
+
 cd /media/chyyuu/dand
 . ./dandchysetenv.sh
 cd android-x86
@@ -70,7 +72,19 @@ LOCAL_MODULE_TAGS := tests
 
 include $(BUILD_NATIVE_TEST)
 
+## 20151206
+compile android-x86-64-eng
 
+package app/Settings 编译出错
 
+修改文件 packages/apps/Settings/src/com/android/settings/DeviceInfoSettings.java
 
+L169
+string patch = Build.VERSION.SECURITY_PATCH;
+改为
+string patch = KEY_SECURITY_PATCH;
+
+即可
+
+忘了最后是 make iso_img OR efi_img -j16, 而用了 make -j16 导致出现 system.img过大的错误。
 
