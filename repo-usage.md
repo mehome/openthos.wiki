@@ -152,7 +152,7 @@ marshmallow-x86
 
 ### Source Code Tags and Builds
 ```
-uild	Branch	Version	Supported devices
+uild	Branch	Version	Supported devices   
 MRA58K	android-6.0.0_r1	Marshmallow	Nexus 5, Nexus 6, Nexus 7 (flo/deb), Nexus 9 (volantis/volantisg), Nexus Player
 LMY48W	android-5.1.1_r24	Lollipop	Nexus 6
 LVY48H	android-5.1.1_r23	Lollipop	Nexus 6 (For Project Fi ONLY)

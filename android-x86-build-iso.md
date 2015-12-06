@@ -165,3 +165,21 @@ label install
 	kernel /kernel
 	append initrd=/initrd.img root=/dev/ram0 androidboot.hardware=android_x86 INSTALL=1 DEBUG=
 
+
+用qemu-system-x86_64测试
+========================
+UEFI 模式
+--------
+qemu-system-x86_64 -enable-kvm -m 4G -bios OVMF.fd -hdb android_x86_64.img -vga std -serial stdio
+
+BIOS 模式
+--------
+qemu-system-x86_64 -enable-kvm -m 4G -cdrom android_x86_64.iso -vga std -serial stdio
+
+
+VESA mode
+qemu-system-x86_64 -enable-kvm -m 4G -bios OVMF.fd -hdb android_x86_64.img -vga std -serial stdio
+kernel 参数 
+  nomodeset vga=788   即800x600:16bpp
+  console=ttyS0  用串口交互
+
