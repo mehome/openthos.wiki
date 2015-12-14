@@ -3,14 +3,40 @@
 ## 2016年1月需要完成的工作
 ### 基本内容
  1. 稳定运行的remix的稳定版android+可在skylake CPU/主板上稳定运行的kernel，都是x86-64版本 
- 2. 在1.的基础上的部分常用办公软件
+ 2. 在1.的基础上的部分常用办公，生活，游戏软件
+   - 办公生活类
      - ms office
      - wps
      - skype
      - QQ
      - 微信
-     - 文件管理器
+     - ES文件管理器
+     - 今日头条
+     - 豌豆荚
+     - 优酷视频
+     - QQ音乐
+     - 搜狗输入法
+     - QQ浏览器
+     - chrome浏览器
+     - 美图秀秀
+     - 百度云
+     - seafile
      - remix上能可靠运行的软件
+     
+   - 游戏类
+     
+     - 开心消消乐
+
+     - 植物大战僵尸
+     - 地铁跑酷
+     - 水果忍者
+     
+   - benchmark类
+     - 安兔兔
+     
+   - 定制类
+     - recovery windows
+     
   3. 在1.的基础上的特定软件
      - 系统恢复（可在android上恢复windows系统）
 ### 进展情况
@@ -26,7 +52,8 @@
  - 同方版本, 基于remix的稳定版android+可在skylake CPU/主板上稳定运行的kernel
  - openthos, 2015年12月1日前，fork android 5.1，kernel是x86-64版本,android x86-32版本
  - openthos, 2016年1月31日前，fork android 5.1，都是x86-64版本
- - openthos, 2016年1月31日后，fork android 6，都是x86-64版本 
+ - openthos, 2016年1月31日后，fork android 6，都是x86-64版本
+  
 ### 备注
  - 目前的kernel还无法支持android在skylake cpu上正常运行
  - 在2016年6月前，同方版本，将基于remix的稳定版android+可在skylake CPU/主板上稳定运行的kernel(预计linux kernel 4.4), 都是x86-64版本
