@@ -6,7 +6,7 @@ Tips on using wiki.
 
 2. It's a good practice to always make the newly created pages accessable from the home page, then we always have a categorized documents collections. e.g.,
 
-* [[android x86 build iso |android x86 build iso]] \\
+* [[android x86 build iso |android x86 build iso]] \br
 *[[android x86 install guide | android x86 install guide]]
 [[ android x86 iso custom | android x86 install guide]]
 [[ android x86_iso_img_make | android x86 install guide]]
