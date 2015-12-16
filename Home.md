@@ -2,6 +2,8 @@ Welcome to the openthos-wiki wiki!
 
 Tips on using wiki.
 
+
+***
 1. The best way to learn the use of wiki, is copy an example and to modify it to satisfying your purpose.
 
 2. It's a good practice to always make the newly created pages accessable from the home page, then we always have a categorized documents collections. e.g.,
