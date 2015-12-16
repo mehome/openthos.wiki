@@ -38,11 +38,14 @@ make iso_img -jX
 
 1. 编译 drivers/gpio/gpio-valleyview2.c　出错
 解决方法：
+```c
 #include <gpiolib.h>
+```
 修改为
+```c
 //#include <gpiolib.h>
 #include "gpiolib.h"
-
+```
 2. drivers/net/wireless/brcm80211/brcmfmac/内多个文件的编译错误
 解决方法：错误发生原因在于sdio.h这个文件与其他文件版本不符。其他文件使用的均为Linux4.1.x版本的定义内容，但该文件仍保持Linux4.0.8版本的内容。通过查阅源码，将该文件与Linux4.1版本的文件进行对比，将内容进行修改使之与4.1版本保持一致即可编译通过。
 
