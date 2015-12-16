@@ -27,8 +27,8 @@ Tips on using wiki.
 
 5. Here are some useful resources guide you to use wiki:
 
-[[examples | https://github.com/showcases/projects-with-great-wikis]]
-[[helps | https://help.github.com/articles/about-github-wikis/]]
-[[helps in categories | https://help.github.com/categories/wiki/]]
+* [[examples | https://github.com/showcases/projects-with-great-wikis]]
+* [[helps | https://help.github.com/articles/about-github-wikis/]]
+* [[helps in categories | https://help.github.com/categories/wiki/]]
 
 6. You can not know how to swim without come into water. Now, play and enjoy it.
