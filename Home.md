@@ -6,7 +6,20 @@ Tips on using wiki.
 
 2. It's a good practice to always make the newly created pages accessable from the home page, then we always have a categorized documents collections. e.g.,
 
-[[cts测试|cts测试]]
+*[[android x86 build iso |android x86 build iso]]
+*[[android x86 install guide | android x86 install guide]]
+[[ android x86 iso custom | android x86 install guide]]
+[[ android x86_iso_img_make | android x86 install guide]]
+[[ cts测试 | cts测试]]
+[[ first stage 4months plan | first stage 4months plan]]
+[[ gpt相关简介 | gpt相关简介]]
+[[ new machine 说明 | new machine 说明 ]]
+[[ newideas | newideas ]]
+[[ openthos user requirement | openthos user requirement]]
+[[ plan first year | plan first year ]]
+[[ plan next | plan next ]]
+[[ problems | problems ]]
+[[ repo usage | repo usage ]]
 
 3. Always categorize pages in suitable, to keep them easy to find and well-connected.
 
