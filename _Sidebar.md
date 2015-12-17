@@ -25,8 +25,8 @@
 
 **change log**
 
-* [android-x86-6.0-change-hzw-log]
-* [android-x86-6.0-change-log]
+* [[android-x86-6.0-change-hzw-log]]
+* [[android-x86-6.0-change-log]]
 
 **related**
 * [[gpt相关简介]]
