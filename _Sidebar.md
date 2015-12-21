@@ -8,7 +8,7 @@
 
 **Get start**
 * [Build Environment](http://source.android.com/source/initializing.html)
-* [Downloading the Source|AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04]
+* [Downloading the Source] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
 * Building
  + [[android x86 build iso]]
  + [[android x86 make iso]]
