@@ -5,6 +5,7 @@
  + [[plan first year]]
  + [[plan next]]
  + [[first stage 4months plan]]
+* Progress
 
 **Get start**
 * [Build Environment](http://source.android.com/source/initializing.html)
@@ -18,9 +19,7 @@
  + [[android-x86_iso_img_make]]
 * Test
  + [[cts测试]]
- + [[get-dmesg-logcat-info-android-x86]]
-* Progress
-
+ + [[get-dmesg-logcat-info-android-x86]]  
 
 **Troubleshooting**
 
