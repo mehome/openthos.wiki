@@ -33,6 +33,4 @@
 **related**
 * [[gpt相关简介]]
 * [[docker-ubuntu-14.04-for-aosp-5x]]
-* [[source.android.com]]
-
-
+* [source.android.com](http://source.android.com)
