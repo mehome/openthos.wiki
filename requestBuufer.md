@@ -1,5 +1,6 @@
 #bug
-
+log for msexcel
+`````
 12-14 06:52:24.620  2902  3020 I OpenGLRenderer: Initialized EGL, version 1.4
 12-14 06:52:24.620  2902  3020 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
 12-14 06:52:24.629  2902  3020 D OpenGLRenderer: Enabling debug mode 0
@@ -53,27 +54,27 @@
 12-14 06:52:24.747  2066  3026 W ActivityManager:        at com.android.server.am.NativeCrashListener$NativeCrashReporter.run(NativeCrashListener.java:86)
 12-14 06:52:24.747  1789  1789 E lowmemorykiller: Error opening /proc/2902/oom_score_adj; errno=2
 12-14 06:52:24.748  2066  2276 I ActivityManager: Process com.microsoft.office.excel (pid 2902) has died
-
+`````
 
 #solution
 
-bigandroid@googlegroups.com 代表 就是与众不同 [stormdragon@vip.qq.com]
-[答复] [全部答复] [转发]
-操作
-收件人:
- bigandroid ‎[bigandroid@googlegroups.com]‎ 
-收件箱
-2015年12月18日 2:00
-各位好！
-      这是技德工程师有关本次错误的原因说明。
+bigandroid@googlegroups.com 代表 就是与众不同 [stormdragon@vip.qq.com]  
+[答复] [全部答复] [转发]  
+操作  
+收件人:  
+ bigandroid ‎[bigandroid@googlegroups.com]‎  
+收件箱  
+2015年12月18日 2:00  
+各位好！  
+      这是技德工程师有关本次错误的原因说明。  
 
 
------------------- 原始邮件 ------------------
-发件人: "wuzhen";<wuzhen@jidemail.com>;
-发送时间: 2015年12月17日(星期四) 下午4:43
-收件人: "就是与众不同"<stormdragon@vip.qq.com>;
+------------------ 原始邮件 ------------------  
+发件人: "wuzhen";<wuzhen@jidemail.com>;  
+发送时间: 2015年12月17日(星期四) 下午4:43  
+收件人: "就是与众不同"<stormdragon@vip.qq.com>;  
  
-主题: Re: 回复： 回复： 回复： 有关您说的错误修复方式
+主题: Re: 回复： 回复： 回复： 有关您说的错误修复方式 
 
 
 这个改动我们会提交给android-x86项目。这个问题在4.0的kernel上也存在。问题在于gralloc_drm_handle_t 类型在64位上长度不是40字节而是44字节。所以在ipc的时候data指针的值是错的。kernel 4.4可能改了分配器的行为，使得分配数据在4GB以上了。所以更容易触发这个问题。
