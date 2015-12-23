@@ -21,7 +21,7 @@
  + [[cts测试]]
  + [[get-dmesg-logcat-info-android-x86]]  
 
-**Troubleshooting**
+**[[Troubleshooting]]**
 
 **Skills**
 * [[repo-usage]]
