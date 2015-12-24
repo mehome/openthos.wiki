@@ -1,4 +1,4 @@
-#OPENTHOS--面向大屏幕/桌面的OS 
+#openthos--面向大屏幕/桌面的OS 
 
 ##源起 
 * Linux 桌面系统的主要困难 
@@ -8,7 +8,7 @@
 * Android的兴起，移动平台的垄断到向企业领域的扩张 
 * 主流软硬件开发商向安卓靠拢
 
-##OPENTHOS计划 
+##openthos计划 
 * 基于ANDROID 5.x++的AOSP项目
 * 在x86-64上，基于Android-x86开源项目 
 * 高性能 
