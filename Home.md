@@ -1,35 +1,37 @@
-**Overview**
-* [[Why Openthos?]]
-* Plan
+**概述(Overview)**
+* [openthos的目标](Why Openthos?)
+* 计划(Plan)
  + [[openthos user requirement]]
  + [[plan first year]]
  + [[plan next]]
  + [[first stage 4months plan]]
-* Progress
+* 进度(Progress)
 
-**Get start**
-* [Build Environment](http://source.android.com/source/initializing.html)
-* [Downloading the Source] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
-* Building
+**开始(Get start)**
+* [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
+* [下载源码(Downloading the Source)] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
+* 编译(Building)
  + [[android x86 build iso]]
  + [[android x86 make iso]]
-* Installation
+* 安装(Installation)
  + [[android x86 install guide]]
  + [[android x86 iso custom]]
- + [[android-x86_iso_img_make]]
-* Test
+ + [[android x86_iso_img_make]]
+* 测试(Test)
  + [[cts测试]]
- + [[get-dmesg-logcat-info-android-x86]]  
+ + [[get dmesg logcat info android x86]]  
 
 **[[Troubleshooting]]**
 
-**Skills**
+**[Android代码结构](android source tree)**
+
+**技巧(Skills)**
 * [[repo-usage]]
 * [[repo-git-some-usages]]
 * [[build-kernel-cmds]]
 * [[haldiff-about-two-file]]
 
-**related**
+**相关(Related)**
 * [[gpt相关简介]]
 * [[docker-ubuntu-14.04-for-aosp-5x]]
 * [source.android.com](http://source.android.com)
