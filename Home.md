@@ -26,6 +26,7 @@
 **[Android代码结构](android source tree)**
 
 **技巧(Skills)**
+* [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
 * [[repo-usage]]
 * [[repo-git-some-usages]]
 * [[build-kernel-cmds]]
