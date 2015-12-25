@@ -29,7 +29,8 @@ $ repo init -u git://aosp.tuna.tsinghua.edu.cn/android/platform/manifest
 ```
 
 #### 同步源码
- - 还是和以前一样  $ repo sync
+ - 还是和以前一样  
+`$ repo sync`
  
 #### 替换已有的AOSP源代码的remote
 ```
@@ -60,9 +61,7 @@ sudo apt-get install bison g++-multilib git gperf libxml2-utils make zlib1g-dev:
 
 ### Building the System
 #### Initialize
-```
-$ source build/envsetup.sh  
-```
+`$ source build/envsetup.sh`  
 
 #### Choose a Target
 ```
@@ -70,8 +69,7 @@ $ lunch 20
 ```
 
 #### Update api
-```
-make update-api  
+`make update-api  `
 
 #### Build the Code
 ```
@@ -85,13 +83,13 @@ build mini_emulator_x86-userdebug
 
 ### download and compile the kernel
 ### download
- - git clone https://android.googlesource.com/kernel/goldfish.git
-
-### build
 ```
+ - git clone https://android.googlesource.com/kernel/goldfish.git
+```
+### build
 
  
-
+```
 mkdir output-goldfish
 
 cd goldfish
@@ -100,13 +98,14 @@ git branch -a
 git checkout android-goldfish-3.10　　//这个分支虽然新，但有bug, 用emulator（android-sdk带的）不行，kernel crash
 
 git checkout android-goldfish-3.10-m-dev //可以正常编译并运行！
-
+```
 第一种编译方法
+```
 /backup/android-related/android-repo/prebuilts/qemu-kernel/build-kernel.sh --arch=x86_64 --out=/backup/android-related/kernel-related/output-goldfish
-
+```
 
 第一种编译方法　结果如下：
-
+```
  OBJCOPY arch/x86/boot/setup.bin
   BUILD   arch/x86/boot/bzImage
 Setup is 15440 bytes (padded to 15872 bytes).
@@ -116,9 +115,10 @@ Kernel: arch/x86/boot/bzImage is ready  (#1)
 Kernel x86_64_emu prebuilt images (kernel-qemu and vmlinux-qemu) copied to /backup/android-related/kernel-related/output-goldfish successfully !
 chyyuu@chyyuu-X599:/backup/android-related/kernel-related/goldfish$ ls ../output-goldfish/
 kernel-qemu  LINUX_KERNEL_COPYING  README  vmlinux-qemu
-
+```
 
 第二种编译方法
+```
 export AOSP_TREE=/backup/android-related/android-repo
 export CROSS_COMPILE=$AOSP_TREE/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9/bin/x86_64-linux-android-
 make ARCH=x86_64 x86_64_emu_defconfig
@@ -141,20 +141,19 @@ make mrproper
 make ARCH=x86_64 O=../build-tuna-goldfish-kernel x86_64_emu_defconfig
 cd ../build-tuna-goldfish-kernel
 make ARCH=x86_64 CC="${CROSS_COMPILE}gcc -mno-android" bzImage  -j16
-
+```
 
 
 第二种编译方法的运行
 //设置　android-sdk的执行路径，这样才能用位于ools/emulator tools/monitor  platform-tools/adb
+```
 $more chysetupenv-android-sdk.sh  //chysetupenv-android-sdk.s文件内容如下
 export PATH=$PATH:/media/chyyuu/opt2/Android/Sdk/tools:/media/chyyuu/opt2/tools/android-studio/bin:/media/chyyuu/opt2/Android/Sdk/platform-tools
-
-
-
-
+```
 
 //option 可以通过tools/monitor 来创建一个avd for x86-64 virtual machine
 
+```
 emulator -avd chy4 -kernel ./arch/x86_64/boot/bzImage -show-kernel
 
 serial0 console
@@ -165,14 +164,17 @@ emulator: UpdateChecker: skipped version check
 [    0.000000] Command line: qemu.gles=0 qemu=1 console=ttyGF0 android.qemud=ttyGF1 androidboot.hardware=goldfish clocksource=pit android.checkjni=1 ndns=1
 [    0.000000] e820: BIOS-provided physical RAM map:
 ...
+```
 可以正常运行！
 
 第二种运行方法　（用AOSP的emulator）
 
+```
 emulator -avd chy4 -kernel kernel-related/goldfish/arch/x86_64/boot/bzImage -show-kernel -system android-repo/out/target/product/generic/system.img -sysdir android-repo/out/target/product/generic -ramdisk android-repo/out/target/product/generic/ramdisk.img -data android-repo/out/target/product/generic/userdata.img 
-
+```
 
 更完整的路径　都在/opt2/中
+```
 emulator -avd chy4 -kernel /media/chyyuu/opt2/kernel-src/build-ustc-goldfish-kernel/arch/x86_64/boot/bzImage -show-kernel -system /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/system.img -sysdir /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ -ramdisk /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/ramdisk.img -data /media/chyyuu/opt2/Android/Sdk/system-images/android-23/default/x86_64/userdata.img 
 
 
@@ -192,17 +194,17 @@ emulator -avd chy4 -kernel /media/chyyuu/opt2/kernel-src/build-tuna-goldfish-ker
 [    0.267456]  [<ffffffff815a8687>] kernel_init+0xcd/0xd1
 [    0.267468]  [<ffffffff815b1aea>] ret_from_fork+0x7a/0xb0
 [    0.267480]  [<ffffffff815a85ba>] ? rest_init+0x7e/0x7e
-
+```
 前面正常，最后找不到init
 
 提示　kernel 通过串口输出
-
+```
 linux:
  qemu-system-i386 -kernel xxx -initrd xxx -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio  
 
 android：
 emulator －show-kernel ＃显示linux内核启动参数
-
+```
 
 ## 问题
 ### 无法用多线程下载tuna mirror的android
