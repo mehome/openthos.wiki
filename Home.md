@@ -20,7 +20,7 @@
 * android-x86相关
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
  + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
- + [[android x86-6.0编译/安装|android-x86-4.4-build-iso]]
+ + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
  + [[android x86-5.1 ISO生成原理|android x86_iso_img_make]]
  + [[android x86-5.1定制|android x86 iso custom]]
  + [[android-x86-5.1-cts测试|cts测试]]
