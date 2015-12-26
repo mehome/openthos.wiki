@@ -1,4 +1,6 @@
-**概述(Overview)**
+[[home]]
+
+__**概述(Overview)**
 * [[openthos的目标]]
 * 计划(Plan)
  + [[openthos user requirement]]
