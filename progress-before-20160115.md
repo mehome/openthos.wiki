@@ -23,16 +23,20 @@ owner:包钧圳，陈一璋，吴琼老师
 
 
 ### APPs testing
-- [ ] 缺remix+kernel 4.4测试
+- [ ] 缺remix+kernel 4.4测试,CTS测试等
 
 owner: 吕鑫
 
 细节
- - [x] APPs on android-x86-64 lollipop+kernel 4.4-rc4
- - [x] APPs on android-x86-64 lollipop+kernel 4.4-rc6
- - [ ] APPs on android-x86-64 lollipop+kernel 4.4-final
- - [ ] APPs on remix-x86-64 lollipop+kernel 4.4-rc6
- - [ ] APPs on remix-x86-64 + kernel 4.4-final
+ - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc4
+ - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc6
+ - [ ] testing APPs on android-x86-64 lollipop+kernel 4.4-final
+ - [ ] testing APPs on remix-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] testing APPs on remix-x86-64 + kernel 4.4-final
+ - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-final
+ - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-final
 
 ### Android+kernel系统定制
 - [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行
