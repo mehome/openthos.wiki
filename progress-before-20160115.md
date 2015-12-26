@@ -1,0 +1,77 @@
+# openthos进度表（before 20160116）
+
+##总体目标
+20160116之前，在skylake CPU/主板上稳定运行的kernel，支持remix稳定版，都是x86-64版本，支持部分常用办公，生活，游戏软件和定制软件。
+
+##任务分解
+### recovery for windows APP
+- [ ] 缺扩展界面设计实现，文档完善
+#### owner:包钧圳，陈一璋，吴琼老师
+#### 细节
+ - [x] libwim的android支持
+ - [x] 功能设计实现
+ - [x] 基本界面设计
+ - [x] 测试文档
+ - [x] 用户使用文档
+ - [x] 设计文档
+ - [x] 功能测试
+ - [ ] 扩展界面设计实现：吴琼老师
+
+
+### APPs testing
+- [ ] 缺remix+kernel 4.4测试
+#### owner: 吕鑫
+#### 细节
+ - [x] APPs on android-x86-64 lollipop+kernel 4.4-rc4
+ - [x] APPs on android-x86-64 lollipop+kernel 4.4-rc6
+ - [ ] APPs on android-x86-64 lollipop+kernel 4.4-final
+ - [ ] APPs on remix-x86-64 lollipop+kernel 4.4-rc6
+ - [ ] APPs on remix-x86-64 + kernel 4.4-final
+
+### Android+kernel系统定制
+- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行
+#### owner:刘浩
+#### 细节
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc6
+ - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
+ - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
+ - [ ] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
+
+### kernel升级/维护
+- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行
+#### owner:陈渝老师
+#### 细节
+ - [x] 编译/定制/测试 kernel 4.4-rc3
+ - [x] 编译/定制/测试 kernel 4.4-rc4
+ - [x] 编译/定制/测试 kernel 4.4-rc6
+ - [ ] 编译/定制/测试 kernel 4.4-final
+
+### remix稳定版
+- [ ] 缺remix-稳定版
+#### owner:技德-战总
+#### 细节
+ - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc4
+ - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc6
+ - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版 + kernel 4.4-final
+ - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版+recovery win APP + kernel 4.4-final
+
+### secure boot
+- [ ] 还没实现
+#### owner:冯金阳
+#### 细节
+ - [x] dmverify分析
+ - [ ] 设计实现方案
+ - [ ] 设计实现功能
+ - [ ] 功能测试
+ - [ ] 使用说明文档
+
+### 基于xposed的虚拟权限管理
+- [ ] 还没实现
+#### owner:付贵龙
+#### 细节
+ - [ ] xposed分析
+ - [ ] 设计实现方案
+ - [ ] 设计实现功能
+ - [ ] 功能测试
+ - [ ] 使用说明文档
