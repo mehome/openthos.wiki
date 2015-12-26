@@ -87,6 +87,7 @@ owner:技德-战总
 细节
  - [x] 编译/定制/安装/运行/测试remix-x86-32 + kernel 4.0.9(without eng ver)
  - [x] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.0.9(without eng ver)
+ - [x] 提供mesa lib相关的修改过的可执行动态链接库，帮助openthos解决了一个mesa lib相关的bug
  - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc4
  - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc6
  - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版 + kernel 4.4-final
