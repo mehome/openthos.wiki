@@ -5,7 +5,7 @@
 它是你的项目门户，你的文档秘书，你的项目tracker。它有简明的风格，丰富易用的编辑操作，会默默地、24小时地展示你的才华和贡献。从它保存的记录上，人们将看到，你是openthos的元老级人物。你开创性的进入了一个新领域，你第一个理解某个技术策略，第一个解决某个技术难题，第一个实现某个项目目标的人，你整理了很有价值的项目内或项目外资源，你善于把技术实践转化为系统化的技术储备，你是XXX领域当之无愧的专家。openthos因你而存在，它愿意无偿为你这样的人导流。
 
 ***
-1. The best way to learn the use of wiki, is copy an example and to modify it to satisfying your purpose.
+1. The best way to learn the use of wiki, is copy an example and modify it to satisfy your purpose.
 
 2. It's a good practice to always make the newly created pages accessable from the root/portal page, then we always have a categorized documents collections. e.g.,
 
@@ -24,9 +24,9 @@
 * [[ problems | problems ]]
 * [[ repo usage | repo usage ]]
 
-3. Always categorize pages in suitable, to keep them easy to find and well-connected.
+3. Always categorize pages in suitable position, to keep them easy to find and well-organized.
 
-4. wiki is a wonderful way to share and learn. You's better read and write
+4. wiki is a wonderful way to share and learn. You's better read and write it evethday, whenever you have some ideas to record or share.
 
 5. Here are some useful resources guide you to use wiki:
 
