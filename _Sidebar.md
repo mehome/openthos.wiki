@@ -5,6 +5,7 @@
  + [[plan first year]]
  + [[plan next]]
  + [[first stage 4months plan]]
+* 开发者(Developers)
  + [[developer list]]
 * 进度(Progress)
 
