@@ -1,4 +1,5 @@
 **概述(Overview)**
+我们将从小事一步一步做起，也许就能完成一个有趣的事情！
 * [[openthos的目标]]
 * 计划(Plan)
  + [[openthos user requirement]]
