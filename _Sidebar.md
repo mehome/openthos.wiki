@@ -14,18 +14,17 @@
  + [[20160115前的进展列表|progress-before-20160115]]
 
 **开始(Get start)**
-* [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
-* [下载源码(Downloading the Source)] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
-* 编译(Building)
- + [[android x86 build iso]]
- + [[android x86 make iso]]
-* 安装(Installation)
- + [[android x86 install guide]]
- + [[android x86 iso custom]]
- + [[android x86_iso_img_make]]
-* 测试(Test)
- + [[cts测试]]
- + [[get dmesg logcat info android x86]]  
+* AOSP相关
+ + [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
+ + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
+* android-x86相关
+ + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
+ + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
+ + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
+ + [[android x86-5.1 ISO生成原理|android x86_iso_img_make]]
+ + [[android x86-5.1定制|android x86 iso custom]]
+ + [[android-x86-5.1-cts测试|cts测试]]
+ + [[android-x86 logcat info|get dmesg logcat info android x86]] 
 
 **[[Troubleshooting]]**
 
