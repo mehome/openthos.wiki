@@ -43,6 +43,7 @@ owner:刘浩
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc6
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
+ - [ ] 安装定制img说明文档
  - [ ] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
 
 ### kernel升级/维护
