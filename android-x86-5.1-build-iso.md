@@ -1,4 +1,4 @@
-# 在ubuntu 15.04 x86-64上实验 android-x86-5.1.1+kernel-4.0.9（陈渝）
+# 在ubuntu 15.04 x86-64上实验 android-x86-5.1.1+kernel-4.0.9
 ## 源码是从sf上取得
 ```
 mkdir android-repo
