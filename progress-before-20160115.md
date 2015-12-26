@@ -17,8 +17,12 @@ owner:包钧圳，陈一璋，吴琼老师
  - [x] 测试文档
  - [x] 用户使用文档
  - [x] 设计文档
- - [x] 功能测试
- - [ ] 基于remix稳定版进行测试
+ - [x] win8功能测试 in android-x86-32+kernel 4.0.9 in old pc
+ - [x] win8功能测试 in android-x86-64+kernel 4.0.9 in old pc
+ - [x] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc4 in skylake-cpu PC
+ - [ ] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc4+ in skylake-cpu PC
+ - [ ] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-final in skylake-cpu PC
+ - [ ] 基于remix稳定版+kernel-4.4-rc4+进行测试
  - [ ] 扩展界面设计实现：吴琼老师
 
 
