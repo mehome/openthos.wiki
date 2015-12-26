@@ -1,3 +1,5 @@
+[[home]]
+
 **概述(Overview)**
 * [[openthos的目标]]
 * 计划(Plan)
@@ -33,9 +35,11 @@
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
    * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
  + GitHub/git/repo相关
+   * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
    * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
    * [GitHub在线帮助](https://help.github.com/)
    * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+   * [基于github的团队开发视频](http://tutsplus-media.s3.amazonaws.com/net.tutsplus.com/video/4-Team-Collaboration-With-GitHub.mp4)
    * [[repo-usage]]
    * [[repo-git-some-usages]]
  + 开发相关

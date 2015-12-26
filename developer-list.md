@@ -2,16 +2,16 @@
 
 | name  | github id  |  git repo | work descript |
 | ----- | --------- | --------- | ------------- |
-|刘浩   | ladehunter | two-os-analysis | 系统定制 |
-|陈一璋  | chenyizhang | wimlib-analysis | wimlib定制 |
-|包钧圳  |  owenbjz    | recovery-for-android-x86  |  recovery实现 |
-| 吕鑫   |  lvxinxin   |  app-testing-results   | 系统测试分析 |
-| 付贵龙  |    quillon        | xposed-analysis | xopsed扩展 |
-| 冯金阳  |    fengjinyang   |  dmverify-analysis |  secure boot |
-| 荔建琦      |   jianqil     |  openthos          |  wiki管理    |
-| 陈渝    |    chyyuu        |   linux        |     kernel定制    |
-|赵涵   |nikifor383  |gr-analysis | 多屏显示      |
-|田博   |  dxmtb     |  gpu-analysis | GL显示    |
-|陈振環  | dc3671     |  lkp-analysis | 自动测试 |
-|韩慧阳 |     hanhy       | aosp-working-analysis   | 开发过程分析 |
+| [[刘浩]]   | ladehunter | two-os-analysis | 系统定制 |
+| [[陈一璋]]  | chenyizhang | wimlib-analysis | wimlib定制 |
+| [[包钧圳]]  |  owenbjz    | recovery-for-android-x86  |  recovery实现 |
+| [[吕鑫]]   |  lvxinxin   |  app-testing-results   | 系统测试分析 |
+| [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
+| [[冯金阳]]  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
+| [[荔建琦]]      |   jianqili     |  openthos          |  安全机制可信性    |
+| [[陈渝]]    |    chyyuu        |   linux        |     kernel定制    |
+| [[赵涵]]   |nikifor383  |gr-analysis | 多屏显示      |
+| [[田博]]   |  dxmtb     |  gpu-analysis | GL显示    |
+| [[陈振環]]  | dc3671     |  lkp-analysis | 自动测试 |
+| [[韩慧阳]] |     hanhy       | aosp-working-analysis   | 开发过程分析 |
 

@@ -1,4 +1,7 @@
 **概述(Overview)**
+
+我们将从小事一步一步做起，也许就能完成一个有趣的事情--可在桌面上玩的android！
+
 * [[openthos的目标]]
 * 计划(Plan)
  + [[openthos user requirement]]
@@ -8,6 +11,7 @@
 * 开发者(Developers)
  + [[developer list]]
 * 进度(Progress)
+ + [[20160115前的进展|progress-before-20160115]]
 
 **开始(Get start)**
 * [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
@@ -33,9 +37,11 @@
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
    * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
  + GitHub/git/repo相关
+   * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
    * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
    * [GitHub在线帮助](https://help.github.com/)
    * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+   * [基于github的团队开发视频](http://tutsplus-media.s3.amazonaws.com/net.tutsplus.com/video/4-Team-Collaboration-With-GitHub.mp4)
    * [[repo-usage]]
    * [[repo-git-some-usages]]
  + 开发相关
