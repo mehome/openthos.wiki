@@ -81,6 +81,8 @@ owner:陈渝老师
 owner:技德-战总
 
 细节
+ - [x] 编译/定制/安装/运行/测试remix-x86-32 + kernel 4.0.9(without eng ver)
+ - [x] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.0.9(without eng ver)
  - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc4
  - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc6
  - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版 + kernel 4.4-final
