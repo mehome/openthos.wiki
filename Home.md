@@ -29,6 +29,7 @@
  + markdown语法相关
    * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
+   * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
  + GitHub/git/repo相关
    * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
    * [GitHub在线帮助](https://help.github.com/)
