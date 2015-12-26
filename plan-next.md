@@ -1,3 +1,9 @@
+# 计划（20151008-20151208）
+
+概述：Android/windows双系统启动，Android可以在基于Intel Skylake架构的桌面PC上正常运行，提供windows系统恢复功能的android APP
+
+总结：基本完成
+
 ## 最终实现目标：
 
 1. Android可以在基于Intel Skylake架构的桌面CPU＋intel h110/h170主板上正常运行
