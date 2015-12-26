@@ -7,7 +7,7 @@
 |包钧圳  |  owenbjz    | recovery-for-android-x86  |  recovery实现 |
 | 吕鑫   |  lvxinxin   |  app-testing-results   | 系统测试分析 |
 | 付贵龙  |    quillon        | xposed-analysis | xopsed扩展 |
-| 冯金阳  |    fengjinyang   |  dmverify-analysis |  secure boot |
+| 冯金阳  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
 | 荔建琦      |   jianqili     |  openthos          |  安全机制可信性    |
 | 陈渝    |    chyyuu        |   linux        |     kernel定制    |
 |赵涵   |nikifor383  |gr-analysis | 多屏显示      |
