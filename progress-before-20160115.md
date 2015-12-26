@@ -6,7 +6,7 @@
 ##任务分解
 
 ### recovery for windows APP
-- [ ] 缺扩展界面设计实现，文档完善
+- [ ] 缺扩展界面设计实现，文档完善，测试等
 
 owner:包钧圳，陈一璋，吴琼老师
 
@@ -44,7 +44,7 @@ owner: 吕鑫
  - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-final
 
 ### Android+kernel系统定制
-- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行
+- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
 
 owner:刘浩
 
@@ -65,7 +65,7 @@ owner:刘浩
  - [ ] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
 
 ### kernel升级/维护
-- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行
+- [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
 
 owner:陈渝老师
 
@@ -80,7 +80,7 @@ owner:陈渝老师
  - [ ] 编译/定制/测试 kernel 4.4-final
 
 ### remix稳定版
-- [ ] 缺remix-稳定版，沟通不畅
+- [ ] 缺remix-稳定版，沟通少，不太通畅
 
 owner:技德-战总
 
