@@ -26,11 +26,17 @@
 **[Android代码结构](android source tree)**
 
 **技巧(Skills)**
-* [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
-* [[repo-usage]]
-* [[repo-git-some-usages]]
-* [[build-kernel-cmds]]
-* [[haldiff-about-two-file]]
+ + markdown语法相关
+   * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
+   * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
+ + GitHub/git/repo相关
+   * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
+   * [GitHub在线帮助](https://help.github.com/)
+   * [[repo-usage]]
+   * [[repo-git-some-usages]]
+ + 开发相关
+   * [[build-kernel-cmds]]
+   * [[haldiff-about-two-file]]
 
 **相关(Related)**
 * [[gpt相关简介]]
