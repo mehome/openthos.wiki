@@ -32,6 +32,7 @@
  + GitHub/git/repo相关
    * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
    * [GitHub在线帮助](https://help.github.com/)
+   * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
    * [[repo-usage]]
    * [[repo-git-some-usages]]
  + 开发相关
