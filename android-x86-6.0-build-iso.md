@@ -1,4 +1,4 @@
-# 在ubuntu 15.10 x86-64上实验 android-x86-6.0.1+kernel-4.0.9（陈渝）
+# 在ubuntu 15.10 x86-64上实验 android-x86-6.0.1+kernel-4.0.9
 
 ## 从sf上取得源码
 ```
