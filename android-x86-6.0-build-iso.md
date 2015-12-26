@@ -69,12 +69,6 @@ qemu-system-x86_64 -enable-kvm -m 4G -cdrom android_x86_64.iso -vga std -serial 
 qemu-system-x86_64 -enable-kvm -m 4G -bios OVMF.fd -hdb android_x86_64.img -vga std -serial stdio
 ```
 
-
-### VESA mode
-```
-qemu-system-x86_64 -enable-kvm -m 4G -bios OVMF.fd -hdb android_x86_64.img -vga std -serial stdio
-```
-
 kernel 参数 
 ```
   nomodeset vga=788   即800x600:16bpp
