@@ -45,6 +45,14 @@ owner: 吕鑫
 owner:刘浩
 
 细节
+ - [x] 配置/安装hodili
+ - [x] 编译/定制/安装/运行rEfind
+ - [X] 编译/定制/安装/运行uefi-supported/BIOS bootloader+linux kernel
+ - [x] 编译/定制/安装/运行android-x86-32 lollipop+kernel 4.0.8
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.0.8
+ - [x] 编译/定制/安装/运行android-x86-32 lollipop+kernel 4.0.9
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.0.9
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc6
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
@@ -58,9 +66,13 @@ owner:刘浩
 owner:陈渝老师
 
 细节
+ - [x] 编译/定制/测试 kernel 4.0.8
+ - [x] 编译/定制/测试 kernel 4.0.9
+ - [x] 编译/定制/测试 kernel 4.1.0
  - [x] 编译/定制/测试 kernel 4.4-rc3
  - [x] 编译/定制/测试 kernel 4.4-rc4
  - [x] 编译/定制/测试 kernel 4.4-rc6
+ - [ ] 编译/定制/测试 kernel 4.4-rc6+
  - [ ] 编译/定制/测试 kernel 4.4-final
 
 ### remix稳定版
