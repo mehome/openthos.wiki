@@ -1,7 +1,7 @@
 # developer list
 
 | name  | github id  |  git repo | work descript |
-| ----- | ------ --- | --------- | ------------- |
+| ----- | --------- | --------- | ------------- |
 |刘浩   | ladehunter | two-os-analysis | 系统定制 |
 |陈一璋  | chenyizhang | wimlib-analysis | wimlib定制 |
 |包钧圳  |  owenbjz    | recovery-for-android-x86  |  recovery实现 |
