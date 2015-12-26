@@ -1,4 +1,4 @@
-# openthos进度表（before 20160116）
+# openthos进度表（before 20160115）
 
 ##总体目标
 20160116之前，在skylake CPU/主板上稳定运行的kernel，支持remix稳定版，都是x86-64版本，支持部分常用办公，生活，游戏软件和定制软件。
