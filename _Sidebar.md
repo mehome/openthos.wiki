@@ -1,12 +1,13 @@
 [[home]]
 
 **概述(Overview)**
-* [[openthos的目标]]
+* [[小目标|openthos-smallgoal]]
+* [[大目标|openthos的目标]]
 * 计划(Plan)
- + [[openthos user requirement]]
- + [[plan first year]]
- + [[plan next]]
- + [[first stage 4months plan]]
+ + [[需求与规划|openthos user requirement]]
+ + [[两个月的计划|plan next]]
+ + [[本学期的计划|first stage 4months plan]]
+ + [[2016年的计划|plan first year]]
 * 开发者(Developers)
  + [[developer list]]
 * 进度(Progress)
