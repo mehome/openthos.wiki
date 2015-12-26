@@ -8,7 +8,7 @@
 | 吕鑫   |  lvxinxin   |  app-testing-results   | 系统测试分析 |
 | 付贵龙  |    quillon        | xposed-analysis | xopsed扩展 |
 | 冯金阳  |    fengjinyang   |  dmverify-analysis |  secure boot |
-| 荔建琦      |   jianqil     |  openthos          |  安全机制可信性    |
+| 荔建琦      |   jianqili     |  openthos          |  安全机制可信性    |
 | 陈渝    |    chyyuu        |   linux        |     kernel定制    |
 |赵涵   |nikifor383  |gr-analysis | 多屏显示      |
 |田博   |  dxmtb     |  gpu-analysis | GL显示    |
