@@ -1,5 +1,5 @@
 **概述(Overview)**
-* [openthos的目标](Why Openthos?)
+* [[openthos的目标]]
 * 计划(Plan)
  + [[openthos user requirement]]
  + [[plan first year]]
