@@ -16,13 +16,17 @@ Android-x86的编译在Android编译的基础少还需要一些其余工具。�
 
 ##编译
 
-和官方android编译类似，首先执行
+和官方android编译类似，首先执行  
+```bash
 source build/envsetup.sh
+```
 
 之后执行lunch命令选择编译的目标版本。
 
 之后执行编译指令  
-`make iso_img -jX`  
+```bash
+make iso_img -jX
+```  
 * 根据对bootable/newinstall目录下Android.mk文件的考察，理论上可以通过使用efi_img替换iso_img使得生成的镜像具备efi启动支持。这点还没有进行尝试。
 * 如果已经有编译好的内核或者想要对内核编译的config进行更改则可以使用不同的指令来规定这些内容。具体可以参考Android-x86网站上kernel custom部分
 
@@ -36,13 +40,14 @@ source build/envsetup.sh
 
 编译内核的时候遇到了以下问题：
 
-1. 编译 drivers/gpio/gpio-valleyview2.c　出错
-解决方法：
-```c
+1. 编译 drivers/gpio/gpio-valleyview2.c 出错
+
+    解决方法：
+    ```c
 #include <gpiolib.h>
 ```
-修改为
-```c
+    修改为
+    ```c
 //#include <gpiolib.h>
 #include "gpiolib.h"
 ```
