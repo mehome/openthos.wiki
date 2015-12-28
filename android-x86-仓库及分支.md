@@ -30,4 +30,4 @@
 ```
 repo init -u git://dev.openthos.org/android-x86/manifest.git -b $branch
 ```
-实验室内部使用内部镜像，可得到更快速度
+实验室人员推荐使用内部镜像，可得到更快的访问速度
