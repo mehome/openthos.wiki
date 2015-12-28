@@ -3,7 +3,9 @@
 ### SSL/SM1/2/3/4 support in android/linux kernel
 难度：中
 
-基于 https://github.com/guanzhi/GmSSL，把GmSSL用于openthos中，代替目前android和linux kernel的SSL相关的库.
+基于 https://github.com/guanzhi/GmSSL
+
+把GmSSL用于openthos中，代替目前android和linux kernel的SSL相关的库.
 
 ### enhanced authority management for android
 
