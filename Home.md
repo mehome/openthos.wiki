@@ -14,7 +14,7 @@
  + [[20160115前的进展列表|progress-before-20160115]]
 
 **开始(Get start)**
-* AOSP相关
+* 新手入门
  + [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
  + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
 * android-x86相关
