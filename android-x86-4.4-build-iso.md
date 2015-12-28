@@ -21,10 +21,10 @@ source build/envsetup.sh
 
 之后执行lunch命令选择编译的目标版本。
 
-之后执行编译指令
-make iso_img -jX
-*根据对bootable/newinstall目录下Android.mk文件的考察，理论上可以通过使用efi_img替换iso_img使得生成的镜像具备efi启动支持。这点还没有进行尝试。
-*如果已经有编译好的内核或者想要对内核编译的config进行更改则可以使用不同的指令来规定这些内容。具体可以参考Android-x86网站上kernel custom部分
+之后执行编译指令  
+`make iso_img -jX`  
+* 根据对bootable/newinstall目录下Android.mk文件的考察，理论上可以通过使用efi_img替换iso_img使得生成的镜像具备efi启动支持。这点还没有进行尝试。
+* 如果已经有编译好的内核或者想要对内核编译的config进行更改则可以使用不同的指令来规定这些内容。具体可以参考Android-x86网站上kernel custom部分
 
 ##制作U盘启动
 可以使用Android-x86上提供的工具。也可以使用工具rufus，两者相比前者烧录速度更快，后者提供烧录DD镜像的选项。另外按照Android-x86官网的叙述，使用Linux中的DD工具直接烧录镜像也是可以的，可以酌情选择方法。
@@ -52,10 +52,10 @@ make iso_img -jX
 -生成ISO
 
 安装 squashfs-tools可以减少iso size  
-sudo apt-get install squashfs-tools
+`sudo apt-get install squashfs-tools`
 
 用于支持usb boot  
-sudo apt-get install syslinux-utils
+`sudo apt-get install syslinux-utils`
 
 我一共进行了三次ISO的编译最初一次使用了编译好的kernel并使用prebuilt命令对kernel进行指定并编译。生成的ISO无法进入live系统，也无法进行安装。初步判断是kernel的问题。
 
