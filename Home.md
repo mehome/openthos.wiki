@@ -27,6 +27,8 @@
  + [[android-x86-5.1-cts测试|cts测试]]
  + [[android-x86 logcat info|get dmesg logcat info android x86]]
 
+**[[新任务|new_task]]**
+ 
 **[[Troubleshooting]]**
 
 **[Android代码结构](android source tree)**
