@@ -46,7 +46,7 @@ $ repo init -u git://aosp.tuna.tsinghua.edu.cn/android/platform/manifest
 ```
 
 ## 编译
-###　Initializing a Build Environment
+### Initializing a Build Environment
 
 #### Installing the JDK
 ```
