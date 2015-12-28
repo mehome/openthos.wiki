@@ -31,3 +31,5 @@
 repo init -u git://dev.openthos.org/android-x86/manifest.git -b $branch
 ```
 实验室人员推荐使用内部镜像，可得到更快的访问速度
+
+>更多安装信息请参考页脚中的链接
