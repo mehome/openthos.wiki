@@ -50,7 +50,7 @@
    * [[build-kernel-cmds]]
    * [[hal-diff-about-two-file]]
    * [android开发相关官方资料](http://source.android.com/source/)
-   * [[android开发相关官方中文资料](http://udn.yyuap.com/doc/wiki/project/android-source/)
+   * [android开发相关官方中文资料](http://udn.yyuap.com/doc/wiki/project/android-source/)
 
 **相关(Related)**
 * [[gpt相关简介]]
