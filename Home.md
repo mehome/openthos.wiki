@@ -33,7 +33,7 @@
 
 **[Android代码结构](android source tree)**
 
-**技巧(Skills)**
+**学习资料(study materials)**
  + markdown语法相关
    * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
