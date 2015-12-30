@@ -31,8 +31,6 @@
  
 **[[Troubleshooting]]**
 
-**[Android代码结构](android source tree)**
-
 **学习资料(study materials)**
  + markdown语法相关
    * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
@@ -49,6 +47,7 @@
  + 开发相关
    * [[build-kernel-cmds]]
    * [[hal-diff-about-two-file|haldiff-about-two-file]]
+   * [Android代码结构](android source tree)
    * [android开发相关官方资料](http://source.android.com/source/)
    * [android开发相关官方中文资料](http://udn.yyuap.com/doc/wiki/project/android-source/)
 
