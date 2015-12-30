@@ -5,7 +5,7 @@
 | [[罗浩]]   | ladehunter | two-os-analysis | 系统定制 |
 | [[陈一璋]]  | chenyizhang | wimlib-analysis | wimlib定制 |
 | [[包钧圳]]  |  owenbjz    | recovery-for-android-x86  |  recovery实现 |
-| [[吕鑫]]   |  lvxinxin   |  app-testing-results   | 系统测试分析 |
+| [[刘明明]]   |  eva980636   |  app-testing-results   | 系统测试分析 |
 | [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
 | [[冯金阳]]  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
 | [[周明辉]]  |    minghuizhou   |  software-engineering-analysis  |  软件工程指导 |
