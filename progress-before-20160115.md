@@ -29,7 +29,7 @@ owner:包钧圳，陈一璋，吴琼老师
 ### APPs testing
 - [ ] 缺remix+kernel 4.4测试,CTS测试等
 
-owner: 吕鑫
+owner: 刘明明
 
 细节
  - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc4
