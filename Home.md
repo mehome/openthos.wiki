@@ -49,7 +49,8 @@
  + 开发相关
    * [[build-kernel-cmds]]
    * [[haldiff-about-two-file]]
-
+   * 更详尽的android开发相关资料，可以参见 [[http://source.android.com/source/]]
+   * 如果同学翻墙困难或者觉得英文费事，可以访问 [[http://udn.yyuap.com/doc/wiki/project/android-source/]] 
 **相关(Related)**
 * [[gpt相关简介]]
 * [[docker-ubuntu-14.04-for-aosp-5x]]
