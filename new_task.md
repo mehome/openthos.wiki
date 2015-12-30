@@ -58,12 +58,12 @@
 ### Data mining for running states for android system
 - 难度：中
 - owner:
-- 
+- 分析android的运行状态，看其是否有crash/bug/perf down等
 
 ### Data mining for running states for linux kernel
 - 难度：中
 - owner:
-- 
+- 分析linux kernel的运行状态，看其是否有crash/bug/perf down等
 
 ### opensource person/project/community analysis
 - 难度：中
