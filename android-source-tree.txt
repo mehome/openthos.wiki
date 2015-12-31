@@ -9,17 +9,17 @@
 
 第三层：运行库层包括运行库(libraries)和android运行时环境(android runtime)
 
-  android运行时环境：
+ * android运行时环境：
 
-   Core Libraries 对应根目录下的libcore
+  + Core Libraries 对应根目录下的libcore
 
-   Dalvik Virtual Machine 对应根目录下的dalvik
+  + Dalvik Virtual Machine 对应根目录下的dalvik
 
- 运行库libraries :
+ * 运行库libraries :
 
-  libc对应根目录下的bionic
+  + libc对应根目录下的bionic
 
-  其他的.......?
+  + 其他的.......?
 
 第四层：Linux内核层对应根目录下的kernel
 
