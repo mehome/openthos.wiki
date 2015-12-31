@@ -3,8 +3,8 @@
 [[硬件适配|2016-plan-hardware]] | 1PM+3Egr| 2016.2-2016.12 | And-6+|
 [[软件适配|2016-plan-software]] | 1PM+4Egr| 2016.2-2016.12 | And-6+/硬件适配|
 [[桌面化设计实现|2016-plan-software]]  | 1PM+5Egr | 2016.2-2016.12 | And-6+/硬件适配|
-[[安全扩展设计实现|2016-plan-software]] | 1PM+3Egr | 2016.2-2016.12 |And-6+/硬件适配|
-[[VI设计|2016-plan-software]] | 1PM+3Egr | 2016.2-2016.12 |And-6+|
-[[系统定制|2016-plan-software]]|1PM+3Egr | 2016.2-2016.12 |And-6+/硬件适配/软件适配|
-[[测试|2016-plan-software]]| 1PM+3Egr |2016.2-2016.12 |上述任务|
-[[工具|2016-plan-software]]| 1PM+2Egr |2016.2-2016.12 |And-6+|
+[[安全扩展设计实现|2016-plan-security]] | 1PM+3Egr | 2016.2-2016.12 |And-6+/硬件适配|
+[[VI设计|2016-plan-VI]] | 1PM+3Egr | 2016.2-2016.12 |And-6+|
+[[系统定制|2016-plan-customize]]|1PM+3Egr | 2016.2-2016.12 |And-6+/硬件适配/软件适配|
+[[测试|2016-plan-testing]]| 1PM+3Egr |2016.2-2016.12 |上述任务|
+[[工具|2016-plan-tools]]| 1PM+2Egr |2016.2-2016.12 |And-6+|
