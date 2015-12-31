@@ -1,0 +1,13 @@
+硬件适配 | 人员需求 | 时间规划 | 依赖条件 |内容
+------------- | ------------- |-------------| ------------- | -------------
+[[x86-64|2016-plan-hd-x86-64]] | 1Egr| 2个月 |kernel持续升级| 
+[[arm-64|2016-plan-hd-arm-64]] | 1Egr| 2个月？取决飞腾工程师 |飞腾硬件驱动支持/kernel持续升级|
+[[mips-64|2016-plan-hd-mips-64]] | 1Egr | 2个月？取决龙芯工程师 |龙芯硬件驱动支持/kernel持续升级|
+[[power-mgn|2016-plan-hd-power]] | 1Egr | ? |电源管理-休眠恢复等正常工作|
+[[USB HOST|2016-plan-hd-usb]] | 1Egr | 1个月? |支持USB-2/3/3.1 Host功能|
+[[blooth source|2016-plan-hd-bt]]|1Egr | 2个月? |作为蓝牙SOURCE，支持A2DP，PAN|
+[[del-adb?|2016-plan-hd-adb]]| 1Egr |2个月? |移除自身作为adb device的功能|
+[[AMD-GPU|2016-plan-amdgpu]]| 1Egr|3个月?  |支持AMD独显|
+[[Display-setting|2016-plan-dispset]]| 1Egr|3个月?  |实现配置工具,显示器分辨率自动适配和手工定义|
+[[printer|2016-plan-printer]]| 1Egr|3个月?  |支持USB等“自主可控”的打印机|
+[[timer|2016-plan-timer]]| 1Egr|1个月?  |支持统一硬件时钟的时区定义|
