@@ -46,7 +46,7 @@ owner: 刘明明
 ### Android+kernel系统定制
 - [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
 
-owner:刘浩
+owner:罗浩
 
 细节
  - [x] 配置/安装hodili
