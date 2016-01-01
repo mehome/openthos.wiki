@@ -1,4 +1,4 @@
-<b><font size="5">wiki is our second brain.</font></b>
+<font size="7">wiki is our second brain.</font>
 
 **概述(Overview)**
 
