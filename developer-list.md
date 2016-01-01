@@ -3,7 +3,7 @@
 | name  | github id  |  git repo | work descript |
 | ----- | --------- | --------- | ------------- |
 | [[罗浩]]   | ladehunter | two-os-analysis | 系统定制 |
-| [[陈一璋]]  | chenyizhang | customized-android-analysis | wimlib定制 |
+| [[陈一璋]]  | chenyizhang | customized-android-analysis | wimlib/系统定制 |
 | [[包钧圳]]  |  owenbjz    | recovery-for-android-x86 mutliwin-analysis  |  recovery实现 |
 | [[刘明明]]   |  eva980636   |  app-testing-results   | 系统测试分析 |
 | [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
