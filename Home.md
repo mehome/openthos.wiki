@@ -1,4 +1,4 @@
-<b><span style="font-size:12px;color:red;">wiki is human's second brain.</span></b>
+<b><font size=7>wiki is human's second brain.</font></b>
 
 **概述(Overview)**
 
