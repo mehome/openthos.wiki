@@ -33,5 +33,6 @@
 * [[examples | https://github.com/showcases/projects-with-great-wikis]]
 * [[helps | https://help.github.com/articles/about-github-wikis/]]
 * [[helps in categories | https://help.github.com/categories/wiki/]]
+* [[Markdown语法 | http://daringfireball.net/projects/markdown/syntax]]
 
 6. You can not know how to swim without come into water. Now, play and enjoy it.
