@@ -1,3 +1,5 @@
+<b><font size=1>wiki is his/her second brain for anybody who think seriously about the world.</font></b>
+
 **概述(Overview)**
 
 我们将从小事一步一步做起，也许就能完成一个有趣的事情--可在桌面上玩的android！
