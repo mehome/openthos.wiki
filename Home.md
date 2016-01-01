@@ -1,4 +1,4 @@
-<b><font size=1>wiki is his/her second brain for anybody who think seriously about the world.</font></b>
+<b><font size=3>wiki is the second brain for anybody who think seriously about the world.</font></b>
 
 **概述(Overview)**
 
