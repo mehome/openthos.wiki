@@ -38,6 +38,7 @@
    * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
    * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
    * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
+   * [[Markdown语法 | http://daringfireball.net/projects/markdown/syntax]]
  + GitHub/git/repo相关
    * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
    * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
