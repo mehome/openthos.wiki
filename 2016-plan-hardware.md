@@ -4,7 +4,7 @@
 ------------- | -------------| ------------- | -------------
 [[x86-64|2016-plan-hd-x86-64]] | 2*12 |x86-64 kernel-LongTerm 持续升级| 
 [[mips-64|2016-plan-hd-mips-64]] | 2*12？取决龙芯工程师 |龙芯硬件驱动支持/kernel持续升级|
-[[power-mgn|2016-plan-hd-power]] | 1*5 | 2个月? |电源管理-休眠恢复等正常工作|基于x86-64
+[[power-mgn|2016-plan-hd-power]] | 1*5 |电源管理-休眠恢复等正常工作|基于x86-64
 [[USB HOST|2016-plan-hd-usb]] | 1*6 |支持USB-2/3/3.1 Host功能|
 [[blooth source|2016-plan-hd-bt]]| 1*6 |作为蓝牙SOURCE，支持A2DP，PAN|
 [[del-adb|2016-plan-hd-adb]]| 1*3 |可配置adb device功能|
