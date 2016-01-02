@@ -39,7 +39,7 @@ owner: 刘明明
  - [ ] testing APPs on android-x86-64 lollipop+kernel 4.4-final
  - [ ] testing APPs on remix-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing APPs on remix-x86-64 + kernel 4.4-final
- - [?] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] ?? testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-final
  - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-final
@@ -63,7 +63,7 @@ owner:罗浩
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
- - [?] 撰写安装定制img说明文档
+ - [ ] ?? 撰写安装定制img说明文档
  - [*] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
 
 ### kernel升级/维护
@@ -111,7 +111,7 @@ owner:冯金阳
 owner:付贵龙
 
 细节
- - [?] 分析/编译/安装/运行xposed
+ - [ ] ?? 分析/编译/安装/运行xposed
  - [ ] 设计实现方案
  - [ ] 设计实现功能
  - [ ] 功能测试
