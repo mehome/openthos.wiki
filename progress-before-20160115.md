@@ -20,10 +20,11 @@ owner:包钧圳，陈一璋，吴琼老师
  - [x] win8功能测试 in android-x86-32+kernel 4.0.9 in old pc
  - [x] win8功能测试 in android-x86-64+kernel 4.0.9 in old pc
  - [x] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc4 in skylake-cpu PC
- - [ ] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc4+ in skylake-cpu PC
+ - [x] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc6 in skylake-cpu PC
+ - [x] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-rc7 in skylake-cpu PC
  - [ ] win7/win8.1/win10功能测试 in android-x86-64+kernel 4.4-final in skylake-cpu PC
  - [ ] 基于remix稳定版+kernel-4.4-rc4+进行测试
- - [ ] 扩展界面设计实现：吴琼老师
+ - [ ] 扩展界面设计实现(bootloader启动界面，openthos启动界面，openthos背景和图标)：吴琼老师
 
 
 ### APPs testing
@@ -34,11 +35,11 @@ owner: 刘明明
 细节
  - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc4
  - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc6
- - [ ] testing APPs on android-x86-64 lollipop+kernel 4.4-rc6+
+ - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc7
  - [ ] testing APPs on android-x86-64 lollipop+kernel 4.4-final
  - [ ] testing APPs on remix-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing APPs on remix-x86-64 + kernel 4.4-final
- - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
+ - [?] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-final
  - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-final
@@ -59,6 +60,7 @@ owner:罗浩
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc6
+ - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
  - [ ] 撰写安装定制img说明文档
