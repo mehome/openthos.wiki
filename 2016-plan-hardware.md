@@ -5,7 +5,7 @@
 [[power-mgn|2016-plan-hd-power]] | 1Egr | 2个月? |电源管理-休眠恢复等正常工作|基于x86-64
 [[USB HOST|2016-plan-hd-usb]] | 1Egr | 1个月? |支持USB-2/3/3.1 Host功能|
 [[blooth source|2016-plan-hd-bt]]|1Egr | 2个月? |作为蓝牙SOURCE，支持A2DP，PAN|
-[[del-adb?|2016-plan-hd-adb]]| 1Egr |2个月? |移除自身作为adb device的功能|
+[[del-adb|2016-plan-hd-adb]]| 1Egr |2个月? |可配置adb device功能|
 [[AMD-GPU|2016-plan-amdgpu]]| 1Egr|3个月?  |支持AMD独显|
 [[Display-setting|2016-plan-dispset]]| 1Egr|3个月?  |实现配置工具,显示器分辨率自动适配和手工定义|
 [[printer|2016-plan-printer]]| 1Egr|3个月?  |支持USB等“自主可控”的打印机|
