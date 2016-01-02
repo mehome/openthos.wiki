@@ -10,7 +10,7 @@
 [[Display-setting|2016-plan-dispset]]| 1Egr|3个月?  |实现配置工具,显示器分辨率自动适配和手工定义|
 [[printer|2016-plan-printer]]| 1Egr|3个月?  |支持USB等“自主可控”的打印机|
 [[timer|2016-plan-timer]]| 1Egr|1个月?  |支持统一硬件时钟的时区定义|
-[[input-dev|2016-plan-inputdev]]| 1Egr|3个月?  |支持键盘鼠标，synoptics触摸板的多点触控手势|
+[[input|2016-plan-inputdev]]| 1Egr|3个月?  |支持键盘鼠标，synoptics触摸板的多点触控手势|
 
 
 [[arm-64|2016-plan-hd-arm-64]] | 1Egr| 2个月？取决飞腾工程师 |飞腾硬件驱动支持/kernel持续升级|
