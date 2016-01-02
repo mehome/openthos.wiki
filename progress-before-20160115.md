@@ -63,8 +63,8 @@ owner:罗浩
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
- - [ ] 撰写安装定制img说明文档
- - [ ] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
+ - [?] 撰写安装定制img说明文档
+ - [*] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
 
 ### kernel升级/维护
 - [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
@@ -78,7 +78,7 @@ owner:陈渝老师
  - [x] 编译/定制/测试 kernel 4.4-rc3
  - [x] 编译/定制/测试 kernel 4.4-rc4
  - [x] 编译/定制/测试 kernel 4.4-rc6
- - [ ] 编译/定制/测试 kernel 4.4-rc6+
+ - [x] 编译/定制/测试 kernel 4.4-rc7
  - [ ] 编译/定制/测试 kernel 4.4-final
 
 ### remix稳定版
@@ -90,11 +90,9 @@ owner:技德-战总
  - [x] 编译/定制/安装/运行/测试remix-x86-32 + kernel 4.0.9(without eng ver)
  - [x] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.0.9(without eng ver)
  - [x] 提供mesa lib相关的修改过的可执行动态链接库，帮助openthos解决了一个mesa lib相关的bug
- - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc4
- - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc6
- - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版 + kernel 4.4-final
+ - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版+recovery win APP + kernel 4.4-final
-
+ - [ ] 集成openthos界面(bootloader启动界面，openthos启动界面，openthos背景和图标)
 ### secure boot
 - [ ] 还没实现
 
@@ -113,7 +111,7 @@ owner:冯金阳
 owner:付贵龙
 
 细节
- - [ ] 分析/编译/安装/运行xposed
+ - [?] 分析/编译/安装/运行xposed
  - [ ] 设计实现方案
  - [ ] 设计实现功能
  - [ ] 功能测试
