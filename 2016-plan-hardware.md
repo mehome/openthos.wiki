@@ -15,6 +15,7 @@
 [[input|2016-plan-inputdev]]| 1Egr|3个月?  |支持键盘鼠标，synoptics触摸板的多点触控手势|
 [[display|2016-plan-displaysystem]]| 1Egr|3个月?  |支持显示系统|
 [[sound|2016-plan-displaysystem]]| 1Egr|3个月?  |支持音频系统|
+[[video|2016-plan-displaysystem]]| 1Egr|3个月?  |支持视频系统|
 
 # 待定
 硬件适配 | 人员需求 | 时间规划 | 内容 |依赖条件
