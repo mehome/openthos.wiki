@@ -34,6 +34,8 @@ owner:包钧圳，陈一璋，吴琼老师
 
 owner: 刘明明
 
+### 周进度：20151224-20151231: ****
+
 细节
  - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc4
  - [x] testing APPs on android-x86-64 lollipop+kernel 4.4-rc6
@@ -50,6 +52,8 @@ owner: 刘明明
 - [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
 
 owner:罗浩
+
+### 周进度：20151224-20151231: *****
 
 细节
  - [x] 配置/安装hodili
@@ -73,6 +77,8 @@ owner:罗浩
 
 owner:陈渝老师
 
+### 周进度：20151224-20151231: *****
+
 细节
  - [x] 编译/定制/测试 kernel 4.0.8
  - [x] 编译/定制/测试 kernel 4.0.9
@@ -88,6 +94,8 @@ owner:陈渝老师
 
 owner:技德-战总
 
+### 周进度：20151224-20151231: *
+
 细节
  - [x] 编译/定制/安装/运行/测试remix-x86-32 + kernel 4.0.9(without eng ver)
  - [x] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.0.9(without eng ver)
@@ -100,6 +108,8 @@ owner:技德-战总
 
 owner:冯金阳
 
+### 周进度：20151224-20151231: ***
+
 细节
  - [x] dmverify分析
  - [ ] 设计实现方案
@@ -111,6 +121,8 @@ owner:冯金阳
 - [ ] 还没实现
 
 owner:付贵龙
+
+### 周进度：20151224-20151231: **
 
 细节
  - [ ] ?? 分析/编译/安装/运行xposed
