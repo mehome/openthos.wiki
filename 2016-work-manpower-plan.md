@@ -5,6 +5,6 @@
 [[桌面化设计实现|2016-plan-desktop]]  | 1PM+10Eng 63人月  | And-6+/硬件适配|
 [[安全扩展设计实现|2016-plan-security]] | 1PM+10Eng 94人月  |And-6+/硬件适配|
 [[VI设计|2016-plan-VI]] | 1PM+5Eng 30人月 |And-6+|
-[[系统定制|2016-plan-customize]]|2Eng 8人月 |And-6+/硬件适配/软件适配|
+[[系统定制|2016-plan-customize]]|2Eng 16人月 |And-6+/硬件适配/软件适配|
 [[测试|2016-plan-testing]]| 1PM+6Eng 84人月|上述任务|
-合计|1CTO+6PM+48Eng 400+人月 |上述任务|
+合计|1CTO+6PM+48+Eng 400+人月 |上述任务|
