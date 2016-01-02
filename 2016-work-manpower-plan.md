@@ -1,9 +1,9 @@
 总体任务  | 人力 | 依赖条件 | 备注
 ------------- | ------------- |-------------| ------------- | -------------
-[[硬件适配|2016-plan-hardware]] | 1PM+18Eng 109人月 | And-6+/x86-64/mips-64|
+[[硬件适配|2016-plan-hardware]] | 1PM+10Eng 109人月 | And-6+/x86-64/mips-64|
 [[软件适配|2016-plan-software]] | 1PM+5Eng 19人月 | And-6+/硬件适配|
-[[桌面化设计实现|2016-plan-desktop]]  | 1PM+13Eng 63人月  | And-6+/硬件适配|
-[[安全扩展设计实现|2016-plan-security]] | 1PM+13Eng 94人月  |And-6+/硬件适配|
+[[桌面化设计实现|2016-plan-desktop]]  | 1PM+10Eng 63人月  | And-6+/硬件适配|
+[[安全扩展设计实现|2016-plan-security]] | 1PM+10Eng 94人月  |And-6+/硬件适配|
 [[VI设计|2016-plan-VI]] | 1PM+5Eng 30人月 |And-6+|
 [[系统定制|2016-plan-customize]]|2Eng 8人月 |And-6+/硬件适配/软件适配|
-[[测试|2016-plan-testing]]| 1PM+7Eng 84人月|上述任务|
+[[测试|2016-plan-testing]]| 1PM+6Eng 84人月|上述任务|
