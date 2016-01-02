@@ -9,7 +9,8 @@
  + [[需求与规划|openthos user requirement]]
  + [[两个月的计划|plan next]]
  + [[本学期的计划|first stage 4months plan]]
- + [[2016年的计划|2016-work-manpower-plan]]
+ + [[2016年的小计划|2016-work-small-plan]]
+ + [[2016年的大计划|2016-work-manpower-plan]]
 * 开发者(Developers)
  + [[developer list]]
 * 进度(Progress)
