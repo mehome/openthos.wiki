@@ -5,7 +5,7 @@
 [[launcher|2016-dk-launcher]]|1*4 |工具app，基于hybridlauncher定制）
 [[任务管理器定制|2016-dk-taskmanger]]|1*3|工具app，资源监控和任务管理，整合系统优化（自启动，清缓存，清进程等），参考绿色守护和autostarts两个应用的实现，（与菜单键绑定）（mac osx的expose模式，win10的win+tab模式）
 [[文件管理器定制|2016-dk-filemanger]]|3*4|工具app，ms windows style，整合本地+网络文件访问（samba, nfs, fuse）+openthos云服务（见4.b）同步设置，可移动存储介质如U盘/SD CARD的挂载和卸载,可基于开源软件定制
-[[网络设置定制|2016-dk-netmanger]]|工具app，定制有线网卡+WIFI，更方便的proxy设置
+[[网络设置定制|2016-dk-netmanger]]|1*4|工具app，定制有线网卡+WIFI，更方便的proxy设置
 
 # 待定
  桌面定制 | 人月 | 内容 | 依赖条件
