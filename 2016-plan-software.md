@@ -15,4 +15,4 @@
 [[linux子系统|2016-plan-soft-linuxdist]] | 1 * 4 |使用linux deploy部署一套标准的debian，使用android版SDL XServer，提供经裁剪的LINUX桌面，用于运行遗留业务和应用开发环境如：eclipse,libreoffice, firefox, chrome, php, mysql…|基于x86-64
 
 # 备注
- - [当前准备支持的应用](https://github.com/openthos/app-testing-results)
+ - [当前准备支持的应用列表](https://github.com/openthos/app-testing-results)
