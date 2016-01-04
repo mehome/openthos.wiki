@@ -103,6 +103,7 @@
  - [ ] 编译/定制/安装/运行/测试remix-x86-64 + kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行/测试remix-x86-64稳定版+recovery win APP + kernel 4.4-final
  - [ ] 集成openthos界面(bootloader启动界面，openthos启动界面，openthos背景和图标)
+
 ### secure boot
 - [ ] 还没实现
 
