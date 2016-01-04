@@ -2,6 +2,7 @@
 
 | name  | github id  |  git repo | work descript |
 | ----- | --------- | --------- | ------------- |
+| [[吴琼]]   | tsingstone | ui-ux | 界面/视觉/交互设计 |
 | [[罗浩]]   | ladehunter | android-x86-analysis | android-x86分析/系统定制 |
 | [[陈一璋]]  | chenyizhang | customized-android-analysis | wimlib/系统定制 |
 | [[包钧圳]]  |  owenbjz    | recovery-for-android-x86 mutliwin-analysis  |  recovery实现 |
