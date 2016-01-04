@@ -51,7 +51,7 @@
 ### Android+kernel系统定制
 - [ ] 缺remix-稳定版 + kernel 4.4 final，部分app无法运行，测试等
 
-#### owner:罗浩
+#### owner:罗浩 陈一璋
 
 #### 周进度：20151224-20151231: *****
 
@@ -67,6 +67,7 @@
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc4
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc6
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc7
+ - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc8
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
  - [ ] ?? 撰写安装定制img说明文档
@@ -87,6 +88,7 @@
  - [x] 编译/定制/测试 kernel 4.4-rc4
  - [x] 编译/定制/测试 kernel 4.4-rc6
  - [x] 编译/定制/测试 kernel 4.4-rc7
+ - [x] 编译/定制/测试 kernel 4.4-rc8
  - [ ] 编译/定制/测试 kernel 4.4-final
 
 ### remix稳定版
