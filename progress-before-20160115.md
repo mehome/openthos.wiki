@@ -69,6 +69,7 @@
  - [x] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc7
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-rc8
  - [ ] 编译/定制/安装/运行android-x86-64 lollipop+kernel 4.4-final
+ - [ ] 安装/运行/初步测试phoenixos，对比phoenixos/android-x86/remix
  - [ ] 安装/运行remix-x86-64 + kernel 4.4-final
  - [ ] ?? 撰写安装定制img说明文档
  - [*] 分析/fix 部分APP（ ms-office(work),baiduyun(net)，youku(video),PVZ(game)，subwayrun(game)）无法运行
