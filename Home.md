@@ -21,6 +21,7 @@
  + 自学下面提供的学习资料，特别是git/github/markdown，了解AOSP和android-x86
  + [[编译环境搭建指南(Establishing a Build Environment Guide)]]
  + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
+ + 看看[[2016年的大计划|2016-work-manpower-plan]]和[[新任务|new_task]]，联系项目参与者，开始开发吧！
 * 开发指导--android-x86相关
  + [[android-x86 仓库及分支]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
