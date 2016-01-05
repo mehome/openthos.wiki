@@ -18,6 +18,7 @@
 
 **开始(Get start)**
 * 新手入门
+ + 自学下面提供的学习资料，特别是git/github/markdown，了解AOSP和android-x86
  + [[编译环境搭建指南(Establishing a Build Environment Guide)]]
  + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
 * 开发指导--android-x86相关
@@ -51,12 +52,13 @@
    * [[repo-usage]]
    * [[repo-git-some-usages]]
  + 开发相关
-   * [[build-kernel-cmds]]
-   * [[hal-diff-about-two-file|haldiff-about-two-file]]
-   * [Android代码结构](android source tree)
-   * [Details of android source code](http://elinux.org/Master-android)
    * [android开发相关官方资料](http://source.android.com/source/)
    * [android开发相关官方中文资料](http://udn.yyuap.com/doc/wiki/project/android-source/)
+   * [android-x86相关信息](http://www.android-x86.org)
+   * [Android代码结构](android source tree)
+   * [Details of android source code](http://elinux.org/Master-android)
+   * [[build-kernel-cmds]]
+   * [[hal-diff-about-two-file|haldiff-about-two-file]]
 
 **相关(Related)**
 * [[gpt相关简介]]
