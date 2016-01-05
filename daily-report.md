@@ -1,5 +1,6 @@
 ##20160105工作日志
 1. 收集CTS测试结果，与11.20号的那次对比查看了下。20160104 PASS数少。两次CTS测试均有大量的包未跑通。原因需细查
+   测试结果已上传至：https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
 2. 学习refind下修改GRUB信息
 3. RC8-USER版测试，问题如下：
 
