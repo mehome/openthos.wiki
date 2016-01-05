@@ -115,7 +115,7 @@
 #### 周进度：20151224-20151231: ***
 
 #### 细节
- - [ ] uefi secure boot分析
+ - [x] uefi secure boot分析
  - [x] dm-verity分析
  - [ ] 设计实现方案
  - [ ] 设计实现功能
