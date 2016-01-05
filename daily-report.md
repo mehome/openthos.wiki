@@ -4,7 +4,7 @@
 2. 学习refind下修改GRUB信息
 3. rc7_eng版本上，执行enable_nativebridge后，回归验证issue所提交的BUG，并处理。
 4. 提交三个版本存在的同性问题到issue上。
-5. RC8-USER版测试，问题如下：
+5. 下班前刚安装好RC8-eng版测试，周三进行功能测试，今晚先跑上CTS
 
 
 
