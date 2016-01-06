@@ -18,4 +18,4 @@ https://github.com/openthos/app-testing-results 是我们测试app能否在opent
 ## 奉献代码
 源码在哪里？　我们很喜爱查看你提交的更改，所以请将源码拷贝下来，选择一个 bug 或者功能特性，然后开始编写。注意，你提交的补丁越小越定向，将越有益于我们查看。
 
-如果你想准备开始，可以wiki主页上的学习资料。你也可以查看openthos上[[开发者|developer-list]]的所有活动。如果你需要帮助，可以加入我们的讨论组 https://groups.google.com/group/bigandroid
+如果你想准备开始，可以wiki主页上的学习资料。你也可以查看openthos上[[开发者列表|developer-list]]的所有活动。如果你需要帮助，可以加入我们的讨论组 https://groups.google.com/group/bigandroid
