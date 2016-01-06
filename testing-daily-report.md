@@ -1,3 +1,11 @@
+##20160106工作日志
+1. 收集rc8-eng版CTS测试结果，上传至：https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
+2. 进行rc8-eng功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
+   各目录下有单个APP的测试结果，见每个目录下的test-record.txt文件
+3. rc8-eng各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
+4. 安装修改后的百度云apk包，安装后可以使用。可以将此包集成到发布版本中。如自己用下载的包安装仍无法使用。
+
+
 ##20160105工作日志
 1. 收集CTS测试结果，与11.20号的那次对比查看了下。20160104 PASS数少。两次CTS测试均有大量的包未跑通。原因需细查
    测试结果已上传至：https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
@@ -5,8 +13,6 @@
 3. rc7_eng版本上，执行enable_nativebridge后，回归验证issue所提交的BUG，并处理。
 4. 提交三个版本存在的同性问题到issue上。
 5. 下班前刚安装好RC8-eng版测试，周三进行功能测试，今晚先跑上CTS
-
-
 
 
 ##20160104工作日志
