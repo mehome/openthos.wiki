@@ -1,7 +1,7 @@
 ##20160106工作日志
 1. 收集rc8-eng版CTS测试结果，上传至：https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
 2. 进行rc8-eng功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
-   各目录下有单个APP的测试结果，见每个目录下的test-record.txt文件
+   各目录下有单个APP的测试结果，详见每个目录下的test-record.txt文件
 3. rc8-eng各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
 4. 安装修改后的百度云apk包，安装后可以使用。可以将此包集成到发布版本中。如自己用下载的包安装仍无法使用。
 
