@@ -53,6 +53,7 @@
    * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
    * [基于github的团队开发视频](http://tutsplus-media.s3.amazonaws.com/net.tutsplus.com/video/4-Team-Collaboration-With-GitHub.mp4)
    * [[我们可以用github做啥|github-usages]]
+   * [Repo: Tips & Tricks](http://xda-university.com/as-a-developer/repo-tips-tricks#crayon-568d02e8cbbb1515034006)
    * [[repo-usage]]
    * [[repo-git-some-usages]]
  + 开发相关
