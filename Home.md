@@ -12,7 +12,7 @@
  + [[2016年的小计划|2016-work-small-plan]]
  + [[2016年的大计划|2016-work-manpower-plan]]
 * 开发者(Developers)
- + [[developer list]]
+ + [[开发者列表|developer list]]
 * 进度(Progress)
  + [[20160115前的进展列表|progress-before-20160115]]
 
