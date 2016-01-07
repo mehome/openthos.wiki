@@ -8,7 +8,7 @@
 | [[包钧圳]]  |  owenbjz    | recovery-for-android-x86 mutliwin-analysis  |  recovery实现 |
 | [[刘明明]]   |  eva980636   |  app-testing-results   | 系统测试分析 |
 | [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
-| [[冯金阳]]  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
+| [冯金阳](fengjinyang.md)  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
 | [[周明辉]]  |    minghuizhou   |  software-engineering-analysis  |  软件工程指导 |
 | [[荔建琦]]      |   jianqili     |  openthos          |  安全机制可信性    |
 | [[陈渝]]    |    chyyuu        |   linux        |     kernel定制    |
