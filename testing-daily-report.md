@@ -1,14 +1,18 @@
 ##20160107工作日志
-今日工作
+**今日工作**
+
 1. rc8-user版本功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
    各目录下有单个APP的测试结果，详见每个目录下的test-record.txt文件
 2. rc8-user版本各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
 3. 此版本去除了手机应用 phone,message,contacts三个APP
-明日计划
+
+**明日计划**
+
 1.
 2.
 
-今日文档	
+**今日文档**
+
 1、撰写 [[system.img定制方法 | https://github.com/openthos/two-os-analysis ] 这是...
 2、阅读 [[android-x86-5.1-cts测试 | https://github.com/openthos/openthos/wiki/cts%E6%B5%8B%E8%AF%95 ] 这是...
 3、推荐 [[文档名称 | http://链接]] 介绍了...
