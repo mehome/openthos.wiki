@@ -4,7 +4,12 @@
 1. rc8-user版本功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
    各目录下有单个APP的测试结果，详见每个目录下的test-record.txt文件
 2. rc8-user版本各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
-3. 此版本去除了手机应用 phone,message,contacts三个APP
+3. 此版本去除了手机应用 phone,message,contacts
+4. 无存储空间问题定位
+设置-显示-休眠（默认无操作10分钟后进入休眠状态），这时需要按电源键唤醒。唤醒后安装APP时会有两种错误
+ - 提示“没有存储空间”
+ - 提示“解析软件包出现问题” 
+此时无论安装哪个APK均报以上两种错误中的一种。即唤醒系统后安装APK存在问题。重启后再安装apk 包才会正常。 设置中选项最长为30分钟，所以这个问题需要解决，用户在使用过程中肯定会存在休眠问题，如中午去吃饭不关机。
 
 **明日计划**
 
