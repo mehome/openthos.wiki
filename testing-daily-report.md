@@ -13,16 +13,17 @@
 
 **明日计划**
 
-1.
-2.
+1.CTS rc8-user版本测试 及结果收集
+2.查看CTS相关资料，学习分析CTS测试结果
+3.自动化工具及框架调研
 
 **今日文档**
 
-1、撰写 [[system.img定制方法 | https://github.com/openthos/two-os-analysis ] 这是...
-2、阅读 [[android-x86-5.1-cts测试 | https://github.com/openthos/openthos/wiki/cts%E6%B5%8B%E8%AF%95 ] 这是...
-3、推荐 [[文档名称 | http://链接]] 介绍了...
-4、收集 [[文档名称 | http://链接]] 文章解决了...
-5、想看 [[文档名称 | http://链接]] 自己不理解，想学习...
+1、撰写 
+2、阅读 [[appium测试 |https://github.com/appium/appium]]应用自动化工具
+3、推荐 
+4、收集 
+5、想看 
 
 
 ##20160106工作日志
