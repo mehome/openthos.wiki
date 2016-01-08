@@ -2,21 +2,25 @@
 **今日工作**
 
 1. CTS 結果收集，上传至https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
-2. 学习CTS相关知识
-3. 下载remix_x86_64_eng版本，dd到u盘安装未果。陈一璋在windows上重做镜像安装盘，修改安装方式为legacy.再次尝试安装.
+2. 下载remix_x86_64_eng版本，dd到u盘安装未果。陈一璋在windows上重做镜像安装盘，修改安装方式为legacy.再次尝试安装.
 
-- 3.1.  Resident mode 测试remix版本，问题如下：
+- 2.1.  Resident mode 测试remix版本，问题如下：
 
  * 命令行界面时间超长，误认为无响应呢
  * 图形安装界面点[下一步]后反应迟頓，要一段时间才会进入下一页面
  * 进入系统后点任何一APP，约5分钟左右才会有相应反应。多点击几次系统会重启
 
-- 3.2 Guest mode 测试remix版本，问题如下：
+- 2.2 Guest mode 测试remix版本，问题如下：
  * 安装QQbrower浏览器，提示：“您的手机CPU类型与当前安装的浏览器版本不相符，立即下载相符版本？”----------注意提示中提到的是手机。
  * play 商店不可用，打开后一直处理“正在加载”状态
  * 植物大战僵屍APP 安装后打开，界面显示一段时间 后弹出“植物大战僵屍 无响应”的提示信息
  * 地铁跑酷APP 安装后打开，点击开始游戏后运行不至不分钟弹出“地铁跑酷 无响应”的提示信息
-
+ * 百度云安装后打开时提示“百度云”已停止运行
+ * 水果忍者安装后打开时提示“水果忍者”已停止运行
+ * 开心消消乐- 通过文件管理器，利用APK包安装提示“your current game version is illegal.please download the offical version.”.APP应用黑屏显示,点关闭按钮可正常关闭此APP
+ * 点已集成安装的mx player，时提示“mx player”已停止运行
+ * 点已集成安装的you tube，首先跳转到play 商店页面，界面一直显示“”“正在加载”
+ * 点已集成安装的云端硬盘，也跳转到play 商店页面，界面一直显示“”“正在加载”
 
 
 
