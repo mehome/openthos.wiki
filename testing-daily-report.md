@@ -3,10 +3,18 @@
 
 1. CTS 結果收集，上传至https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
 2. 学习CTS相关知识
-3. 下载remix_x86_64_eng版本，dd到u盘安装未果。陈一璋在windows上重做镜像安装盘，修改安装方式为legacy.再次尝试安装
-4. 测试remix版本，
-   问题：1）命令行界面时间超长，误认为无响应呢
-        2）图形安装界面点[下一步]后响应迟頓，
+3. 下载remix_x86_64_eng版本，dd到u盘安装未果。陈一璋在windows上重做镜像安装盘，修改安装方式为legacy.再次尝试安装.
+3.1.  Resident mode 测试remix版本，
+问题：1）命令行界面时间超长，误认为无响应呢
+     2）图形安装界面点[下一步]后响应迟頓，
+     3）进入系统后点任何一APP，约5分钟左右才会有相应反应。多点击几次系统会重启
+3.2 Guest mode 测试remix版本
+问题：1）安装QQbrower浏览器，提示：“您的手机CPU类型与当前安装的浏览器版本不相符，立即下载相符版本？”----------注意提示中提到的是手机。
+2）
+
+
+
+
 
 
 **今日文档**
