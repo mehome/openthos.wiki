@@ -1,8 +1,9 @@
 ##20160108工作日志
 **今日工作**
 
-1. CTS 結果收集，上传至[[https://github.com/openthos/testing-analysis/tree/master/CTS-testresult]]
+1. CTS 結果收集，上传至https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
 2. 
+
 **明日计划**
 
 1.CTS rc8-user版本测试 及结果收集
