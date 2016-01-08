@@ -18,7 +18,7 @@
  * 百度云安装后打开时提示“百度云”已停止运行
  * 水果忍者安装后打开时提示“水果忍者”已停止运行
  * 开心消消乐- 通过文件管理器，利用APK包安装提示“your current game version is illegal.please download the offical version.”.APP应用黑屏显示,点关闭按钮可正常关闭此APP
- * 点已集成安装的mx player，时提示“mx player”已停止运行
+ * 点已集成安装的mx player时提示“mx player”已停止运行
  * 点已集成安装的you tube，先跳转到play 商店页面，界面一直显示“”“正在加载”
  * 点已集成安装的云端硬盘，跳转到play 商店页面，界面一直显示“”“正在加载”
  * 点已集成安装的文档，跳转到play 商店页面，界面一直显示“”“正在加载”。文档无法使用
