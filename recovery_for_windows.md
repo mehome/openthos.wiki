@@ -2,3 +2,14 @@
 1.实现android-x86 6.0编译（android_x86_64 eng)和安装，并可以开启多窗口模式  
 2.收到吴老师的recovery for windows设计样图  
 3.更新wiki信息和multiwin-analysis信息  
+
+
+#20160107工作报告
+1.下载tieto源代码  
+2.对比aosp4.4源码，分析tieto am源码异同，更新了github内容  
+
+
+#20160108工作报告
+1.对比aosp4.4源码，分析tieto wm源码异同，更新了github内容  
+2.开会讨论当前工作进度  
+3.更新了recovery for windows文档  
