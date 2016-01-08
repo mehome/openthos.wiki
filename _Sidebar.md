@@ -17,6 +17,7 @@
 * AOSP相关
  + [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
  + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
+ + [[Android CM CyanogenMod]]
 * android-x86相关
  + [[android x86 仓库及分支]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
