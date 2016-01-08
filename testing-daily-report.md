@@ -2,16 +2,11 @@
 **今日工作**
 
 1. CTS 結果收集，上传至https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
-2. 
-
-**明日计划**
-
-1.CTS rc8-user版本测试 及结果收集
-2.查看CTS相关资料，学习分析CTS测试结果
-3.自动化工具及框架调研
+2. 学习CTS相关知识
+3. 下载remix_x86_64_eng版本，dd到u盘安装未果。陈一璋在windows上重做镜像安装盘，修改安装方式为legacy.再次尝试安装
+4. 测试remix版本，
 
 **今日文档**
-
 1、撰写 
 2、阅读 [[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
 3、推荐 
