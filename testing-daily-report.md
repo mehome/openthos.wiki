@@ -1,3 +1,22 @@
+##20160108工作日志
+**今日工作**
+
+1. CTS 結果收集，上传至[[https://github.com/openthos/testing-analysis/tree/master/CTS-testresult]]
+2. 
+**明日计划**
+
+1.CTS rc8-user版本测试 及结果收集
+2.查看CTS相关资料，学习分析CTS测试结果
+3.自动化工具及框架调研
+
+**今日文档**
+
+1、撰写 
+2、阅读 [[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
+3、推荐 
+4、收集 
+5、想看 
+
 ##20160107工作日志
 **今日工作**
 
