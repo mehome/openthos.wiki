@@ -4,7 +4,7 @@
 
 ## 了解情况
 你可以在 wiki主页面看到 Android 项目的[[背景和目标|openthos-smallgoal]]。
-并在 https://github.com/openthos　上看到目前已经存在的一些项目，目前参与的一些[[开发者|developer-list]]。
+并在 [[https://github.com/openthos]]上看到目前已经存在的一些项目，目前参与的一些[[开发者|developer-list]]。
 
 ## 开始学习
  - 访问[[wiki首页|Home]]中的**"学习资料"**一栏，学习如何用markdown撰写文档，学习git, github的使用，了解android的基本开发
