@@ -5,7 +5,7 @@
 | [[吴琼]]   | tsingstone | ui-ux | 界面/视觉/交互设计 |
 | [[罗浩]]   | ladehunter | android-x86-analysis | android-x86分析/系统定制 |
 | [[陈一璋]]  | chenyizhang | customized-android-analysis | wimlib/系统定制 |
-| [[包钧圳]]  |  owenbjz    | recovery-for-android-x86 mutliwin-analysis  |  recovery实现/多窗口分析 |
+| [[包钧圳]]  |  owenbjz    | recovery-win-system mutliwin-analysis  |  recovery实现/多窗口分析 |
 | [[谢仲天]]  |  zhongtianperson    | mutliwin-analysis  |  多窗口分析 |
 | [[刘明明]]   |  eva980636   |  app-testing-results   | 系统测试分析 |
 | [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
