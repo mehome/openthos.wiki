@@ -14,3 +14,8 @@
 
 - [Android恶意代码分析与渗透测试](http://item.jd.com/11741429.html)
 
+- [ARMLinux内核源码剖析](http://item.jd.com/11500192.html)
+
+    关键字： ARMLinux， 内核调用
+
+    描述： 亮点是如何使用内核，一般内核书很少讲这一部分
