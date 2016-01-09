@@ -28,6 +28,7 @@ https://github.com/openthos/app-testing-results 是我们测试app能否在opent
  - [[2016年计划|2016-work-manpower-plan]]中列出了准备要做的事情，如果你有感兴趣的，请联络 yuchen AT tsinghua.edu.cn　申请加入!
  - [[新的挑战|new_task]]列出了一些想法，有些简单，有些复杂一些，如果你有感兴趣的，请联络 yuchen AT tsinghua.edu.cn　申请加入!
  - 你还有自己的想法？欢迎！，请联络 yuchen AT tsinghua.edu.cn　申请加入!
+
 ## 奉献代码
 源码在哪里？　我们很喜爱查看你提交的更改，所以请将源码拷贝下来，选择一个 bug 或者功能特性，然后开始编写。注意，你提交的补丁越小越定向，将越有益于我们查看。
 
