@@ -1,6 +1,14 @@
 #参与步骤
 
-感谢你看到这里！这里有几个方法能够让你介入并帮助我们改善openthos。你可以在 wiki主页面看到 Android 项目的背景和我们的目标。
+感谢你看到这里！这里有几个方法能够让你介入并帮助我们改善openthos。
+
+## 了解情况
+你可以在 wiki主页面看到 Android 项目的[[背景和目标|openthos-smallgoal]]。
+并在 https://github.com/openthos　上看到目前已经存在的一些项目，目前参与的一些[[开发者|developer-list]]。
+
+## 开始学习
+ - 访问[[wiki首页|Home]]中的**"学习资料"**一栏，学习如何用markdown撰写文档，学习git, github的使用，了解android的基本开发
+ -  访问[[wiki首页|Home]]中的**"新手入门"**一栏，找一台安装了ubuntu linux的机器，开始尝试配置/编译/运行 android-x86吧。
 
 ## 报告错误
 
