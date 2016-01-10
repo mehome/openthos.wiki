@@ -21,6 +21,9 @@ make -j8
 ```
 ## kvm相关
 
+## 编译linux kernel及制作initrd
+ - [编译linux kernel及制作initrd ( by quqi99 )](http://blog.csdn.net/quqi99/article/details/8546687)
+
 ## 运行kernel 
 ### 只运行kernel
 ```
