@@ -23,6 +23,7 @@ make -j8
 
 ## 编译linux kernel及制作initrd
  - [编译linux kernel及制作initrd ( by quqi99 )](http://blog.csdn.net/quqi99/article/details/8546687)
+ - https://github.com/chyyuu/tiny_linux_ChildIsTalent
 
 在ramdisk目录下，建立了所需文件后，可通过如下命令生成ramdisk
 ```
