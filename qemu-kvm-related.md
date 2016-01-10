@@ -21,7 +21,14 @@ make -j8
 ```
 ## kvm相关
 
-## 编译linux kernel及制作initrd
+## mesa 相关
+### setup env
+```
+sudo apt-get build-dep mesa 
+```
+
+## kernel/initrd 相关
+### 编译linux kernel及制作initrd
  - [编译linux kernel及制作initrd ( by quqi99 )](http://blog.csdn.net/quqi99/article/details/8546687)
  - https://github.com/chyyuu/tiny_linux_ChildIsTalent
 
