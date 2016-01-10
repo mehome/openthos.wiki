@@ -64,6 +64,7 @@
    * [Details of android source code](http://elinux.org/Master-android)
    * [[build-kernel-cmds]]
    * [[hal-diff-about-two-file|haldiff-about-two-file]]
+   * [[qemu/kvm相关|qemu-kvm-related]]
 
 **相关(Related)**
 * [[gpt相关简介]]
