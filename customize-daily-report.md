@@ -1,3 +1,13 @@
+##2016-01-10工作内容
+1.尝试安装GMS，在一个国外网站下载了一个[apk形式的GMS](http://www.androidapksfree.com/apk/google-play-services-8-4-89-2428711-030-android-2-3-apk-download/),并从同一来源下载了[GooglePlay store](http://www.androidapksfree.com/apk/google-play-store-apk-latest-version-download/)。安装之后能够进入GooglePlay store并选择安装app，但无论选择何种app，安装都会卡在正在下载。通过网络查找了一些相关问题，感觉是下载apk的目标地址被墙且hosts无效。另外尝试了android-x86官网提供的镜像的GooglePlay功能，同样无法使用。但根据之前和黄志伟的谈话，他自己说他提供的镜像这部分功能理应是正常的。
+
+2.探索了通过shell安装apk的方法，希望通过此法能够解决一些无法预先植入系统的apk问题
+
+3.继续查找了Microsoft office。通过1中提到的环境运行Microsoft office mobile能够成功通过点击对应项目（word，excel，PowerPoint）进入GooglePlay，但页面显示所在国家或地区无法购买或安装，解决方法未知。
+
+
+
+
 ##2016-01-06工作内容
 1.尝试将以前修改过的install.img文件进行进一步合理化修正，保证今后的img能够更好地进行安装。
 
