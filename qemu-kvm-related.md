@@ -24,6 +24,10 @@ make -j8
 ## 编译linux kernel及制作initrd
  - [编译linux kernel及制作initrd ( by quqi99 )](http://blog.csdn.net/quqi99/article/details/8546687)
 
+```
+cd ramdisk
+find . -print0 | cpio --null -ov --format=newc | gzip -9 > ../initrd-new3.img.gz
+```
 ## 运行kernel 
 ### 只运行kernel
 ```
