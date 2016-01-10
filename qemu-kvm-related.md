@@ -30,7 +30,7 @@ sudo apt-get build-dep mesa
  - http://glew.sourceforge.net/ need by mesa-demos
  - git://anongit.freedesktop.org/mesa/drm need by mesa
  - http://nouveau.freedesktop.org/wiki/InstallNouveau/
- - http://cgit.freedesktop.org/mesa/demos mesa-demos
+ - http://cgit.freedesktop.org/mesa/demos mesa-demos //need apt-get install libglew-dev
 
 ## kernel/initrd 相关
 ### 编译linux kernel及制作initrd
