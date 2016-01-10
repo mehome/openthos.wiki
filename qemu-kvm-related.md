@@ -4,4 +4,24 @@
 ###编译/安装qemu
  - http://qemu-project.org/Hosts/Linux
 
+```
+sudo apt-get install git libglib2.0-dev libfdt-dev libpixman-1-dev zlib1g-dev
+sudo apt-get install git-email
+sudo apt-get install libaio-dev libbluetooth-dev libbrlapi-dev libbz2-dev
+sudo apt-get install libcap-dev libcap-ng-dev libcurl4-gnutls-dev libgtk-3-dev
+sudo apt-get install librbd-dev librdmacm-dev
+sudo apt-get install libsasl2-dev libsdl1.2-dev libseccomp-dev libsnappy-dev libssh2-1-dev
+sudo apt-get install libvde-dev libvdeplug-dev libvte-2.90-dev libxen-dev liblzo2-dev
+sudo apt-get install valgrind xfslibs-dev 
+sudo apt-get install libnfs-dev libiscsi-dev
+cd qemu
+mkdir -p bin/debug/native
+../../../configure --target-list=x86_64-softmmu --enable-debug
+make -j8
+```
 ## kvm相关
+
+## 运行kernel 
+```
+./qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -kernel ./linux-image/boot/vmlinuz-4.4.0-040400rc8-generic -append "console=ttyS0" -serial stdio
+```
