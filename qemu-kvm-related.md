@@ -22,6 +22,11 @@ make -j8
 ## kvm相关
 
 ## 运行kernel 
+### 只运行kernel
 ```
 ./qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -kernel ./linux-image/boot/vmlinuz-4.4.0-040400rc8-generic -append "console=ttyS0" -serial stdio
+```
+### 运行kernel+ramdisk
+```
+./qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -kernel ./linux-image/boot/vmlinuz-4.4.0-040400rc8-generic -initrd ./qemu_debug_linux/rootfs_64.img.gz -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio
 ```
