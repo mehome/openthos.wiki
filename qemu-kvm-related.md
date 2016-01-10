@@ -38,3 +38,20 @@ find . -print0 | cpio --null -ov --format=newc | gzip -9 > ../initrd-new3.img.gz
 ```
 ./qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -kernel ./linux-image/boot/vmlinuz-4.4.0-040400rc8-generic -initrd ./qemu_debug_linux/rootfs_64.img.gz -append "root=/dev/ram rdinit=/sbin/init console=ttyS0" -serial stdio
 ```
+
+### 加载ko
+```
+ # ls lib/modules/4.4.0-040400rc8-generic/kernel/drivers/gpu/drm/virtio/
+virtio-gpu.ko
+/ # modprobe virtio-gpu
+[   63.943318] [drm] Initialized drm 1.1.0 20060810
+# lsmod
+virtio_gpu 53248 0 - Live 0xffffffffc00d3000
+ttm 94208 1 virtio_gpu, Live 0xffffffffc0059000
+drm_kms_helper 135168 1 virtio_gpu, Live 0xffffffffc0097000
+sysimgblt 16384 1 drm_kms_helper, Live 0xffffffffc0090000
+sysfillrect 16384 1 drm_kms_helper, Live 0xffffffffc0089000
+syscopyarea 16384 1 drm_kms_helper, Live 0xffffffffc0082000
+fb_sys_fops 16384 1 drm_kms_helper, Live 0xffffffffc007b000
+drm 360448 3 virtio_gpu,ttm,drm_kms_helper, Live 0xffffffffc0000000
+```
