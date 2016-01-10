@@ -26,6 +26,9 @@ make -j8
 ```
 sudo apt-get build-dep mesa 
 ```
+### related libs
+ - http://glew.sourceforge.net/ need by libdrm
+ - git://anongit.freedesktop.org/mesa/drm need by mesa
 
 ## kernel/initrd 相关
 ### 编译linux kernel及制作initrd
