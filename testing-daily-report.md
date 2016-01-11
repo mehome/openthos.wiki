@@ -1,7 +1,7 @@
 ##20160111工作日志
 **今日工作**
 
-1. 学习[[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
+1. 查看学习[[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
 2. 查看git上文章。下午回公司开会 
 
 **明日计划**
