@@ -13,3 +13,9 @@
 1.对比aosp4.4源码，分析tieto wm源码异同，更新了github内容  
 2.开会讨论当前工作进度  
 3.更新了recovery for windows文档  
+
+
+#20160111工作报告
+1.根据之前吴老师发送的框架图修改APP  
+2.根据谢仲天同学的email了解了CM开发情况  
+3.对recovery for windows的整体框架进行调整，由原来的对话框变为窗口模式（需要1个工作日）  
