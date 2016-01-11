@@ -32,6 +32,11 @@ sudo apt-get build-dep mesa
  - http://nouveau.freedesktop.org/wiki/InstallNouveau/
  - http://cgit.freedesktop.org/mesa/demos mesa-demos //need apt-get install libglew-dev
 
+### 编译android-x86中的mesa
+```
+mmm -j8 --trace external/mesa/ 2>&1|tee /tmp/make.log
+```
+
 ## kernel/initrd 相关
 ### 编译linux kernel及制作initrd
  - [编译linux kernel及制作initrd ( by quqi99 )](http://blog.csdn.net/quqi99/article/details/8546687)
