@@ -5,7 +5,7 @@
 2. 抓取各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
 3. final-user版本各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
 4. 此版发现的问题均提交至https://github.com/openthos/app-testing-results/issues
-  ###如以下几个问题
+  **如以下几个问题**
 
  -1)QQ music 无法下载声音，只能播放本地音乐。后期需考虑APP识别有线网线，而非只支持WIFI和gms
 
