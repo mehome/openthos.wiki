@@ -17,6 +17,11 @@ sudo apt-get install libnfs-dev libiscsi-dev
 cd qemu
 mkdir -p bin/debug/native
 ../../../configure --target-list=x86_64-softmmu --enable-debug
+
+OR
+# because now virgl opt is in gtk
+../../../configure --target-list=x86_64-softmmu --enable-debug ­­--enable-gtk --with-gtkabi=3.0 ­­--enable-kvm
+
 make -j8
 ```
 ## kvm相关
@@ -74,8 +79,9 @@ fb_sys_fops 16384 1 drm_kms_helper, Live 0xffffffffc007b000
 drm 360448 3 virtio_gpu,ttm,drm_kms_helper, Live 0xffffffffc0000000
 ```
 
+run android-x86
 ```
-/home/chyyuu/develop/qemu-related/qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 4G -cdrom /media/chyyuu/opt2/android-x86/out/target/product/x86_64/android_x86_64.iso
+/home/chyyuu/develop/qemu-related/qemu/bin/test/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 4G -cdrom /media/chyyuu/opt2/android-x86/out/target/product/x86_64/android_x86_64.iso -device virtio-gpu-pci,virgl -display gtk,gl=on -device virtio-mouse-pci -device virtio-keyboard-pci -d guest_errors -serial stdio
 ```
 ## 备注
 ### 加上 virgl
