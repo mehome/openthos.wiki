@@ -34,7 +34,7 @@
  + [[android x86-5.1定制|android x86 iso custom]]
  + [[android-x86-5.1-cts测试|cts测试]]
  + [[android-x86 logcat info|get dmesg logcat info android x86]]
-
+ + [[android-x86 分析|android-x86-analysis]]
 
  
 **[[Troubleshooting]]**
