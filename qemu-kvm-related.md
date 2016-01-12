@@ -74,6 +74,9 @@ fb_sys_fops 16384 1 drm_kms_helper, Live 0xffffffffc007b000
 drm 360448 3 virtio_gpu,ttm,drm_kms_helper, Live 0xffffffffc0000000
 ```
 
+```
+/home/chyyuu/develop/qemu-related/qemu/bin/debug/native/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 4G -cdrom /media/chyyuu/opt2/android-x86/out/target/product/x86_64/android_x86_64.iso
+```
 ## 备注
 ### 加上 virgl
 
