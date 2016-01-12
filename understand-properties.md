@@ -152,8 +152,7 @@ root@x86_64:/ # getprop
 [ro.product.cpu.abilist64]: [x86_64,arm64-v8a]
 [ro.product.device]: [x86_64]
 [ro.product.locale]: [en-US]
-[ro.product.manufacturer]: [
-QEMU]
+[ro.product.manufacturer]: [QEMU]
 [ro.product.model]: [Standard PC (i440FX + PIIX, 1996)]
 [ro.product.name]: [android_x86_64]
 [ro.radio.noril]: [no]
