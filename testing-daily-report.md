@@ -1,3 +1,23 @@
+##20160112工作日志
+**今日工作**
+
+1. 在两台机器上进行final-user版本测试 
+2. 抓取各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
+3. final-user版本各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
+4. 此版发现的问题均提交至https://github.com/openthos/app-testing-results/issues，如以下几个问题
+
+ -1、QQ music 无法下载声音，只能播放本地音乐。后期需考虑APP识别有线网线，而非只支持WIFI和gms
+ -2、 在以下四种情况下rotation功能失效
+
+  重启;休眠唤醒后;新安装APP;一段时间不操作再次打开竖屏程序时又回到竖屏
+
+ -3、设置-语言-中文（简体）后有的APP仍为英文显示，如note，打开后菜单项均为英文
+ -4、删除预安装的APP后，APP图标仍在，打开后不停提示“*APP已停止运行”。无法进行其他操作，重启后恢复正常
+
+**明日计划**
+CTS学习及分析 
+----------------------------------------------------------------------------------------------------------------------
+
 ##20160111工作日志
 **今日工作**
 
@@ -50,7 +70,7 @@ Recovery for window APP测试
 ##20160107工作日志
 **今日工作**
 
-1. rc8-user版本功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
+1. rc8-user版本功能测试，抓取各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
    各目录下有单个APP的测试结果，详见每个目录下的test-record.txt文件
 2. rc8-user版本各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
 3. 此版本去除了手机应用 phone,message,contacts
@@ -77,7 +97,7 @@ Recovery for window APP测试
 
 ##20160106工作日志
 1. 收集rc8-eng版CTS测试结果，上传至：https://github.com/openthos/testing-analysis/tree/master/CTS-testresult
-2. 进行rc8-eng功能测试，抓紧各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
+2. 进行rc8-eng功能测试，抓取各个APP-log信息，并分别上传至各目录.地址：https://github.com/openthos/app-testing-results/
    各目录下有单个APP的测试结果，详见每个目录下的test-record.txt文件
 3. rc8-eng各APP测试结果汇总详见： https://github.com/openthos/app-testing-results/blob/master/app-lists.md
 4. 安装修改后的百度云apk包，安装后可以使用。可以将此包集成到发布版本中。如自己用下载的包安装仍无法使用。
