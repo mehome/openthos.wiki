@@ -7,7 +7,7 @@
 4. 此版发现的问题均提交至https://github.com/openthos/app-testing-results/issues
   **如以下几个问题**
 
- -1)QQ music 无法下载声音，只能播放本地音乐。后期需考虑APP识别有线网线，而非只支持WIFI和gms
+ -1)QQ music 无法下载声音，只能播放本地音乐。后期需考虑APP识别有线网线，而非只支持WIFI和流量
 
  -2)在以下四种情况下rotation功能失效
 
