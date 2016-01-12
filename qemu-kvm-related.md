@@ -271,3 +271,19 @@ index 11e39d3..cab69fb 100644
 
 #### libdrm
 没有啥变化
+
+## Troubleshooting
+### Error: uvesafb cannot reserve memory in qemu/kvm
+Solution:
+```
+Check if you forgot to remove any vga=xxx kernel parameter -- this overrides the UVESA framebuffer with a standard VESA one.
+Or try to add "video=vesa:off vga=normal" to kernel cmdline.
+```
+
+### Error: "pci_root PNP0A08:00 address space collision + Uvesafb cannot reserve memory"
+Solution:
+```
+This occurs on the qemu; whether it also occurs on other systems is unknown. Even without another framebuffer interfering with the uvesafb setup, uvesafb cannot reserve the necessary memory region.
+You can fix this issue by adding the following to the kernel parameters in your bootloader's configuration.
+pci=nocrs
+```
