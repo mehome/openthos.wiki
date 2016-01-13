@@ -13,7 +13,7 @@
 
 **今日文档**
 
-1、撰写 [[https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
+1、撰写 [[CTS 结果分析 |https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
 2、阅读 [[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
 3、推荐 
 4、收集 
