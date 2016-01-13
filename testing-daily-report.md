@@ -8,10 +8,7 @@
  -2、结合源代码以及Failure Details的信息找原因
   第二种方法牵扯到找测试源代码的问题，这就要对CTS源码目录以及相应生成物的命名有一定的了解。需要学习研究:android build system、CTS源码、makefile。
 2. 参加openthos技术交流会议
-3. 办公机ubuntu系统上安装studio，为CTS学习分析
-
-**明日计划**
-
+3. 办公机ubuntu系统上安装studio，学习分析android build system
  
 
 ##20160112工作日志
