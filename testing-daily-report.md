@@ -15,7 +15,7 @@
 
 1、撰写 [[CTS 结果分析 |https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
 2、阅读 [[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
-3、推荐 [[CTS测试 |http://blog.csdn.net/zjujoe/article/details/5640461]]
+3、推荐 [[CTS 测试研究 |http://blog.csdn.net/zjujoe/article/details/5640461]]
 4、收集 
 5、想看  
 
