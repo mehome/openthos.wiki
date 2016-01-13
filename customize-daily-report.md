@@ -1,3 +1,8 @@
+##2016-01-13工作内容
+1.找到了编译过程中生成system.img文件的语句位置，进行了修改尝试并成功。方便了对system镜像的扩充。
+
+2.尝试了陈老师说的FlashGordon刷写opengapps，FLashGordon无法安装（卡在install），原因未知。
+
 ##2016-01-12工作内容
 1.修改了install.img，使之能够正常安装在skylake-based CPU的机器上。
 
