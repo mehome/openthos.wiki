@@ -1,3 +1,3 @@
 
 ## related info
-https://wiki.linaro.org/WorkingGroups/Middleware/Graphics/
+ - https://wiki.linaro.org/WorkingGroups/Middleware/Graphics/
