@@ -9,7 +9,15 @@
   第二种方法牵扯到找测试源代码的问题，这就要对CTS源码目录以及相应生成物的命名有一定的了解。需要学习研究:android build system、CTS源码、makefile。
 2. 参加openthos技术交流会议
 3. 办公机ubuntu系统上安装studio，学习分析android build system
- 
+
+
+**今日文档**
+
+1、撰写 [[https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
+2、阅读 [[CTS测试 |https://source.android.com/compatibility/cts/index.html]]
+3、推荐 
+4、收集 
+5、想看  
 
 ##20160112工作日志
 **今日工作**
