@@ -3,6 +3,7 @@
 
 1. 研究分析CTS结果，分析的方法有两种：
  -1、可以直接从Failure Details找原因；（个人感觉应该难度较大）
+
  -2、结合源代码以及Failure Details的信息找原因
   第二种方法牵扯到找测试源代码的问题，这就要对CTS源码目录以及相应生成物的命名有一定的了解。需要学习研究:android build system、CTS源码、makefile。
 2. 参加openthos技术交流会议
