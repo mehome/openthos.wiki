@@ -1,5 +1,5 @@
 ##**Android-x86 项目** 
-这个项目的目的是将Android开源项目移植到x86平台,原名为“[patch hosting for android x86 support](https://code.google.com/p/patch-hosting-for-android-x86-support/)。原计划是在开源社区的支持下为android x86主机应用不同的补丁。
+> 这个项目的目的是将Android开源项目移植到x86平台,原名为“[patch hosting for android x86 support](https://code.google.com/p/patch-hosting-for-android-x86-support/)。原计划是在开源社区的支持下为android x86主机应用不同的补丁。
 创建了这个项目几个月后,我们发现我们可以不仅仅只提供补丁。所以我们决定创建代码库为不同的x86平台提
 供支持,并设搭建了git服务器。
 
@@ -50,7 +50,7 @@
 older [news](http://www.android-x86.org/changelog)....
 
 ##**项目目标**##
-开始是为了Android能够运行在Eee PC平台，后来演变为为整个x86平台提供运行Android的解决方案。
+> 开始是为了Android能够运行在Eee PC平台，后来演变为为整个x86平台提供运行Android的解决方案。
 
 ##**截图**##
 ![Surf the Internet](http://img.blog.csdn.net/20151227211217439)
@@ -73,10 +73,10 @@ older [news](http://www.android-x86.org/changelog)....
    - Lenovo ThinkPad x61 Tablet
 
 
-通过i915驱动可以设置原始分辨率。 这些都得益于linux kernel 2.6.29之后的KMS（kenrel mode setting）特性。
+  通过i915驱动可以设置原始分辨率。 这些都得益于linux kernel 2.6.29之后的KMS（kenrel mode setting）特性。
 
 ##**特性**##
-最新版本拥有一下特性：
+> 最新版本拥有一下特性：
 
  - Kernel 4.0, KMS enable 
  - Wifi support with GUI 支持图形界面wifi配置
@@ -96,10 +96,10 @@ older [news](http://www.android-x86.org/changelog)....
  - G-sensor  重力感应传感器的支持
  
 ##**源代码**##
-我们提供了一个完整的、可兼容和可运行的源代码树。从[获取源代码](http://www.android-x86.org/getsourcecode)查找如何使用它。
+> 我们提供了一个完整的、可兼容和可运行的源代码树。从[获取源代码](http://www.android-x86.org/getsourcecode)查找如何使用它。
 **note：**我的CSDN博客[andriod-x86 移植项目---获取源码](http://blog.csdn.net/punk_lover/article/details/50409431) 获得帮之。
 
-你也可以[在线浏览代码](http://sourceforge.net/projects/android-x86/) 。
+>你也可以[在线浏览代码](http://sourceforge.net/projects/android-x86/) 。
 
 ##**进展（2015/12）**##
  **当下正在做的事情**
@@ -119,7 +119,7 @@ older [news](http://www.android-x86.org/changelog)....
    - test out all default applications  测试所有的默认应用程序
 
   **加入我们**
-   如果你对PC或者上网本上跑一个Android系统感兴趣，考虑想加入我们。 [请联系我们](http://www.android-x86.org/contact) 欢迎你的到来！！
+   >如果你对PC或者上网本上跑一个Android系统感兴趣，考虑想加入我们。 [请联系我们](http://www.android-x86.org/contact) 欢迎你的到来！！
 
 ##贡献者##
 
@@ -138,4 +138,4 @@ older [news](http://www.android-x86.org/changelog)....
   - Sebastian Albrecht from [Vancouver special](http://yourvancouverrealestate.ca/vancouver-special/), [Lorne Marr](http://foliovision.com/2013/02/lorne-marr), [Toronto Realtor](http://ellidavis.com/) Elli Davis, and Chantal Marr from No medical life insurance for their support.	
 
 
-当然,还有其他的人给予的帮助。但是有太多的电子邮件,通过每个电子邮件找到相关的人名单这对我来说是非常困难的。所以,如果你认为我们错过了你的名字,请邮件通知我们（联系我们android-x86.org）.
+> 当然,还有其他的人给予的帮助。但是有太多的电子邮件,通过每个电子邮件找到相关的人名单这对我来说是非常困难的。所以,如果你认为我们错过了你的名字,请邮件通知我们（联系我们android-x86.org）.
