@@ -1,3 +1,28 @@
+##20160114工作日志
+**今日工作**
+
+1. 继续研究分析CTS结果，
+结果汇总中数据如下，看到pass数仅为不仅四万，而not executed数达到15万。pass率不足五分之一
+Tests Passed	37105
+Tests Failed	3535
+Tests Timed out	0
+Tests Not Executed	159521
+
+分析发现CTS 5.1版本共含有21个plan。结果中的Test Package共211个，其中有105个package重复出现。去掉重复数据后结果如下，pass率提高至三分之一：
+Tests Passed	37105
+Tests Failed	3535
+Tests Timed out	0
+Tests Not Executed 59450	总用例数为100090
+
+
+**今日文档**
+
+1、撰写 [[CTS 结果分析 |https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
+2、阅读 [[CTS测试结果分析 |http://blog.csdn.net/chengfuyong001/article/details/8720287]]
+3、推荐 [[ CTS测试研究之一二三|http://blog.csdn.net/zjujoe/article/details/5673469]]
+4、收集 
+5、想看  
+
 ##20160113工作日志
 **今日工作**
 
