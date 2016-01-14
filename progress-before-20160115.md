@@ -174,7 +174,7 @@
 #### 细节
  - [x] 分析现有multi-win设计实现
  - [x] 在物理机中运行打开并运行android-marshmallow的支持multi-win的功能
- - [x] 在模拟器中运行支持multi-win的androi-x86-4.4
+ - [x] 在模拟器中运行支持multi-win的android-4.4
  - [ ] 分析现有multi-win设计实现细节，写出分析文档
  - [ ] 在模拟器/物理机中运行支持multi-win的android-x86-4.4
  - [ ] 在模拟器/物理机中运行支持multi-win的android-x86-5.1
