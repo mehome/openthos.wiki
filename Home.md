@@ -26,7 +26,7 @@
  + [[2016年的大计划|2016-work-manpower-plan]]
  + [[新挑战|new_task]]
 * 开发指导--android-x86相关
- + [[android-x86 仓库及分支]]
+ + [[android x86 源码获取]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
  + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
  + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
