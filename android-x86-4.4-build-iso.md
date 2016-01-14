@@ -6,8 +6,9 @@
 
 ##环境搭建
 
-Android-x86的编译在Android编译的基础少还需要一些其余工具。编译过程中若缺少工具会得到错误提示，根据提示对工具进行补全即可。另外Android需要Oracle或者Sun版本的JDK1.6进行编译。其他版本的JDK均不可用。
-
+Android-x86的编译在Android编译的基础少还需要一些其余工具。编译过程中若缺少工具会得到错误提示，根据提示对工具进行补全即可。另外Android需要Oracle或者Sun版本的JDK1.6进行编译，其他版本的JDK均不适用与Android 4.0 版本；
+环境搭建，谷歌官方建议使用ubuntu系统，我们大多数使用ubunut-14.04 64位版本（我在ubuntu-15.10上试过也ok）；
+在已经拥有的ubuntu系统搭建使用oracle-JDK1.6的Android系统编译环境
 
 ##事前准备
 
