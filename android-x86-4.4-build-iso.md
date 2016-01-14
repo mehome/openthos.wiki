@@ -1,14 +1,14 @@
 ﻿
 ##源码版本
 
-本文档基于对陈老师下载的Android-x86-4.4版本及内核进行编译的过程撰写。其余版本不保证效果。
+* 本文档基于对陈老师下载的Android-x86-4.4版本及内核进行编译的过程撰写。其余版本不保证效果。
 
 
 ##环境搭建
 
-Android-x86的编译在Android编译的基础少还需要一些其余工具。编译过程中若缺少工具会得到错误提示，根据提示对工具进行补全即可。另外Android需要Oracle或者Sun版本的JDK1.6进行编译，其他版本的JDK均不适用与Android 4.0 版本；
-环境搭建，谷歌官方建议使用ubuntu系统，我们大多数使用ubunut-14.04 64位版本（我在ubuntu-15.10上试过也ok）；
-在已经拥有的ubuntu系统搭建使用 [oracle-JDK1.6的Android系统编译环境](http://blog.csdn.net/punk_lover/article/details/50515599)
+* Android-x86的编译在Android编译的基础少还需要一些其余工具。编译过程中若缺少工具会得到错误提示，根据提示对工具进行补全即可。另外Android需要Oracle或者Sun版本的JDK1.6进行编译，其他版本的JDK均不适用与Android 4.0 版本；
+* 环境搭建，谷歌官方建议使用ubuntu系统，我们大多数使用ubunut-14.04 64位版本（我在ubuntu-15.10上试过也ok）；
+* 在已经拥有的ubuntu系统搭建使用 [oracle-JDK1.6的Android系统编译环境](http://blog.csdn.net/punk_lover/article/details/50515599)
 
 ##事前准备
 
@@ -37,7 +37,7 @@ make iso_img -jX
 
 ##遇到的问题
 
--编译内核
+* 编译内核
 
 编译内核的时候遇到了以下问题：
 
@@ -55,7 +55,7 @@ make iso_img -jX
 2. drivers/net/wireless/brcm80211/brcmfmac/内多个文件的编译错误
 解决方法：错误发生原因在于sdio.h这个文件与其他文件版本不符。其他文件使用的均为Linux4.1.x版本的定义内容，但该文件仍保持Linux4.0.8版本的内容。通过查阅源码，将该文件与Linux4.1版本的文件进行对比，将内容进行修改使之与4.1版本保持一致即可编译通过。
 
--生成ISO
+* 生成ISO
 
 安装 squashfs-tools可以减少iso size  
 `sudo apt-get install squashfs-tools`
