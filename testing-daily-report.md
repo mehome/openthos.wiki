@@ -3,7 +3,7 @@
 
 1. 继续研究分析CTS结果，
 结果汇总中数据如下，看到pass数仅为不仅四万，而not executed数达到15万。pass率不足五分之一
--Tests Passed	37105
+|Tests Passed	|37105|
 -Tests Failed	3535
 -Tests Timed out	0
 -Tests Not Executed	159521
