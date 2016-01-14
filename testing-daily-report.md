@@ -9,7 +9,7 @@
 
 **今日文档**
 
-1、撰写 [[CTS 结果分析 |https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%20%E7%BB%93%E6%9E%9C%E5%88%86%E6%9E%90.md]]
+1、撰写 [[CTS 结果分析 |https://github.com/openthos/testing-analysis/wiki/CTS-5.1testResult.xml%E5%88%86%E6%9E%90]]
 2、阅读 [[CTS测试结果分析 |http://blog.csdn.net/chengfuyong001/article/details/8720287]]
 3、推荐 [[ CTS测试研究之一二三|http://blog.csdn.net/zjujoe/article/details/5673469]]
 4、收集 
