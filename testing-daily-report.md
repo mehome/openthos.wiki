@@ -3,12 +3,12 @@
 
 1. 继续研究分析CTS结果，
 结果汇总中数据如下，看到pass数仅为不仅四万，而not executed数达到15万。pass率不足五分之一
------ | ---- | ----
+`----- | ---- | ----
 Tests Passed	|37105
 Tests Failed	|3535
 Tests Timed out	|0
 Tests Not Executed	|159521
-
+`
   分析发现CTS 5.1版本共含有21个plan。结果中的Test Package共211个，其中有105个package重复出现。去掉重复数据后结果如下，pass率提高至三分之一：
 ----- | ---- | ----
 -Tests Passed	37105
