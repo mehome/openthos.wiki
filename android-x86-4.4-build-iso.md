@@ -8,7 +8,7 @@
 
 Android-x86的编译在Android编译的基础少还需要一些其余工具。编译过程中若缺少工具会得到错误提示，根据提示对工具进行补全即可。另外Android需要Oracle或者Sun版本的JDK1.6进行编译，其他版本的JDK均不适用与Android 4.0 版本；
 环境搭建，谷歌官方建议使用ubuntu系统，我们大多数使用ubunut-14.04 64位版本（我在ubuntu-15.10上试过也ok）；
-在已经拥有的ubuntu系统搭建使用oracle-JDK1.6的Android系统编译环境
+在已经拥有的ubuntu系统搭建使用 [oracle-JDK1.6的Android系统编译环境](http://blog.csdn.net/punk_lover/article/details/50515599)
 
 ##事前准备
 
@@ -68,4 +68,3 @@ make iso_img -jX
 第二次编译使用了android-x86_usr版本作为编译目标，生成的ISO镜像可以进入系统和进行安装。但不管是live系统还是安装好的系统均在进入系统后即呈现无响应状态，任何按键均无反应。初步判断为编译目标选择上出了问题。
 
 第三次在对编译系统进行彻底初始化（在主目录使用make clean，在kernel目录使用make mrproper）后通过一次make完成对系统和kernel的编译并以android-x86_eng为目标生成iso。这次生成的iso在安装和live系统上都没有问题，安装完成的系统除去部分部件无法驱动大多数功能都能够实现，今后会对make成功和失败的原因中再作探讨。
-
