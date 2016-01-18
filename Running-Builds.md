@@ -1,16 +1,18 @@
-##Preparing
+# Running Builds
+
+## Preparing
 
 - An android_x86_64.img image which can boot into UEFI.
 - A PC whic can Boot in UEFI mode
 - A larger than 1GB USB disk
 
-###Creating bootable USB disk
+## Creating bootable USB disk
 
-####Howto on Windows
+### Howto on Windows
 
 Open android_x86_64.img with 7zip，and copy all files to your USB disk。
 
-####howto on linux
+### howto on linux
 
 You may create a bootable USB disk by
 
@@ -19,7 +21,7 @@ You may create a bootable USB disk by
     sudo dd if=android_x86_64.img of=your_usb_device（no partition number e.g. /dev/sdc)
 ```
 
-###Installation
+## Installation
 
 - 1.Bootint your USB disk in UEFI
 
@@ -46,7 +48,7 @@ You may create a bootable USB disk by
   - 4) Wait for installation complete and reboot.
   
   
-- 7.启动系统
+- 5.Boot system
 
   - Boot with rEFInd:If you have a rEFInd in your efi parition, the installer will add a menuentry for Android-x86 and you can boot with it.We suggest to use rEFInd as your bootmanager. For more information please read [rEFInd's home page](http://www.rodsbooks.com/refind/)
   - Boot with grub2：Enter your PC's setup and set all boot selection to disable. After you do that and reboot, you will enter grub2 and you can select a menuentry(openthos,openthos debug,windows) to boot the system you want.
