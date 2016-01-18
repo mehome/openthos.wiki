@@ -6,7 +6,7 @@ The Android-x86 source tree is located in a Git repository hosted by Android-x86
 
 ## Installing Repo
 
-Repo is a tool that makes it easier to work with Git in the context of Android. For more information about Repo, see the Developing section.
+Repo is a tool that makes it easier to work with Git in the context of Android-x86. For more information about Repo, see the [Google Developing section](https://source.android.com/source/developing.html).
 
 To install Repo:
 
