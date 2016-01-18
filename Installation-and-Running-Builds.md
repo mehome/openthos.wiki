@@ -12,7 +12,7 @@
 
 Open android_x86_64.img with 7zip，and copy all files to your USB disk。
 
-### howto on linux
+### Howto on linux
 
 You may create a bootable USB disk by
 
