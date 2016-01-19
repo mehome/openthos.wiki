@@ -32,11 +32,15 @@ Openthos wiki list
 	* hardware and software required
 	*  1 2 3
 * **Establishing a Build Environment**
+
         * [[Establishing a Build Environment(lollipop-x86)]]
+
 * **[[Downloading the Source|Downloading the source]]**
 
 * **How to Building the System**
+
         *[[Building the System(lollipop x86)]]
+
 * ....
 
 * **[[Troubleshootting|Known Issues]]**
