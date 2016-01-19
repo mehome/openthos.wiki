@@ -27,9 +27,7 @@ Openthos wiki list
 
 ### Download and building- luohao
 
-* **Requirements**
-	* hardware and software required
-	*  1 2 3
+* **[[Requirements]]**
 * **Establishing a Build Environment**
  * [[Establishing a Build Environment(lollipop-x86)]]
 
