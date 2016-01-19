@@ -1,1 +1,1 @@
-**在自己的笔记本电脑上使用openthos，能够编辑文档，编程，上网，看电影，玩游戏，代替ubuntu!**
+**Use openthos instead of Ubuntu on your laptop, you can edit documents, program, surf the Internet, watch movies, play games, and so on.**
