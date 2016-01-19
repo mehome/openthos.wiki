@@ -10,7 +10,7 @@ Openthos wiki list
 	* hello guys
 	* and so on
 	* **.....**
-	* ....
+
 
 * **News** 
 	* latest progress and result
@@ -37,7 +37,7 @@ Openthos wiki list
 * **How to Building the System**
 	*  1 2 3
 * ....
-* **To be continue**
+
 * **Troubleshootting**
 	*  1 2 3
 
@@ -60,7 +60,7 @@ Openthos wiki list
 * **introduction**
 	* To work with the Android code, you will need to use both Git and Repo. 
 
-* **Using repo **
+* **Using repo**
 
 * **Learning git**
 
