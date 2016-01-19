@@ -7,14 +7,13 @@ Openthos wiki list
 * **Introduction**
 
 	* [[Project introduction]]
-	* hello guys
-	* and so on
-	* **.....**
+	* Plan
+	  + [[plans for 2016|2016-work-small-plan]]
+	  + [[Detailed plans for 2016|2016-work-manpower-plan]]
 
 
 * **News** 
 	* latest progress and result
-	* ...
 
 
 
@@ -64,10 +63,10 @@ Openthos wiki list
 
 * **Using repo**
 
-* **Learning git**
+* **[Learning git](http://git-scm.com/)**
 
 * **[[Project members|developer list]]**
 
 
 
-**NOTE:** maybe !!   we already provided** zh_CN** and **en_US** lang support,read zh_CN pleease click [[HOME-zh_CH]].
+**NOTE:** maybe !!   we already provided **中文** and **en_US** lang support,read 中文版 please click [[中文主页|HOME-zh_CH]].
