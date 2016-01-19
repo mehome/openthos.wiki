@@ -52,7 +52,7 @@ Openthos wiki list
 	* secure boot Howto
 	* ....
 	* ....
-	* multi-window
+	* [[multi-window|谢仲天]]
 
 
 ###Development
