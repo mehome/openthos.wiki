@@ -1,4 +1,4 @@
-# Running Builds
+# Installation and Running Builds
 
 ## Preparing
 
