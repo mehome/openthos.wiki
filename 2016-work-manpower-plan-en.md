@@ -1,6 +1,6 @@
 # detailed plans of 2016
 
-task  | man-month | depend | comment
+task  | man-power | depend | comment
 ------------- | ------------- |-------------| ------------- | -------------
 [[hardware|2016-plan-hardware]] | 1PM+10Eng 109 man-month | And-6+/x86-64/mips-64|
 [[software|2016-plan-software]] | 1PM+5Eng 19 man-month | And-6+/hardware|
