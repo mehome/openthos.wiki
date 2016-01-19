@@ -23,8 +23,7 @@ Openthos wiki list
 
 * **[[How to get an openthos-image]]**
 * **[[How to install|Installation and Running Builds]]**
-* **and so on**
-* **...**
+
 
 
 ### Download and building
@@ -37,8 +36,6 @@ Openthos wiki list
 
 * **How to Building the System**
  * [[Building the System(lollipop x86)]]
-
-* ....
 
 * **[[Troubleshootting|Known Issues]]**
 
