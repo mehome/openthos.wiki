@@ -8,8 +8,8 @@ Openthos wiki list
 
 	* [[Project introduction]]
 	* Plan
-	  + [[plans for 2016|2016-work-small-plan]]
-	  + [[Detailed plans for 2016|2016-work-manpower-plan]]
+	  + [[Plans for 2016|2016-work-small-plan-en]]
+	  + [[Detailed plans for 2016|2016-work-manpower-plan-en]]
 
 
 * **News** 
@@ -17,7 +17,7 @@ Openthos wiki list
 
 
 
-### Getting start -luohao
+### Getting start
 
 * **[[How to get an openthos-image]]**
 * **[[How to install|Installation and Running Builds]]**
@@ -25,7 +25,7 @@ Openthos wiki list
 * **...**
 
 
-### Download and building- luohao
+### Download and building
 
 * **[[Requirements]]**
 * **Establishing a Build Environment**
@@ -59,7 +59,7 @@ Openthos wiki list
 * **introduction**
 	* To work with the Android code, you will need to use both Git and Repo. 
 
-* **Using repo**
+* **[Using repo](https://code.google.com/p/git-repo/)**
 
 * **[Learning git](http://git-scm.com/)**
 

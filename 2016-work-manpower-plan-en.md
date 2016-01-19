@@ -1,13 +1,13 @@
 # detailed plans of 2016
 
-task  | manpower | depend | comment
+task  | man-month | depend | comment
 ------------- | ------------- |-------------| ------------- | -------------
-[[hardware|2016-plan-hardware]] | 1PM+10Eng 109man-month | And-6+/x86-64/mips-64|
+[[hardware|2016-plan-hardware]] | 1PM+10Eng 109 man-month | And-6+/x86-64/mips-64|
 [[software|2016-plan-software]] | 1PM+5Eng 19 man-month | And-6+/hardware|
 [[desktop|2016-plan-desktop]]  | 1PM+10Eng 63 man-month  | And-6+/hardware|
 [[security|2016-plan-security]] | 1PM+10Eng 94 man-month  |And-6+/hardware|
 [[VI design|2016-plan-VI]] | 1PM+5Eng 30 man-month |And-6+|
-[[system custom|2016-plan-customize]]|2Eng 22 man-month |And-6+/hardware/software|
+[[system customize|2016-plan-customize]]|2Eng 22 man-month |And-6+/hardware/software|
 [[test|2016-plan-testing]]| 1PM+6Eng 84 man-month|above task|
-[[software enginerring|2016-plan-softeng]]| 3Eng 24 man-month|above task|
+[[software engineering|2016-plan-softeng]]| 3Eng 24 man-month|above task|
 summary|1CTO+6PM+49Eng 400+man-month |above task|
