@@ -6,7 +6,7 @@ Openthos wiki list
 
 * **Introduction**
 
-	* [[project introduction]]
+	* [[Project introduction]]
 	* hello guys
 	* and so on
 	* **.....**
