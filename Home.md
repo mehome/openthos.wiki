@@ -12,7 +12,7 @@ Openthos wiki list
 	  + [[Detailed plans for 2016|2016-work-manpower-plan-en]]
 
 	* Progress
-	 + [[Progress before 2016-01-15|progress-before-20160115]]
+	 + [[Progress before 2016-01-15|progress-before-20160115-en]]
 
 * **News** 
 	* latest progress and result
