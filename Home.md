@@ -37,7 +37,7 @@ Openthos wiki list
 * **[[Downloading the Source|Downloading the source]]**
 
 * **How to Building the System**
- *[[Building the System(lollipop x86)]]
+ * [[Building the System(lollipop x86)]]
 
 * ....
 
