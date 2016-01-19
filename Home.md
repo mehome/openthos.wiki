@@ -20,7 +20,8 @@ Openthos wiki list
 
 ### Getting start -luohao
 
-* **How to install**
+* **[[How to get an openthos-image]]**
+* **[[How to install|Installation and Running Builds]]**
 * **and so on**
 * **...**
 
@@ -31,15 +32,14 @@ Openthos wiki list
 	* hardware and software required
 	*  1 2 3
 * **Establishing a Build Environment**
-	*  1 2 3
-* **Downloading the Source**
-	*  1 2 3
+        * [[Establishing a Build Environment(lollipop-x86)]]
+* **[[Downloading the Source|Downloading the source]]**
+
 * **How to Building the System**
-	*  1 2 3
+        *[[Building the System(lollipop x86)]]
 * ....
 
-* **Troubleshootting**
-	*  1 2 3
+* **[[Troubleshootting|Known Issues]]**
 
 
 ###Documentation
