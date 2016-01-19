@@ -8,8 +8,8 @@ Openthos wiki list
 
 	* [[Project introduction]]
 	* Plan
-	  + [[plans for 2016|2016-work-small-plan]]
-	  + [[Detailed plans for 2016|2016-work-manpower-plan]]
+	  + [[plans for 2016|2016-work-small-plan-en]]
+	  + [[Detailed plans for 2016|2016-work-manpower-plan-en]]
 
 
 * **News** 
