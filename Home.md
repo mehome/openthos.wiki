@@ -69,4 +69,4 @@ Openthos wiki list
 
 
 
-**NOTE:** maybe !!   we already provided **中文** and **en_US** lang support,read 中文版 please click [[中文主页|HOME-zh_CH]].
+**NOTE:** maybe !!   we already provided **中文** and **en_US** lang support,read 中文版 please click [[中文主页|Home-zh_CN]].
