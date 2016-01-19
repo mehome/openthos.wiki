@@ -17,7 +17,7 @@ Openthos wiki list
 
 
 
-### Getting start -luohao
+### Getting start
 
 * **[[How to get an openthos-image]]**
 * **[[How to install|Installation and Running Builds]]**
@@ -25,7 +25,7 @@ Openthos wiki list
 * **...**
 
 
-### Download and building- luohao
+### Download and building
 
 * **[[Requirements]]**
 * **Establishing a Build Environment**
