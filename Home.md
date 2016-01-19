@@ -8,7 +8,7 @@ Openthos wiki list
 
 	* [[Project introduction]]
 	* Plan
-	  + [[plans for 2016|2016-work-small-plan-en]]
+	  + [[Plans for 2016|2016-work-small-plan-en]]
 	  + [[Detailed plans for 2016|2016-work-manpower-plan-en]]
 
 
@@ -59,7 +59,7 @@ Openthos wiki list
 * **introduction**
 	* To work with the Android code, you will need to use both Git and Repo. 
 
-* **Using repo**
+* **[Using repo](https://code.google.com/p/git-repo/)**
 
 * **[Learning git](http://git-scm.com/)**
 
