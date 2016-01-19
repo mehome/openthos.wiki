@@ -50,7 +50,7 @@ Openthos wiki list
 *** For example:**
 	* App HowTo -how to install app
 	* VirtualBoxHowTo
-	* xposed Howto
+	* Xposed Howto
 	* secure boot Howto
 	* ....
 	* ....
