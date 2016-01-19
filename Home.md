@@ -66,7 +66,7 @@ Openthos wiki list
 
 * **Learning git**
 
-* **project members **
+* **[[project members|developer list]]**
 
 
 
