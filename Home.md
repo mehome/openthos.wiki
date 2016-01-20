@@ -40,7 +40,7 @@ Openthos wiki list
   * [[Secure boot Howto|]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
-
+  * [[CTS Howto]]
 
 ###Development
 
