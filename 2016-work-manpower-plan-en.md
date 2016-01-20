@@ -1,6 +1,6 @@
 # detailed plans of 2016
 
-Choose one, and just do it!
+**Choose one, and just do it!**
 
 task  | man-power | depend | comment
 ------------- | ------------- |-------------| ------------- | -------------
