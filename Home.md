@@ -48,6 +48,7 @@ Openthos wiki list
 	* secure boot Howto
 	* ....
 	* ....
+        * [[recovery_for_windows|包钧圳]]
 	* [[Multi-Window|谢仲天]]
 
 
