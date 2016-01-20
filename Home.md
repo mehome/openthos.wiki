@@ -36,13 +36,9 @@ Openthos wiki list
 ###Documentation
 
 * ****This section will list some details and some other doc Related**
-*** For example:**
-	* App HowTo -how to install app
-	* VirtualBoxHowTo
-	* Xposed Howto
+
+	* [[Xposed Howto| ]]
 	* secure boot Howto
-	* ....
-	* ....
         * [[recovery_for_windows|包钧圳]]
 	* [[Multi-Window|谢仲天]]
 
