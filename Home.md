@@ -32,9 +32,9 @@ Openthos wiki list
 * **[[Troubleshootting|Known Issues]]**
 
 
-###Documentation
+###Documentation per project
 
-* ****This section will list some details and some other doc Related**
+> **This section mapped to the corresponding project documentation**
   * [[Xposed Howto| ]]
   * [[Secure boot Howto|]]
   * [[Recovery_for_windows|recovery_for_windows]]
@@ -43,8 +43,7 @@ Openthos wiki list
 
 ###Development
 
-* **introduction**
-	* To work with the Android code, you will need to use both Git and Repo. 
+* **[[introduction|develop_introductioin]]**
 
 * **[Using repo](https://code.google.com/p/git-repo/)**
 
