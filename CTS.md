@@ -72,3 +72,35 @@ Note: For CTS 2.3 R4 and beyond on devices that declare the android.software.dev
 adb install -r android-cts/repository/testcases/CtsDeviceAdmin.apk
 
 On the device, enable only the two android.deviceadmin.cts.CtsDeviceAdminReceiver* device administrators under: Settings > Security > Select device administrators. Make sure the android.deviceadmin.cts.CtsDeviceAdminDeactivatedReceiver and any other preloaded device administrators stay disabled in the same menu.
+
+##Running CTS tests
+
+###1.Using the CTS tradefed
+
+1.Connect at least one device.
+
+2.Press the home button to set the device to the home screen at the start of CTS.
+While a device is running tests, it must not be used for any other tasks and must be kept in a stationary position (to avoid triggering sensor activity) with the cameras pointing at an object that could be focused.
+
+3.Do not press any keys on the device while the CTS is running. Pressing keys or touching the screen of a test device will interfere with the running tests and may lead to test failures.
+
+4.Launch the CTS console by running the cts-tradefed script from the folder where the CTS package has been unzipped, e.g. $ ./android-cts/tools/cts-tradefed
+
+5.You may start the default test plan (containing all of the test packages) by appending: run cts --plan CTS This will kick off all the CTS tests required for compatibility. Enter list plans to see a list of test plans in the repository. Enter list packages to see a list of test packages in the repository. See the CTS command reference or type help for a complete list of supported commands.
+
+7.Alternately, you may run the CTS plan of your choosing from the command line using: cts-tradefed run cts --plan
+View test progress and results reported on the console. 
+
+
+###2.Selecting CTS plans
+
+The following test plans are available:
+
+ - CTS—all tests required for compatibility.
+ - Signature—the signature verification of all public APIs
+ - Android—tests for the Android APIs
+ - Java—tests for the Java core library
+ - VM—tests for ART or Dalvik
+ - Performance—performance tests for your implementation
+
+These can be executed with the run cts command.
