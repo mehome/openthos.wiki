@@ -30,7 +30,7 @@ Openthos wiki list
 
 **The sub-projects in openthos are shown below--**
 
-  * [Xposed](https://github.com/openthos/xposed-analysis)
+  * [Xposed](https://github.com/openthos/xposed-analysis/wiki)
   * [[Secure boot|Secure-Boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
