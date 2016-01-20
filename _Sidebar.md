@@ -1,56 +1,57 @@
-[[home]]
+Openthos wiki list
+===
 
-**概述(Overview)**
-* [[小目标|openthos-smallgoal]]
-* [[大目标|openthos的目标]]
-* 计划(Plan)
- + [[需求与规划|openthos user requirement]]
- + [[两个月的计划|plan next]]
- + [[本学期的计划|first stage 4months plan]]
- + [[2016年的计划|plan first year]]
-* 开发者(Developers)
- + [[developer list]]
-* 进度(Progress)
- + [[20160115前的进展列表|progress-before-20160115]]
 
-**开始(Get start)**
-* AOSP相关
- + [初始化编译环境(Build Environment)](http://source.android.com/source/initializing.html)
- + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
- + [[Android CM CyanogenMod]]
-* android-x86相关
- + [[android x86 源码获取]]
- + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
- + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
- + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
- + [[android x86-5.1 ISO生成原理|android x86_iso_img_make]]
- + [[android x86-5.1定制|android x86 iso custom]]
- + [[android-x86-5.1-cts测试|cts测试]]
- + [[android-x86 logcat info|get dmesg logcat info android x86]] 
+###Overview
 
-**[[Troubleshooting]]**
+* **[[Introduction|openthos-goal-en]]**
+* **[[Plan|2016-work-manpower-plan-en]]**
+* **[[Progress|progress-before-20160115-en]]**
+* **[[News|]]** 
 
-**[Android代码结构](android source tree)**
 
-**技巧(Skills)**
- + markdown语法相关
-   * [markdown基本语法](https://help.github.com/articles/markdown-basics/)
-   * [GitHub Flavored Markdown语法](https://help.github.com/articles/github-flavored-markdown/)
-   * [mastering markdown](https://guides.github.com/features/mastering-markdown/)
- + GitHub/git/repo相关
-   * [详细的GitHub中文介绍](http://www.worldhello.net/gotgithub/)
-   * [GitHub秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
-   * [GitHub在线帮助](https://help.github.com/)
-   * [github-git-cheat-sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
-   * [基于github的团队开发视频](http://tutsplus-media.s3.amazonaws.com/net.tutsplus.com/video/4-Team-Collaboration-With-GitHub.mp4)
-   * [[repo-usage]]
-   * [[repo-git-some-usages]]
- + 开发相关
-   * [[build-kernel-cmds]]
-   * [[haldiff-about-two-file]]
 
-**相关(Related)**
-* [[gpt相关简介]]
-* [[docker-ubuntu-14.04-for-aosp-5x]]
-* [source.android.com](http://source.android.com)
-* [[tips on using wiki]]
+### Getting start
+
+* **[[How to get an openthos-image]]**
+* **[[How to install|Installation and Running Builds]]**
+
+
+
+### Download and building
+
+* **[[Requirements]]**
+* **Establishing a Build Environment**
+ * [[Establishing a Build Environment(lollipop-x86)]]
+
+* **[[Downloading the Source|Downloading the source]]**
+
+* **How to Building the System**
+ * [[Building the System(lollipop x86)]]
+
+* **[[Troubleshootting|Known Issues]]**
+
+
+###Documentation per project
+
+> **This section mapped to the corresponding project documentation**
+  * [[Xposed Howto| ]]
+  * [[Secure boot Howto|]]
+  * [[Recovery_for_windows|recovery_for_windows]]
+  * [[Multi-Window|谢仲天]]
+  * [[CTS Howto]]
+
+###Development
+
+* **[[introduction|develop_introductioin]]**
+
+* **[Using repo](https://code.google.com/p/git-repo/)**
+
+* **[Learning git](http://git-scm.com/)**
+
+* **[[Project members|developer list]]**
+
+
+> **NOTE:** 
+> - We already provided **zh-CN** and **en-US** language support,read zh-CN please click [[中文主页|Home-zh_CN]].
+> - 我们提供多语言支持，包括中文，需要阅读中文版请点击[[中文主页|Home-zh_CN]]。
