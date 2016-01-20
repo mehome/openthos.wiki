@@ -5,15 +5,15 @@
  - Performance and user experience are not satisfactory 
  - Lack of application 
 * Pressure from domestic processors to software development 
-* Android的兴起，移动平台的垄断到向企业领域的扩张 
-* 主流软硬件开发商向安卓靠拢
+* The rise of Android,  from the mobile platform to expand the field of business
+* Mainstream software and hardware vendor closer to android
 
 ##openthos plan 
-* 基于ANDROID 5.x++的AOSP项目
-* 在x86-64上，基于Android-x86开源项目 
+* base on ANDROID 5.x++
+* 在x86-64上，base on Android-x86 open project 
 * High performance 
-* 桌面操作优化 
-* 跨多重CPU架构，软件开发商透明 
+* Desktop operation optimization 
+* Cross multiple CPU architecture，transparent to software developers 
 * Security Enhancement Based on Chinese standards and algorithms 
 * Reliable cloud services 
 * Transfer control to user
