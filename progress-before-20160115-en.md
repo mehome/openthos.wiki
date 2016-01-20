@@ -52,7 +52,7 @@ before 2016-01-16,  the kernel (x86-64) steady run on the skylake CPU/motherboar
  - [ ] testing APPs on remix-x86-64 + kernel 4.4-final
  - [x] testing/classify/analyse CTS on android-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/classify/analyse CTS on android-x86-64 lollipop+kernel 4.4-final
- - [ ] testing/classify/analyse CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
+ - [x] testing/classify/analyse CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
  - [ ] testing/classify/analyse CTS on remix-x86-64 lollipop+kernel 4.4-final
 
 ### Android+kernel customization
@@ -80,10 +80,10 @@ before 2016-01-16,  the kernel (x86-64) steady run on the skylake CPU/motherboar
  - [x] compile/customize/install/run android-x86-64 lollipop+kernel 4.4-rc8
  - [ ] compile/customize/install/run android-x86-64 lollipop+kernel 4.4-final
  - [x] install/run/test phoenixos， compare phoenixos/android-x86/remix different
- - [ ] install/configure gapps on android-x86-64 lollipop+kernel 4.4-rc8+(？？lack of proxy configure)
+ - [x] install/configure gapps on android-x86-64 lollipop+kernel 4.4-rc8+
  - [ ] install/run remix-x86-64 + kernel 4.4-final
  - [x] write document of install and customized img
- - [x] Analysis/fix（??lack of gapps or proxy) part of APP（ ms-office(work),baiduyun(net)，youku(video),）can't run
+ - [x] Analysis/fix part of APPs, NOW ms-office,baiduyun，youtub are OK!
 
 ### kernel upgrade/maintain
 - [ ] lack of remix stable version + kernel 4.4 final，part of app can't run and test
@@ -105,7 +105,7 @@ before 2016-01-16,  the kernel (x86-64) steady run on the skylake CPU/motherboar
  - [x] compile/customize/test kernel 4.4-rc7
  - [x] compile/customize/test kernel 4.4-rc8
  - [x] compile/customize/test kernel 4.4-final
- - [ ] add Broadcom 802.11a/b/g/n hybrid device driver
+ - [x] add Broadcom 802.11a/b/g/n hybrid device driver
  - [x] configure general config for kernel 4.4-final
 
 ### remix stable version
