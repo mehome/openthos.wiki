@@ -50,10 +50,10 @@ before 2016-01-16,  the kernel (x86-64) steady run on the skylake CPU/motherboar
  - [ ] testing APPs on android-x86-64 lollipop+kernel 4.4-final
  - [x] testing APPs on remix-x86-64 lollipop+kernel 4.4-rc7+
  - [ ] testing APPs on remix-x86-64 + kernel 4.4-final
- - [x] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-rc6+
- - [ ] testing/分类/分析 CTS on android-x86-64 lollipop+kernel 4.4-final
- - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
- - [ ] testing/分类/分析 CTS on remix-x86-64 lollipop+kernel 4.4-final
+ - [x] testing/classify/analyse CTS on android-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] testing/classify/analyse CTS on android-x86-64 lollipop+kernel 4.4-final
+ - [ ] testing/classify/analyse CTS on remix-x86-64 lollipop+kernel 4.4-rc6+
+ - [ ] testing/classify/analyse CTS on remix-x86-64 lollipop+kernel 4.4-final
 
 ### Android+kernel customization
 - [ ] lack of remix stable version + kernel 4.4 final，part of app can't run and test
