@@ -30,7 +30,7 @@ Openthos wiki list
 ###Documentation per project
 
 > **This section mapped to the corresponding project documentation**
-  * [[Xposed Howto]]
+  * [Xposed Howto](https://github.com/openthos/xposed-analysis)
   * [[Secure boot Howto]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
