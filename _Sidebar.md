@@ -53,5 +53,4 @@
 
 
 > **NOTE:** 
-> - We already provided **zh-CN** and **en-US** language support,read zh-CN please click [[中文主页|Home-zh_CN]].
-> - 我们提供多语言支持，包括中文，需要阅读中文版请点击[[中文主页|Home-zh_CN]]。
+> - read zh-CN please click [[中文主页|Home-zh_CN]].
