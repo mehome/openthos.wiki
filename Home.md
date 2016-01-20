@@ -38,7 +38,7 @@ Openthos wiki list
 * ****This section will list some details and some other doc Related**
 
 	* [[Xposed Howto| ]]
-	* secure boot Howto
+	* [[Secure boot Howto|]]
         * [[recovery_for_windows|包钧圳]]
 	* [[Multi-Window|谢仲天]]
 
