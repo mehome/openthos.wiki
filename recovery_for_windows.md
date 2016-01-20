@@ -1,34 +1,13 @@
-#20160106工作报告
-1.实现android-x86 6.0编译（android_x86_64 eng)和安装，并可以开启多窗口模式  
-2.收到吴老师的recovery for windows设计样图  
-3.更新wiki信息和multiwin-analysis信息  
+#Introduction
+recovery for windows is a android app for recovering windows system.The lastest version aim to solve the crash of windows system.Maybe it will provide some feature about backing up windows system and so on.  
 
+#Feature
+* Simple  
+The App interface is very simple.User can complete recovery even without help.  
+* Secure  
+To be safe,our app will check sha-1 before applying the WIM file.
+* Flexible  
+The user can select different system image and can also determine different disk which he want to apply.  
 
-#20160107工作报告
-1.下载tieto源代码  
-2.对比aosp4.4源码，分析tieto am源码异同，更新了github内容  
-
-
-#20160108工作报告
-1.对比aosp4.4源码，分析tieto wm源码异同，更新了github内容  
-2.开会讨论当前工作进度  
-3.更新了recovery for windows文档  
-
-
-#20160111工作报告
-1.根据之前吴老师发送的框架图修改APP  
-2.根据谢仲天同学的email了解了CM开发情况  
-3.对recovery for windows的整体框架进行调整，由原来的对话框变为窗口模式（需要1个工作日）  
-
-
-#20160112工作报告
-1.修改APP的恢复系统界面  
-2.修改APP的欢迎界面  
-3.调整整个APP的表达方式，取消对话框，以普通界面形式展示  
-4.设计表达方式，不生成新的activity，而是在一个界面布局里面布置多个功能，通过控件的显示，来实现流程的进行  
-
-
-#20160113工作报告
-1.完善APP界面，添加了下载功能  
-2.讨论交流会  
-3.检测出APP两个bug：下载功能按钮显示，系统选择界面点击“上一步”按钮，再“继续”之后，多了一个系统选项，明日修复  
+#Development
+The App interface need to be more beautiful.Maybe we will add some new features.
