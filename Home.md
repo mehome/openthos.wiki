@@ -28,12 +28,13 @@ Openthos wiki list
 
 ###Documentation per project
 
-> **This section mapped to the corresponding project documentation**
-  * [Xposed Howto](https://github.com/openthos/xposed-analysis)
-  * [[Secure boot Howto]]
+**The sub-projects in openthos are shown below--**
+
+  * [Xposed](https://github.com/openthos/xposed-analysis)
+  * [[Secure boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
-  * [[CTS Howto]]
+  * [[Compatibility Testing Suit-CTS]]
 
 ###Development
 
