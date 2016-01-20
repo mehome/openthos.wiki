@@ -75,6 +75,7 @@ On the device, enable only the two android.deviceadmin.cts.CtsDeviceAdminReceive
 
 ##connect to android-x86(adb connect using wifi)
 （1）start adbd service
+
 open the terminal and type these commands:
 ~~~
     su
