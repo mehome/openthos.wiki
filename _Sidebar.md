@@ -30,7 +30,7 @@
 * **[[Troubleshootting|Known Issues]]**
 
 
-###Documentation per project
+###Sub Projects
 
 > **This section mapped to the corresponding project documentation**
   * [[Xposed Howto| ]]
