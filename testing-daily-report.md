@@ -1,8 +1,14 @@
+##20160120工作日志
+**今日工作**
+1. 完成[[cts testresult结果分析文档编写 |https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%205.1testResult.xml%E5%88%86%E6%9E%90.md]]
+
+2. github上文档整理及编写[[测试流程 | https://github.com/openthos/app-testing-results/wiki]]
+
+
 ##20160119工作日志
 **今日工作**
 
-1. 继续整理CTS packages及编写文档
-2. 
+1. 继续整理CTS packages及[[编写文档|https://github.com/openthos/testing-analysis/blob/master/tech-report/CTS%205.1testResult.xml%E5%88%86%E6%9E%90.md]]
 
 ##20160118工作日志
 **今日工作**
