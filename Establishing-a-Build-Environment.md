@@ -1,4 +1,4 @@
 # Establishing a Build Environment
 
 ## Select which version you want to build
- [[lollipop-x86|Establishing a Build Environment(lollipop x86)]]
+1. [[lollipop-x86|Establishing a Build Environment(lollipop x86)]]
