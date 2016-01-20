@@ -1,6 +1,8 @@
-#openthos 
+## Small Goal
 
-##Why 
+## Big Goal 
+
+###Why 
 * The main difficulties of the Linux desktop system 
  - Performance and user experience are not satisfactory 
  - Lack of a good software ecosystem 
@@ -8,7 +10,7 @@
 * The rise of Android, from the mobile platform to expand the field of business
 * Mainstream software and hardware vendor closer to android
 
-##openthos plan 
+###openthos plan 
 * base on ANDROID 5.x++ project
 * On x86-64, based on the Android-x86 open project
 * High performance 
@@ -18,7 +20,7 @@
 * Reliable cloud services 
 * Transfer control to user
 
-##Thorough desktop operating system 
+###Thorough desktop operating system 
 * Comprehensive optimization of the keyboard and mouse operation 
  - Right key、select、drag-drop 
  - CTRL-C X V 
@@ -29,7 +31,7 @@
 * Peripheral support
  - As a controller, not a device
 
-##High performance
+###High performance
 * PC hardware performance is far beyond the mobile device 
  - Similar screen resolution 
  - No power dissipation and heat dissipation limits 
@@ -40,7 +42,7 @@
  - Highly optimized application 
 
 
-##Enhanced security 
+###Enhanced security 
 * Fine-grained access control and application isolation: 权限伪装 
 * Evolution of TCM
  - Sector by sector verification of System partition
@@ -50,7 +52,7 @@
 * Biological identification: Fingerprint, iris 
 * Group management: software distribution, device policy, remote lock and data wiping
 
-##Good software ecosystem 
+###Good software ecosystem 
 * 1,500,000 Android native application
 * Mature development environment，more than 400 thousand developers 
 * Commercial application software is developing strongly 
@@ -61,7 +63,7 @@
 * Coexistence with Windows 
  - File system data sharing
 
-##Open and standard
+###Open and standard
 * Fully supports the Chinese password standard 
  - Commercial cipher algorithm 
  - Trusted computing 
@@ -69,7 +71,7 @@
  - openthos  means open-source 
  - All open source, with the exception of a small number of third party business code
 
-##Unified user experience across the hardware architecture 
+###Unified user experience across the hardware architecture 
 * Particularly suitable for a variety of 64 CPU architecture of China 
  - Loongson：64-bit MIPS 
  - 飞腾：64-bit ARM v8  
@@ -80,7 +82,7 @@
 * A wide range of hardware device business drivers
  - WIFI/Bluetooth, 4G communication module, sensor, high DPI resolution...
 
-##UEFI BOOTMANAGER 
+###UEFI BOOTMANAGER 
 * Derived from the open source rEFInd 
 * Support Windows, Linux and OSX(!) 
 * Primary image resolution，theme 
@@ -89,7 +91,7 @@
 * Setting of UEFI 
  - the default Boot options /EFI/openthos/refind_x64.efi, can be activated by pressing the hotkey(Prevent subsequent installation of windows covering the boot entry） 
 
-##Cloud Services
+###Cloud Services
 * Automatic protection of User file * 
  - Integrated cloud services, real-time, multi-version of the cloud synchronization backup for the data directory
  - Synchronized with other PC (Linux Mac Windows), can be accessed on mobile devices and browsers
@@ -99,7 +101,7 @@
  - System Update 
  - Application update 
 
-##Work with other equipment
+###Work with other equipment
 * Smart Device 
  - Android Wear 
  - Sensors and controllers 
@@ -109,14 +111,14 @@
  - Automatic data synchronization 
  - 屏幕互传
 
-##Trusty 
+###Trusty 
 * Complete transfer of control to the government and industry group users 
  - User data and cloud services 
  - Application approval 
  - OTA update approval 
  - Source trust plan *: a specific user can sign the relevant agreement to check all the source code 
 
-##Summary
+###Summary
 
 * Openthos is an attempt to solve the core problem of the domestic desktop operating system.
  - To achieve a modern, consistent user experience on all platforms
