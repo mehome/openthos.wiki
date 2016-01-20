@@ -1,4 +1,4 @@
-Openthos wiki list
+Openthos
 ===
 
 
