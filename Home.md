@@ -26,7 +26,7 @@ Openthos wiki list
 * **[[Troubleshootting|Known Issues]]**
 
 
-###Documentation per project
+###Sub Projects
 
 **The sub-projects in openthos are shown below--**
 
@@ -36,14 +36,11 @@ Openthos wiki list
   * [[Multi-Window|谢仲天]]
   * [[Compatibility Testing Suit-CTS|CTS]]
 
-###Development
+###Development Documents
 
 * **[[introduction|develop_introductioin]]**
-
 * **[Using repo](https://code.google.com/p/git-repo/)**
-
 * **[Learning git](http://git-scm.com/)**
-
 * **[[Project members|developer list]]**
 
 
