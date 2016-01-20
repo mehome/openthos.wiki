@@ -4,9 +4,7 @@ Openthos wiki list
 
 ###Overview
 
-* **Introduction**
-
-	* [[Project introduction|openthos-goal-en]]
+* **[[Introduction|openthos-goal-en]]**
 * Plan
 	+ [[Plans for 2016|2016-work-small-plan-en]]
 	+ [[Detailed plans for 2016|2016-work-manpower-plan-en]]
