@@ -44,7 +44,7 @@ Openthos wiki list
 
 * **[[introduction|develop_introductioin]]**
 * **[Using repo](https://code.google.com/p/git-repo/)**
-* **[Learning git](http://git-scm.com/)**
+* **[Learning git](http://git-scm.com/doc)**
 
 
 
