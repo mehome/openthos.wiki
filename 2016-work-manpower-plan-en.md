@@ -1,5 +1,7 @@
 # detailed plans of 2016
 
+Choose one, and just do it!
+
 task  | man-power | depend | comment
 ------------- | ------------- |-------------| ------------- | -------------
 [[hardware-support|2016-plan-hardware]] | 1PM+10Eng 109 man-month | And-6+/x86-64/mips-64|
