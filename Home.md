@@ -21,14 +21,9 @@ Openthos wiki list
 ### Download and building
 
 * **[[Requirements]]**
-* **Establishing a Build Environment**
- * [[Establishing a Build Environment(lollipop-x86)]]
-
+* **[[Establishing a Build Environment]]**
 * **[[Downloading the Source|Downloading the source]]**
-
-* **How to Building the System**
- * [[Building the System(lollipop x86)]]
-
+* **[[How to Building the System]]**
 * **[[Troubleshootting|Known Issues]]**
 
 
