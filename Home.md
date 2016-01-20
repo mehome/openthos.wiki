@@ -34,7 +34,7 @@ Openthos wiki list
   * [[Secure boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
-  * [[Compatibility Testing Suit-CTS]]
+  * [[Compatibility Testing Suit-CTS|CTS]]
 
 ###Development
 
