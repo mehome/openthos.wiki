@@ -8,7 +8,7 @@
 | [[包钧圳]]  |  owenbjz    | recovery-win-system mutliwin-analysis  |  recovery实现/多窗口分析 |
 | [[谢仲天]]  |  zhongtianperson    | mutliwin-analysis  |  多窗口分析 |
 | [[刘明明]]   |  eva980636   |  app-testing-results testing-analysis  | 系统测试分析 |
-| [[付贵龙]]  |    quillon        | xposed-analysis | xopsed扩展 |
+| [[付贵龙|fuguilong]]  |    quillon        | xposed-analysis | xopsed扩展 |
 | [冯金阳](fengjinyang)  |    fengjinyang   |  dmverify-analysis |  secure boot, wiki方案 |
 | [[周明辉]]  |    minghuizhou   |  software-engineering-analysis  |  软件工程指导 |
 | [[荔建琦]]      |   jianqili     |  openthos          |  安全机制可信性    |
