@@ -40,7 +40,7 @@ Openthos wiki list
 
 * **[[Project members|developer list]]**
 
-###Related Documents for Developments
+###Related Documents
 
 * **[[introduction|develop_introductioin]]**
 * **[Using repo](https://code.google.com/p/git-repo/)**
