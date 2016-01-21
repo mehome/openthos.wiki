@@ -21,11 +21,11 @@
 ### Download and building
 
 * **[[Requirements]]**
-* **Establishing a Build Environment**
+* **[[Establishing a Build Environment]]**
 
 * **[[Downloading the Source|Downloading the source]]**
 
-* **How to Building the System**
+* **[[How to Building the System]]**
 
 * **[[Troubleshootting|Known Issues]]**
 
