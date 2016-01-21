@@ -33,11 +33,11 @@
 ###Sub Projects
 
 > **This section mapped to the corresponding project documentation**
-  * [[Xposed Howto| ]]
+  * [Xposed Howto](https://github.com/openthos/xposed-analysis/wiki) 
   * [[Secure boot Howto|]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
-  * [[CTS Howto]]
+  * [[CTS Howto|CTS]]
 
 ###Development
 
