@@ -1,5 +1,6 @@
 #cts测试
-#测试目的：测试运行Android系统的设备是否完全兼容Android规范。
+
+##测试目的：测试运行Android系统的设备是否完全兼容Android规范。
 
 cts测试大部分是基于Junit和仪表盘技术编写的。还扩展了自动化测试过程，可以自动执行用例，自动收集和汇总测试结果。CTS采用XML配置文件的方式将这些测试用例分组成多个测试计划（plan）,第三方也可以创建自己的plan。
 
@@ -167,7 +168,9 @@ Dump:
 
 run cts --disable-reboot [option]: 在测试过程中不需要重启手机
 
-参照：http://www.cnblogs.com/zh-ya-jing/p/4396918.html
+参照：
+
+http://www.cnblogs.com/zh-ya-jing/p/4396918.html
 
 http://blog.csdn.net/andrewblog/article/details/17510869
 
