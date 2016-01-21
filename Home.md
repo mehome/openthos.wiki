@@ -35,6 +35,7 @@ Openthos wiki list
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
   * [[Compatibility Testing Suit-CTS|CTS]]
+  * [[GPU passthrough|gpu_passthrough]]
 
 ### Developers
 
