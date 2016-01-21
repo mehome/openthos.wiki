@@ -34,7 +34,7 @@
 
 > **This section mapped to the corresponding project documentation**
   * [Xposed Howto](https://github.com/openthos/xposed-analysis/wiki) 
-  * [[Secure boot Howto|]]
+  * [[Secure boot Howto|Secure-Boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
   * [[CTS Howto|CTS]]
