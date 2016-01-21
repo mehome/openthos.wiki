@@ -32,7 +32,6 @@
 
 ###Sub Projects
 
-> **This section mapped to the corresponding project documentation**
   * [Xposed Howto](https://github.com/openthos/xposed-analysis/wiki) 
   * [[Secure boot Howto|Secure-Boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
