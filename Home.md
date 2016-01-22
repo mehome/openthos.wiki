@@ -49,5 +49,5 @@ Openthos wiki list
 
 
 > **NOTE:** 
-> - read zh-CN please click [[中文主页|Home-zh_CN]].
+> - read zh-CN please click [[Chinese Wiki Page|Home-zh_CN]].
 > - 需要阅读中文版请点击[[中文主页|Home-zh_CN]]。
