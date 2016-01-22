@@ -43,9 +43,8 @@ Openthos wiki list
 
 ###Related Documents
 
-* **[[introduction|develop_introductioin]]**
-* **[Using repo](https://code.google.com/p/git-repo/)**
-* **[Learning git](http://git-scm.com/doc)**
+* **[Learn how to use repo](https://source.android.com/source/using-repo.html)**
+* **[Learn how to use git](http://git-scm.com/doc)**
 
 
 
