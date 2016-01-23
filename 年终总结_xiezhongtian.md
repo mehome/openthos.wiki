@@ -27,7 +27,8 @@
 初步完成对kitkat-x86分支的多窗口demo系统；
 
 ##演示
-
+![android-mw-cut](https://cloud.githubusercontent.com/assets/16587815/12527611/84bf5d1a-c1b9-11e5-909a-d6f105eddec1.png)
+![mwdemo2](https://cloud.githubusercontent.com/assets/16587815/12527614/889a2aaa-c1b9-11e5-9040-ce2f74b89517.png)
 <img src="/home/zhongtian/Pictures/android-mw-cut.png" width="600" height="350" />
 <br>
 <img src="/home/zhongtian/Pictures/mwdemo2.png" width="500" height="300" />
