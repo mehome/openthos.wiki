@@ -28,7 +28,7 @@ Openthos wiki list
 
 ###Sub Projects
 
-**The sub-projects in openthos are shown below--**
+**The sub-projects in openthos are shown below:**
 
   * [Xposed](https://github.com/openthos/xposed-analysis/wiki)
   * [[Secure boot|Secure-Boot]]
