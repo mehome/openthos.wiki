@@ -1,3 +1,7 @@
+2016-01-27 工作内容
+---
+1. 整理这几天的工作文档。已上传：https://github.com/openthos/xposed-analysis/wiki/xposed-framework-build-script-analysis
+
 2016-01-26 工作内容
 ---
 1. 根据昨天对XposedTools中的编译脚本的分析，发现其实该脚本真正在android源码中的编译命令和直接make的区别不是很大。尝试提取编译命令直接在android源码下make，用提取出来的命令编译可以通过。但是和android源码一起编译仍然不行。
