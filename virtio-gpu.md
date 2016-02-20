@@ -28,6 +28,10 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 - `git fetch x86 virgl`
 - `git checkout x86/virgl`
 - `cd ../..`
+- `cd kernel`
+- `git fetch x86 kernel-4.4`
+- `git checkout x86/kernel-4.4`
+- `cd ..`
 - `lunch` Select android_x86_64-eng
 - `make iso_img -j8`
 
