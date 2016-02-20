@@ -22,7 +22,7 @@ Openthos wiki list
 * **[[Requirements]]**
 * **[[Establishing a Build Environment]]**
 * **[[Downloading the Source|Downloading the source]]**
-* **[[How to Build the System]]**
+* **[[How to Build the System|How to Building the System]]**
 * **[[How to Run the System]]**
 * **[[Troubleshootting &QA|Known Issues]]**
 
