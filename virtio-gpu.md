@@ -21,10 +21,13 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 - `make`
 
 ### Build Android-x86 
-The build is AOSP M plus mainline mesa and libdrm and modifications to drm_gralloc and drm_hwcomposer. 
 
 - `repo init -u git://gitscm.sf.net/gitroot/android-x86/manifest -b marshmallow-x86`
 - `repo sync -j10`
+- `cd external/drm_gralloc`
+- `git fetch x86 virgl`
+- `git checkout x86/virgl`
+- `cd ../..`
 - `lunch` Select android_x86_64-eng
 - `make iso_img -j8`
 
@@ -44,3 +47,7 @@ ${QEMU_PATH}/qemu-system-x86_64 \
 ```
 
 Then press "ctrl-alt-2" to see the GPU-based screen in qemu.
+
+
+## Reference
+ - https://github.com/robherring/generic_device/wiki/Android-with-DRM-mesa-graphics
