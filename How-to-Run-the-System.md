@@ -1,7 +1,7 @@
 # How to Run the System
 
 ## QEMU method
-### run iso img
+### run ISO img
 ```
 ${QEMU_PATH}/qemu-system-x86_64 \
 	-m 1024 \
