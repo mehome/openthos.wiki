@@ -37,6 +37,7 @@ Openthos wiki list
   * [[Multi-Window|谢仲天]]
   * [[Compatibility Testing Suit-CTS|CTS]]
   * [[GPU passthrough|gpu_passthrough]]
+  * [[virtio-gpu|virtio-gpu]]
 
 ### Developers
 
