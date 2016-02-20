@@ -42,8 +42,7 @@ ${QEMU_PATH}/qemu-system-x86_64 \
 	-m 1024 \
 	-serial stdio \
 	-cdrom  ${ANDROID_IMAGE_PATH}/android_x86_64.iso\
-	-device virtio-gpu-pci,virgl -display gtk,gl=on \
-	-device virtio-mouse-pci -device virtio-keyboard-pci \
+	-device virtio-gpu-pci,virgl -display gtk,gl=on
 ```
 
 Then press "ctrl-alt-2" to see the GPU-based screen in qemu.
