@@ -14,7 +14,7 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 - `sudo make install`
 
 ### Build QEMU
-- fetch current mainline (2.5+)
+- fetch current mainline (ver-2.5+)
 - Optional performance improvement: Apply the patch “target-arm: A64: fix use 12 bit page tables for AArch64 [!UPSTREAM]”
 - HACK: Mouse input with GTK 3.16 and OpenGL appears to be broken. Work-around is edit configure script and force ‘gtk_gl=”no”’.
 - `./configure --target-list=x86_64-softmmu --enable-gtk --with-gtkabi=3.0 --enable-kvm`
