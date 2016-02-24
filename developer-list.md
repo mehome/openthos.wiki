@@ -17,3 +17,4 @@
 | [[田博]]   |  dxmtb     |  ads-analysis | 显示子系统    |
 | [[陈振環]]  | dc3671     |  lkp-analysis | 自动测试 |
 | [[韩慧阳]] |     hanhy       | aosp-working-analysis   | 开发过程分析 |
+| [[王进钊]] |     tengzhou1022       | testing-analysis   | 系统测试分析 |
