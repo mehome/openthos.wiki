@@ -11,6 +11,7 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 - `./autogen.sh`
 - HACK: Remove the line with CODE_COVERAGE_RULES in generated Makefile. Alternatively, install the necessary dependency.
 - `make`
+
 **quesion:**
 `In file included from ../src/gallium/auxiliary/os/os_thread.h:43:0,
                  from vrend_renderer.c:42:
