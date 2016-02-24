@@ -1,3 +1,10 @@
+##20160224工作日志
+**今日工作**
+
+1. 完成ubuntu15.10 sikuli安装，生成[[ubuntu15.10 安装sikulix  | http://blog.csdn.net/eva980636/article/details/50731231]]
+2. 学习virtio-gpu
+3. 
+
 ##20160223工作日志
 **今日工作**
 
