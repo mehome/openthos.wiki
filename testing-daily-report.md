@@ -1,7 +1,7 @@
 ##20160223工作日志
 **今日工作**
 
-1. 完成ubuntu15.10 appium安装，根据安装及遇到的问题生成文档。[[ubuntu15.10 安装appium遇到的问题及解决方案 | http://blog.csdn.net/eva980636/article/details/50722708]]
+1. 完成ubuntu15.10 appium安装，根据安装遇到的问题生成[[ubuntu15.10 安装appium遇到的问题及解决方案 | http://blog.csdn.net/eva980636/article/details/50722708]]
 2. 调研另一自动化软件sikuli，ubuntu15.10上尝试安装
 3. 新同事加入，带其熟悉环境
 
