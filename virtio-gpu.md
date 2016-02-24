@@ -12,18 +12,18 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 - HACK: Remove the line with CODE_COVERAGE_RULES in generated Makefile. Alternatively, install the necessary dependency.
 - `make`
 
-**quesion:**
-`In file included from ../src/gallium/auxiliary/os/os_thread.h:43:0,
+--**quesion:**
+   `In file included from ../src/gallium/auxiliary/os/os_thread.h:43:0,
                  from vrend_renderer.c:42:
-../src/gallium/include/c11/threads.h:74:2: error: #error Not supported on this platform.
- #error Not supported on this platform.`
+    ../src/gallium/include/c11/threads.h:74:2: error: #error Not supported on this platform.
+    #error Not supported on this platform.`
 
-**solution:**
-modify virglrenderer/src/gallium/include/c11/threads.h 
-add line:
-`68 #ifndef HAVE_PTHREAD
- 69 #define HAVE_PTHREAD
- 70 #endif`
+--**solution:**
+   modify virglrenderer/src/gallium/include/c11/threads.h 
+   add line:
+       `68 #ifndef HAVE_PTHREAD
+        69 #define HAVE_PTHREAD
+        70 #endif`
 
 - `sudo make install`
 
