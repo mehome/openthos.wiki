@@ -1,9 +1,15 @@
+##20160225工作日志
+**今日工作**
+
+1. 使用qemu2.5启动昨天新编译好的IMG
+2. 周例会
+3. 查阅appium相关资料，学习appium的使用
+
 ##20160224工作日志
 **今日工作**
 
 1. 完成ubuntu15.10 sikuli安装，生成[[ubuntu15.10 安装sikulix  | http://blog.csdn.net/eva980636/article/details/50731231]]
-2. 学习virtio-gpu
-3. 
+2. 学习wiki上的virtio-gpu,按步骤进行安装，编译新的IMG
 
 ##20160223工作日志
 **今日工作**
