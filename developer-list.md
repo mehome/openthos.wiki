@@ -18,3 +18,6 @@
 | [[陈振環]]  | dc3671     |  lkp-analysis | 自动测试 |
 | [[韩慧阳]] |     hanhy       | aosp-working-analysis   | 开发过程分析 |
 | [[王进钊]] |     tengzhou1022       | testing-analysis   | 系统测试分析 |
+| [[何兴鹏]] | bboxhe | printer-analysis | 打印分析　|
+| [[陶琛嵘]] | taocr | printer-analysis | 打印分析　|
+| [[杨茂]] | YangMao111 | printer-analysis | 打印分析　|
