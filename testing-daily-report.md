@@ -3,7 +3,8 @@
 
 1. 调研SDK自带工具uiautomatorviewer的使用
 2. 新来三台同方机器，统计五台（原有两台）设备信息。在新来的同方机器上安装ubuntu,refind。
-3. Docker上进行4.4版本r1-r5版本的编译。
+3. 为Docker上进行4.4版本r1-r5版本的编译部署环境
+4. 编写[[本周工作计划 |https://github.com/openthos/testing-analysis/issues]]
 
 ##20160229工作日志
 **今日工作**
