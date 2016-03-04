@@ -9,10 +9,9 @@
 ##20160303工作日志
 **今日工作**
 
-1. 三台同方PC上部署remix,phoenix,android-x86。做同比测试（设备：同方笔记本）
-2. 记录机器配置到设备列表信息中，完成设备列表登记
-3. Docker上重新下载4.4版本r1-r5版本，网络连接异常，最后未同步成功
-4. 提交同比测试BUG到bugzilla中，今天共提交8个BUG
+1. remix,phoenix,android-x86做对比测试（launcher,通知栏、桌面、文件管理器、设置、输入法）
+2. 给美院吴老师做演示（remix,phoenix,android-x86三个系统）
+3. 修改同方PC上remix,phoenix设置，分区下创建目录（remix,phoenix），然后修改grub.cfg。但仍然启动后黑屏，未进入到系统
 
 ##20160302工作日志
 **今日工作**
