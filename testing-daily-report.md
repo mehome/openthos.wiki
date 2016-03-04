@@ -1,3 +1,19 @@
+##20160304工作日志
+**今日工作**
+
+1. multiwin 对比测试
+2. multiwin交流会议
+3. 整理问题这两天对比测试中的问题，提交到Bugzilla中
+4. 提交同比测试BUG到bugzilla中，[[BUG|http://36.110.17.43:9003/bugzilla/buglist.cgi?bug_status=__open__&list_id=578&order=reporter%2Cpriority%2Cbug_severity&product=Android-x86%204.4&query_format=specific]]
+
+##20160303工作日志
+**今日工作**
+
+1. 三台同方PC上部署remix,phoenix,android-x86。做同比测试（设备：同方笔记本）
+2. 记录机器配置到设备列表信息中，完成设备列表登记
+3. Docker上重新下载4.4版本r1-r5版本，网络连接异常，最后未同步成功
+4. 提交同比测试BUG到bugzilla中，今天共提交8个BUG
+
 ##20160302工作日志
 **今日工作**
 
