@@ -21,3 +21,6 @@ android布局--Android fill_parent、**wrap_content** 和match_parent的区别
 
 3）match_parent
    Android2.2中match_parent和fill_parent是一个意思 .两个参数意思一样，match_parent更贴切，于是从2.2开始两个词都可以用。那么如果考虑低版本的使用情况你就需要用fill_parent了
+
+
+* [Android 自定义属性](http://blog.csdn.net/heng615975867/article/details/12834833)
