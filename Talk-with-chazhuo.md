@@ -26,5 +26,3 @@ Talk with chaozhuo
 * 3.android具备获取鼠标焦点事件的能力，但android API不提供编程接口，需要改写虚拟机底层程序。
 
 * 4.屏幕低端的工具栏是android的system view替换home键等按钮。
-
-5.google可能于5月份出android 8，据可靠消息，可能采用分屏，但不支持多窗口。
