@@ -14,3 +14,17 @@ Talk with chaozhuo
 * 第二，对launcher的修改都很基础，launcher可以当做普通的apk来对待。并且更欢launcher一样可以显示。
 
 * 第三，view的实现方式是在顶层增加自己的view这一思路，之前没有想到。我认为这三点都是很好的思路和方法，值的继续研究和考察。
+
+阮工（阮俊杰）的理解
+
+* 1.android Activity的窗口缩放基本原理是将其DecorView放在launcher的一个Frame中。在放入之前，
+ * 1）要使Activity的getDisplayMetrics()获取的是这个frame的contentview的size，而不是显示器的大小；
+ * 2）缩放时利用事件通知activity改变布局。
+
+* 2.多窗口利用java stack进行管理，最后进栈的是活动窗口，是键盘输入焦点。
+
+* 3.android具备获取鼠标焦点事件的能力，但android API不提供编程接口，需要改写虚拟机底层程序。
+
+* 4.屏幕低端的工具栏是android的system view替换home键等按钮。
+
+5.google可能于5月份出android 8，据可靠消息，可能采用分屏，但不支持多窗口。
