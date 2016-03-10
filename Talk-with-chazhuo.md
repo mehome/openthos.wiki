@@ -28,3 +28,19 @@ Talk with chaozhuo
 * 3.android具备获取鼠标焦点事件的能力，但android API不提供编程接口，需要改写虚拟机底层程序。
 
 * 4.屏幕低端的工具栏是android的system view替换home键等按钮。
+
+
+陈工的理解：
+
+
+  *  Split view is implemented in App itself, maybe it be related with
+    stackbox in aosp-4.4. aosp-5.0 drops stackbox, but it must still
+    support splitting view. So we need not care about much for stackbox.
+
+  *  We need care about System UI, individually, it does not belongs to
+    any Apps (e.g. luncher), neither belongs to multiwindow.
+
+  *  Some features which are related with multiwindow (e.g. Dock window,
+    cursor translating, windows position ...), should not be quite
+    complex for implementation.
+
