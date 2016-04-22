@@ -24,7 +24,7 @@ Openthos wiki list
 * **[[Downloading the Source|Downloading the source]]**
 * **[[How to Build the System|How to Building the System]]**
 * **[[How to Run the System]]**
-* **[[Download&Build&Run]]**
+* **[[Download&Build]]**
 * **[[Troubleshootting &QA|Known Issues]]**
 
 
