@@ -30,9 +30,18 @@ We have created different branches based on lollipop-x86 (required openjdk7):
     out directory: out/target/product/
 
 # Run the system
-QEMU-KVM method  
+
+## QEMU-KVM method  
 
     ${QEMU_PATH}/qemu-system-x86_64 \-enable-kvm \-m 1024 \-serial stdio \-cdrom  ${ANDROID_IMAGE_PATH}/android_x86_64.iso
-USB  
 
-    dd if=out/target/product/x86/XXX.iso of=/dev/sdX
+## USB  
+```
+   prepare a usb disk
+   insert usb disk to the developing machine where there is android_x86_64.iso
+
+   # dd if={ANDROID_IMAGE_PATH}/android_x86_64.iso of=/dev/sdX
+
+   insert the usb disk in target machine, boot target machine, follow the instruction in the screen
+```
+   
