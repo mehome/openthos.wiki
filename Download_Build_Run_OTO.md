@@ -31,17 +31,48 @@ We have created different branches based on lollipop-x86 (required openjdk7):
 
 # Run the system
 
-## QEMU-KVM method  
+## install/run in QEMU-KVM  
 
     ${QEMU_PATH}/qemu-system-x86_64 \-enable-kvm \-m 1024 \-serial stdio \-cdrom  ${ANDROID_IMAGE_PATH}/android_x86_64.iso
 
-## USB  
+## USB install/run in real machine  
 ```
-   prepare a usb disk
-   insert usb disk to the developing machine where there is android_x86_64.iso
+You may create a bootable USB disk by
 
-   # dd if={ANDROID_IMAGE_PATH}/android_x86_64.iso of=/dev/sdX
 
-   insert the usb disk in target machine, boot target machine, follow the instruction in the screen
+sudo umount your_usb_device(with partition number e.g. /dev/sdc1)
+sudo dd if=android_x86_64.img of=your_usb_device（no partition number e.g. /dev/sdc)
 ```
+
+1. Booting your USB disk in UEFI
+
+  1. Enter your PC's setup，change boot tab to open uefi mode and reboot.
+  2. Enter your PC's boot menu and select your USB disk to boot into UEFI grub.
+  
+2. Using installer
+
+  After entered UEFI grub, you will see 4 selections:run system live, run system live(DEBUG Mode), installer and boot into windows.Select installer to start installation.
+  
+3. Create partition（if you have a partiton to install, please go to 4）
+
+  1. Select create/modify partitions.
+  2. Select a disk to create new partition.
+  3. Use arrow keys select usable space and select "new".
+  4. Input the partition information to set a new partition.
+  5. Use arrow keys select "write" to save your changes.
+  
+4. Install
+
+  1. Select the partition you want to install the system into.
+  2. Format the partition you selected to EXT4 fs.
+  3. Select yes to install a read/write system dir.
+  4. Wait for installation complete and reboot.
+  
+ 
+5. Boot system
+
+  Boot with rEFInd:If you have a rEFInd in your efi parition, the installer will add a menuentry for Android-x86 and you can boot with it.We suggest to use rEFInd as your bootmanager. For more information please read [rEFInd's home page](http://www.rodsbooks.com/refind/)
+  Boot with grub2：Enter your PC's setup and set all boot selection to disable. After you do that and reboot, you will enter grub2 and you can select a menuentry(openthos,openthos debug,windows) to boot the system you want.
+  
+  **Reports of successes or failures on other distributions are welcome.**
    
