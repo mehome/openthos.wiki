@@ -17,7 +17,7 @@ Openthos wiki list
 
 
 
-### Download and building
+### Download Build Run
 
 * **[[Requirements]]**
 
