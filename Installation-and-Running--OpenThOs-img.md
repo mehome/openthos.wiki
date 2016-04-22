@@ -1,4 +1,4 @@
-# Download, Install and Run Builds
+# Download, Install and Run OpenThOs
 
 
 ## Preparing
