@@ -20,11 +20,11 @@ Openthos wiki list
 ### Download and building
 
 * **[[Requirements]]**
+* **[[Download, Build, Run OpenThos|Download_Build_Run_OTO]]**
 * **[[Establishing a Build Environment]]**
 * **[[Downloading the Source|Downloading the source]]**
 * **[[How to Build the System|How to Building the System]]**
 * **[[How to Run the System]]**
-* **[[Download&Build]]**
 * **[[Troubleshootting &QA|Known Issues]]**
 
 
