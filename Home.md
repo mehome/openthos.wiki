@@ -20,9 +20,13 @@ Openthos wiki list
 ### Download and building
 
 * **[[Requirements]]**
+
 #### OpenThos
+
 * **[[Download, Build, Run OpenThos|Download_Build_Run_OTO]]**
+
 #### Android-x86
+
 * **[[Establishing a Build Environment]]**
 * **[[Downloading the Source|Downloading the source]]**
 * **[[How to Build the System|How to Building the System]]**
