@@ -3,7 +3,7 @@
   任务  | 人员 | 内容 | 时间点 | 备注 |4月23日进度
 ------------- | ------------- |-------------| ------------- | -------------| -------------
 [Bootanimation](https://github.com/openthos/customized-android-analysis) | 定制组 | UI人员根据要求绘制开机动画相关的资源图片 |  |  | 已完成
-[SetupWizard](https://github.com/openthos/customized-android-analysis) | 定制组 |  |  |  | 已完成，
+[SetupWizard](https://github.com/openthos/customized-android-analysis) | 定制组 | 第一次启动的系统设置 |  |  | 已完成，
 [startmenu](https://github.com/openthos/multiwin-analysis) | multiwin组 |开始菜单|   |  | 已完成
 [任务栏](https://github.com/openthos/multiwin-analysis) | multiwin组 | 从左到右分别排列 开始按钮--导航栏的返回按钮<br>--Home按钮--任务栏主体--通知区域--状态栏入口按钮 |  | | 已完成
 [状态栏以及<br>PanelHolder](https://github.com/openthos/multiwin-analysis) | multiwin组 | 通过状态栏按钮唤醒状态栏从系统右侧滑出，<br>状态栏显示内容；状态栏内容建议使用Android 5.1.1原生部分；<br>通知中心：显示时间、音量、wifi信号（设置模块功能） |  |  | 部分完成
@@ -22,3 +22,11 @@ tieto | 定制组 | 1PC  1笔记本 | | | 已完成
 [打印支持](https://github.com/openthos/printer-analysis) | printer组 | 完成打印DEMO，能够使HP P1108打印机在oto上打印 | | | 已完成demo，缺文档
 [display支持](https://github.com/openthos/display-analysis) | display组 | 完成amd独显支持的测试，完成display setting的demo，能够oto上显示亮度，显示当前display系统信息 | | | 部分完成demo，缺文档
 [自动测试](https://github.com/openthos/kernelci-analysis/)| 测试组 | 搭建基于qemu/kvm的自动测试框架，可自动编译 | | | 已完成，缺文档
+
+## 下一阶段的主要任务：
+
+1. 完善multiwin，目前还有大量bug和功能没有修复和完成
+1. 开展部分系统应用的开发，完善oto的使用
+1. 开展测试和自动测试
+1. display和printer集成到oto中，可正常使用
+1. 测试更多应用和硬件，发现现有oto的不足
