@@ -12,7 +12,7 @@
 [关闭按钮](https://github.com/openthos/multiwin-analysis) | multiwin组 |触发关闭应用程序 | | | 已完成
 [最大化按钮](https://github.com/openthos/multiwin-analysis) | multiwin组 |触发应用程序窗口的最大化显示，显示区域为除去任务栏外<br>的其他屏幕可显示区域 | | | 已完成
 [最小化按钮](https://github.com/openthos/multiwin-analysis) | multiwin组 |触发应用程序隐藏在任务栏（任务栏图标） | |  | 已完成
-[拖拽缩放](https://github.com/openthos/multiwin-analysis) | multiwin组 | 鼠标按下拖动窗口右下角边框区域，实现应用程序窗口的缩放<br>（包括向上下左右及对角线八个方向的缩放） |  | | 待罗浩补充
+[拖拽缩放](https://github.com/openthos/multiwin-analysis) | multiwin组 | 鼠标按下拖动窗口右下角边框区域，实现应用程序窗口的缩放<br>（包括向上下左右及对角线八个方向的缩放） |  | | 已完成
 [默认集成软件](https://github.com/openthos/customized-android-analysis) |定制组 |   |  | | 基本完成
 [第三方软件](https://github.com/openthos/customized-android-analysis) | 定制组 | 安装，确保能够启动 |  |  | 基本完成 
 [输入法？](https://github.com/openthos/app-testing-results/) | 测试组 | 支持中英文输入法 |  | | 已完成
