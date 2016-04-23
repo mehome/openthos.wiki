@@ -1,4 +1,5 @@
-## multiwin
+## openthos当前进展
+
   任务  | 人员 | 内容 | 时间点 | 备注 |4月23日进度
 ------------- | ------------- |-------------| ------------- | -------------| -------------
 [Bootanimation](https://github.com/openthos/customized-android-analysis) | 定制组 | UI人员根据要求绘制开机动画相关的资源图片 |  |  | 已完成
@@ -18,3 +19,6 @@
 [输入法？](https://github.com/openthos/app-testing-results/) | 测试组 | 支持中英文输入法 |  | | 已完成
 [内核测试](https://github.com/openthos/kernelci-analysis/) | 测试组 | 四类机器的内核测试（2类笔记本，2类PC) | |  | 已完成
 tieto | 定制组 | 1PC  1笔记本 | | | 已完成
+[打印支持](https://github.com/openthos/printer-analysis) | printer组 | 完成打印DEMO，能够使HP P1108打印机在oto上打印 | | | 已完成demo，缺文档
+[display支持](https://github.com/openthos/display-analysis) | printer组 | 完成display setting的demo，能够oto上显示亮度，显示当前display系统信息 | | | 部分完成demo，缺文档
+[自动测试](https://github.com/openthos/kernelci-analysis/)| 测试组 | 搭建基于qemu/kvm的自动测试框架，可自动编译 | | | 已完成，缺文档
