@@ -18,7 +18,8 @@
  + [[20160415前的进展列表|progress-before-20160415]]
  + [[20160115前的进展列表|progress-before-20160115]]
  + [[开发者总结报告--20160115里程碑|summary-before-20160115]]
-
+* 讨论交流(discuss)
+ + [[20160422-openthos界面设计讨论|20160422-openthos-ui-discuss]]
 **开始(Get start)**
 * 新手入门
  + 自学下面提供的学习资料，特别是git/github/markdown，了解AOSP和android-x86
