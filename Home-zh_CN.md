@@ -21,6 +21,8 @@
  + [[开发者总结报告--20160115里程碑|summary-before-20160115]]
 * 讨论交流(discuss)
  + [[20160422-openthos界面设计讨论|20160422-openthos-ui-discuss]]
+ + [[20160425-openthos界面设计讨论|20160425-openthos-ui-discuss]]
+
 
 **开始(Get start)**
 * 新手入门
