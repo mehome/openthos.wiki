@@ -27,12 +27,15 @@ We have created different branches based on lollipop-x86 (required openjdk7):
     lunch $target_build
     eg: lunch android_x86_64-eng
     make iso_img -j$ProcessorNum     //for BIOS
-
+    make iso_img -j$ProcessorNum     //if you build first time, plase build it again
 OR
 
     make efi_img -j$ProcessorNum     //for UEFI
- 
+    make efi_img -j$ProcessorNum     //if you build first time, plase build it again
+    
     out directory: out/target/product/
+
+NOTICE: If you download it first time, please make it twice for the correcting img.
 
 # Run the system
 
