@@ -9,3 +9,11 @@
  * [[Zygote浅谈|http://www.th7.cn/Program/Android/201404/187670.shtml]]
  * [[Android系统进程Zygote启动过程的源代码分析|http://blog.csdn.net/luoshengyang/article/details/6768304]]
  * [[Android 之 zygote 与进程创建|http://blog.csdn.net/xieqibao/article/details/6581975]]
+
+## ActivityThread、Instrumentation、AMS
+ * [[Android Activity.startActivity流程简介|http://blog.csdn.net/myarrow/article/details/14224273]]
+ * [[Android应用程序进程启动过程的源代码分析|http://blog.csdn.net/luoshengyang/article/details/6747696#comments]]
+ * [[框架层理解Activity生命周期(APP启动过程)|http://laokaddk.blog.51cto.com/368606/1206840]]
+ * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
+ * [[ActivityManagerService分析一：AMS的启动|http://www.xuebuyuan.com/2172927.html]]
+ * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
