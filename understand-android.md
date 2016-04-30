@@ -20,10 +20,6 @@
  * [[ActivityManagerService分析一：AMS的启动|http://www.xuebuyuan.com/2172927.html]]
  * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
 
-## Launcher
- * [[Android 4.0 Launcher源码分析系列(一)|http://mobile.51cto.com/hot-312129.htm]]
- * [[Android Launcher分析和修改9——Launcher启动APP流程|http://www.cnblogs.com/mythou/p/3187881.html]]
-
 ## WindowManagerService(WMS)
  * [[深入理解WindowManagerService|http://blog.csdn.net/innost/article/details/47660193]]
 
@@ -32,3 +28,7 @@
 
 ## SystemUI
  * [[深入理解SystemUI|http://blog.csdn.net/innost/article/details/47660591]]
+
+## Launcher
+ * [[Android 4.0 Launcher源码分析系列(一)|http://mobile.51cto.com/hot-312129.htm]]
+ * [[Android Launcher分析和修改9——Launcher启动APP流程|http://www.cnblogs.com/mythou/p/3187881.html]]
