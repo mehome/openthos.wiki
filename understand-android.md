@@ -4,6 +4,8 @@
 
 ## binder
  * [[Android Binder设计与实现 - 设计篇|http://blog.csdn.net/universus/article/details/6211589]]
+ * [[深入理解Binder|http://blog.csdn.net/innost/article/details/47208049]]
+ * [[深入理解Java Binder和MessageQueue|http://blog.csdn.net/innost/article/details/47317823]]
 
 ## zygote
  * [[Zygote浅谈|http://www.th7.cn/Program/Android/201404/187670.shtml]]
@@ -21,3 +23,12 @@
 ## Launcher
  * [[Android 4.0 Launcher源码分析系列(一)|http://mobile.51cto.com/hot-312129.htm]]
  * [[Android Launcher分析和修改9——Launcher启动APP流程|http://www.cnblogs.com/mythou/p/3187881.html]]
+
+## WindowManagerService(WMS)
+ * [[深入理解WindowManagerService|http://blog.csdn.net/innost/article/details/47660193]]
+
+## InputManagerService(IMS)
+ * [[深入理解Android输入系统|http://blog.csdn.net/innost/article/details/47660387]]
+
+## SystemUI
+ * [[深入理解SystemUI|http://blog.csdn.net/innost/article/details/47660591]]
