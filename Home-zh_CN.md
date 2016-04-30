@@ -33,6 +33,9 @@
  + [[参与步骤|joinus]]
  + [[2016年的大计划|2016-work-manpower-plan]]
  + [[新挑战|new_task]]
+* 理解android
+ + [[理解android系统|understand-android]]
+ + [[理解android-x86系统|understand-android-x86]]
 * 开发指导--android-x86相关
  + [[android x86 源码获取]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
@@ -42,7 +45,7 @@
  + [[android x86-5.1定制|android x86 iso custom]]
  + [[android-x86-5.1-cts测试|cts测试]]
  + [[android-x86 logcat info|get dmesg logcat info android x86]]
- + [[android-x86 分析|android-x86-analysis]]
+ + [[android-x86 分析|understand-android-x86]]
 
  
 **[[Troubleshooting]]**
