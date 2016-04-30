@@ -42,4 +42,4 @@
  * [[与屏幕亮度调节相关的各种方法整理|http://blog.csdn.net/zhaokaiqiang1992/article/details/35814785]]
 
 ## network
- *[[判断网络连接状态并自动界面跳转|http://blog.csdn.net/zhaokaiqiang1992/article/details/19412119]]
+ * [[判断网络连接状态并自动界面跳转|http://blog.csdn.net/zhaokaiqiang1992/article/details/19412119]]
