@@ -26,6 +26,9 @@
 ## InputManagerService(IMS)
  * [[深入理解Android输入系统|http://blog.csdn.net/innost/article/details/47660387]]
 
+## viewroot
+ *[[深入理解控件（ViewRoot）系统|http://blog.csdn.net/innost/article/details/47660471]]
+
 ## SystemUI
  * [[深入理解SystemUI|http://blog.csdn.net/innost/article/details/47660591]]
 
