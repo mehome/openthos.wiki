@@ -20,6 +20,8 @@
  + [[20160415前的进展列表|progress-before-20160415]]
  + [[20160115前的进展列表|progress-before-20160115]]
  + [[开发者总结报告--20160115里程碑|summary-before-20160115]]
+* 修复缺陷(bugfix)
+ + [[20160429前的bug列表|buglist--20160429]]
 * 讨论交流(discuss)
  + [[20160422-openthos界面设计讨论|20160422-openthos-ui-discuss]]
  + [[20160425-openthos界面设计讨论|20160425-openthos-ui-discuss]]
