@@ -35,6 +35,6 @@ windows还原|薛海龙|windows还原，做为一个APP出现在应用列表<br>
 拖拽|罗浩 | 拖拽到边界时半屏显示 |中 | [[罗浩5月计划|https://github.com/openthos/android-x86-analysis/issues/8]] |
 框选| 李兵| 框选效果均仿windows；如框选桌面上多个文件 |中 |  |
 alt+tab效果 |冯杰| 弹框效果同ubuntu/windows |高 | [[冯杰5月计划|https://github.com/openthos/multiwin-analysis/issues/73]] |
-程序运行时窗口启动样式|陈刚 | 所有的可以启动程序的地方（开始菜单的左右栏，快捷栏，桌面图标（如果有的话））<br>右键菜单中都提供三种运行方式：运行（按照系统预设名单和用户上次选择自动决定横竖屏窗口）<br>以手机模式（竖屏窗口，比例9:16，占据屏幕的尺寸比例待定）运行，<br>以桌面方式运行（横屏窗口，16：9，屏幕尺寸待定 | 高| [[陈刚5月周计划|https://github.com/openthos/multiwin-analysis/issues/70]] |
+程序运行时窗口启动样式|陈刚 | 所有的可以启动程序的地方（开始菜单的左右栏，快捷栏，桌面图标（如果有的话））<br>右键菜单中都提供三种运行方式：运行（按照系统预设名单和用户上次选择自动决定横竖屏窗口）<br>以手机模式（竖屏窗口，比例9:16，占据屏幕的尺寸比例待定）运行，<br>以桌面方式运行（横屏窗口，16：9，屏幕尺寸待定 | 高| [[陈刚5月计划|https://github.com/openthos/multiwin-analysis/issues/70]] |
 应用商店 |薛海龙| app|高 |  |
 记事本（印像记事本）| 薛海龙| app|高 |  |
