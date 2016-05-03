@@ -2,10 +2,11 @@
 ## 术语解释
  * [[术语列表|jargon-explain]]
 
-## binder
+## binder,message
  * [[Android Binder设计与实现 - 设计篇|http://blog.csdn.net/universus/article/details/6211589]]
  * [[深入理解Binder|http://blog.csdn.net/innost/article/details/47208049]]
  * [[深入理解Java Binder和MessageQueue|http://blog.csdn.net/innost/article/details/47317823]]
+ * [[Android消息驱动机制Handler+Looper+Thread+MessageQueue|http://blog.csdn.net/myarrow/article/details/16343293]]
 
 ## zygote
  * [[Zygote浅谈|http://www.th7.cn/Program/Android/201404/187670.shtml]]
