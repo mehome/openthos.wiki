@@ -42,3 +42,5 @@ PRT:整合CUPS进android |何兴鹏 | 支持3种打印机打印 | 高 | [[何兴
 PRT:打印管理功能与界面 |陶琛嵘 | 打印机/打印任务/网络打印机管理 | 高 | [[陶琛嵘5月计划|https://github.com/openthos/printer-analysis/issues/20]] |
 PRT:编译动态库/测试网络功能/移植奔图 |杨茂 | 移植动态链接库和驱动 | 高 | [[杨茂5月计划|https://github.com/openthos/printer-analysis/issues/21]] |
 PRT:界面完善/测试 |郑华利（卢晓荣） | 改善界面和测试 | 高 | [[郑华利5月计划|https://github.com/openthos/printer-analysis/issues/22]] |
+TST:系统测试 |刘明明（张晓朝） | 系统测试 | 高 | [[系统测试5月计划|https://github.com/openthos/app-testing-results/issues/49]] |
+AutoTST:自动测试 |肖络元 | 自动测试 | 高 | [[自动测试5月计划|https://github.com/openthos/kernelci-analysis/issues/17]] |
