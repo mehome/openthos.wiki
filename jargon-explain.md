@@ -15,6 +15,25 @@
 
 - WM：WindowManager
 - WMS：WindowManagerService
+- WindowSession: (IWindowSession.aidl) System private per-application interface to the window manager：也就是说每个App进程都会和WMS建立一个IWindowSession会话。这个会话被App进程用于和WMS通信。
+- Window: (IWindow.aidl) API back to a client window that the Window Manager uses to informit of interesting things happening：这句话的大意是IWindow是WMS用来做事件通知的。每当发生按键、触屏等事件时，WMS就会把这些事告诉某个IWindow。可以把IWindow想象成一个回调函数。WMS所在的SystemServer进程接收到按键事件。一个按键事件被分发的大致的流程: (1) WMS找到UI位于屏幕顶端的进程所对应的IWindow对象，这是一个Bp端对象。(2) 调用这个IWindow对象的dispatchKey。(3)IWindow对象的Bn端位于ViewRoot中，ViewRoot再根据内部View的位置信息找到真正处理这个事件的View，最后调用dispatchKey函数完成按键的处理。
+
+
+
+## 画图需要的四要素：
+
+- Bitmap：用于存储像素，也就是画布。可把它当做一块数据存储区域。
+
+- Canvas：用于记载画图的动作，比如画一个圆，画一个矩形等。Canvas类提供了这些基本的绘图函数。
+
+- Drawing primitive：绘图基元，例如矩形、圆、弧线、文本、图片等。
+
+- Paint：它用来描述绘画时使用的颜色、风格（如实线、虚线等）等。
+
+- RGB565：表示一个像素点中R分量为5位，G分量为6位，B分量为5位，并且没有Alpha分量。
+- RGB888：一个像素是一个字节，共3个字节。
+
+- PageFlipping: 中文名叫画面交换，其操作过程如下所示：(1) 分配一个能容纳两帧数据的缓冲，前面一个缓冲叫FrontBuffer，后面一个缓冲叫BackBuffer。(2)  消费者使用FrontBuffer中的旧数据，而生产者用新数据填充BackBuffer，二者互不干扰。(3) 当需要更新显示时，BackBuffer变成FrontBuffer，FrontBuffer变成BackBuffer。如此循环，这样就总能显示最新的内容了。这个过程很像我们平常的翻书动作，所以它被形象地称为PageFlipping。
 
 
 
@@ -217,6 +236,8 @@
  - onDraw() : 调用 OpenGL 相关函数绘制；
 
 ## GraphicBuffer:
+ - 是Surface系统中一个高层次的显示内存管理类，它封装了和硬件相关的一些细节，简化了应用层的处理逻辑。
+ 
  - 继承自 LightRefBase 使它支持引用计数；
 
  - 继承自 Flattenable 使它支持序列化和反序列化，可封装于 Parcel 中用于 Binder 通信:
@@ -225,4 +246,4 @@
 
   1. 请求端 BpSurface 的 requestBuffer 中 reply.read(*buffer) 会触发 unflatten() 反序列化;
 
-- 内部的 GraphicBufferAllocator 对象用于内存分配；
+- GraphicBufferAllocator: 内部的 GraphicBufferAllocator 对象用于内存分配；GraphicBuffer的存储分配和GraphicBufferAllocator有关。 ./frameworks/native/libs/ui/GraphicBufferAllocator.cpp
