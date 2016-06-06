@@ -4,7 +4,7 @@ OpenGrok是一个快速，便于使用的源码搜索引擎与对照引擎，它
 
 http://www.linuxidc.com/Linux/2013-05/84518.htm（百度上有很多的描述）
 ## 安装步骤：
-### 1.需要apache tomcat来向外提供web服务(本身是不需要依赖其他服务的)   
+### 1.需要apache tomcat来向外提供web服务(依赖JDK8以上，设置JAVA_HOME)   
 
 直接下载：wget http://mirrors.noc.im/apache/tomcat/tomcat-9/v9.0.0.M6/bin/apache-tomcat-9.0.0.M6.tar.gz 
 
