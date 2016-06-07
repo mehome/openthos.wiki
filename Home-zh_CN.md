@@ -81,6 +81,7 @@
    * [[qemu/kvm相关|qemu-kvm-related]]
    * [Android源代码REPO仓库结构分析](http://blog.csdn.net/luoshengyang/article/details/18195205)
    * [[opengrok环境搭建]]
+   * [[android-x86小问题tips]]
 
 **相关(Related)**
 * [[gpt相关简介]]
