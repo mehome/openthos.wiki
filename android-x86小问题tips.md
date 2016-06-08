@@ -27,3 +27,17 @@ mv kernel(owner:yourself) kernel  /**替换新的kernel
 vi grub/menu.lst
 
 复制一个title及配置,将配置中kernel改为自己的kernel的名字，其他不需要更改
+
+# 同方T45安装android-x86无法启动问题
+### 现象：
+第一次安装android之后正常启动时，一直无法进入开机画面；
+
+进入android debug mode后，会卡在下面的位置：
+
+`uvesafb: Getting VBE info block failed (eax=0x4f00, err=1)`
+
+`uvesafb: vbe_init() failed with -22`
+
+`uvesafb: probe of uvesafb.0 failed with error -22`
+### 回避方法：
+安装时选择grub引导方式而不要使用grub2方式
