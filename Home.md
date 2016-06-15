@@ -13,9 +13,7 @@ OTO(OPENTHOS) wiki list
 
 ### Getting start
 
-* **[[How to get an openthos-image and install|Installation-and-Running--OpenThOs-img]]**
-
-
+* **[[How to get an openthos-image and install|How-to-get-an-openthos-image]]**
 
 ### Download Build Run
 
