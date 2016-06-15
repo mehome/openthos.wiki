@@ -1,4 +1,4 @@
-[OTO(OPENTHOS](https://github.com/openthos/openthos/wiki)
+[OPENTHOS](https://github.com/openthos/openthos/wiki)
 ===
 
 
