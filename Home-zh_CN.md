@@ -14,7 +14,7 @@
 * 开发者(Developers)
  + [[开发者列表|developer list]]
 * 进度(Progress)
- + [[20160630前的进展列表|progress-before-20160430]]
+ + [[20160630前的进展列表|progress-before-20160630]]
  + [[20160531前的进展列表|progress-before-20160531]]
  + [[20160423前的进展列表|progress-before-20160423]]
  + [[20160415前的进展列表|progress-before-20160415]]
