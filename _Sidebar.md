@@ -14,7 +14,7 @@
 ### Getting start
 
 * **[[How to get an openthos-image]]**
-* **[[How to install|Download_Build_Run_OTO]**
+* **[[How to install|Download_Build_Run_OTO]]**
 
 
 
