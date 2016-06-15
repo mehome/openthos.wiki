@@ -45,6 +45,7 @@ OTO(OPENTHOS) wiki list
   * [[Compatibility Testing Suit-CTS|CTS]]
   * [[GPU passthrough|gpu_passthrough]]
   * [[virtio-gpu|virtio-gpu]]
+  * [[customized-design]]
 
 ### Developers
 
