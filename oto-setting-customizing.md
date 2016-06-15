@@ -1,18 +1,23 @@
-原Settings与OtoSettings设计对比，冗余功能总结
+# 原Settings与OtoSettings设计对比，冗余功能总结
 
-可删除    
-可保留    
-不确定，需确认   
-
+X: 可删除    
+Y: 可保留    
+N: 不确定，需确认   
+Z: 扩展/更新
 
 按照原settings模块分析
 
 整体问题：
-1，Settings及内部条目进入后，右上脚都存在search（搜索功能），此功能是否去掉
-一，wireless&networks
-A，Wifi
-相同点：打开button，可检索无线，点击某项可弹出链接对话框
-不同点：
+N:1，Settings及内部条目进入后，右上脚都存在search（搜索功能），此功能是否去掉?
+
+Y: 保留
+
+## 一 wireless&networks
+
+### A，Wifi
+#### 相同点：打开button，可检索无线，点击某项可弹出链接对话框
+#### 不同点：
+
 原settings中Wifi进入右上角，除search功能外还存在popupWindow选项（此选项包含三个功能--->Add network/Refresh/Advanced）
 Add netWork  弹出对话框添加新的网络
 Refresh    刷新当前无线网络
