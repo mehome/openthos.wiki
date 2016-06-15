@@ -41,6 +41,7 @@ Microsoft Powerpoint|||||
 Microsoft outlook|||||
 Microsoft onenote||||
 firefox|||||
+谷歌拼音输入法|||||
 CZfilemanager||支持右键|||
 ES文件管理器||不支持右键 |||
 QQ|||||
