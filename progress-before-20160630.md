@@ -35,7 +35,7 @@ alt+tab效果|冯杰| 横排显示，还有BUG|
 声音外放||同方几款本无声音，其他机器有声音|||
 oto-appstore|薛海龙|部分完成|||
 oto-OTA|石智强|开始调研中|||
-
+oto-Filemanager|缺人|filemanager+seafile|||
 
 
 
