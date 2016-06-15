@@ -36,7 +36,7 @@ alt+tab效果|冯杰| 横排显示，还有BUG|
 oto-appstore|薛海龙|部分完成|||
 oto-OTA|石智强|开始调研中|||
 oto-Filemanager|缺人|filemanager+seafile|||
-
+快捷键定义setting|缺人|可定义快捷键完成特定功能|||
 
 
 
