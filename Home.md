@@ -1,4 +1,4 @@
-Openthos wiki list
+OTO(OPENTHOS) wiki list
 ===
 
 
@@ -21,9 +21,9 @@ Openthos wiki list
 
 * **[[Requirements]]**
 
-#### OpenThos
+#### OTO(OPENTHOS)
 
-* **[[Download, Build, Run OpenThos|Download_Build_Run_OTO]]**
+* **[[Download, Build, Run OPENTHOS|Download_Build_Run_OTO]]**
 
 #### Android-x86
 
