@@ -35,10 +35,14 @@ alt+tab效果|横排显示| 原生效果|高
 锁屏|1.快捷键锁屏<br>2.不进入黑屏，支持回车键调出密码输入框|1.不支持快捷键锁屏2.不支持回车，只能鼠标向上滑动屏幕方可出现密码框|| | 
 应用多开|如登录两个QQ号|不支持 | 
 WPS|||||
-Micro-office|||||
+Microsoft Excel|||||
+Microsoft Excel
+Microsoft Excel
+Microsoft Excel
 firefox|||||
 CZfilemanager|||||
 QQ|||||
 微信|||||
+
 
 
