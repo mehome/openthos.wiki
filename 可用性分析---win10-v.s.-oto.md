@@ -36,13 +36,26 @@ alt+tab效果|横排显示| 原生效果|高
 应用多开|如登录两个QQ号|不支持 | 
 WPS|||||
 Microsoft Excel|||||
-Microsoft Excel
-Microsoft Excel
-Microsoft Excel
+Microsoft Word|||||
+Microsoft Powerpoint|||||
+Microsoft outlook|||||
+Microsoft onenote||||
 firefox|||||
-CZfilemanager|||||
+CZfilemanager||支持右键|||
+ES文件管理器||不支持右键 |||
 QQ|||||
 微信|||||
+百度云|||||
+Angrybird|||||
+2048|||||
+豌豆荚|||||
+高德地图|||||
+淘宝网|||||
+京东网|||||
+涂牛旅游HD|||||
+携程|||||
+
+
 
 
 
