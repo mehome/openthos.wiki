@@ -37,6 +37,9 @@ oto-appstore|薛海龙|部分完成|||
 oto-OTA|石智强|开始调研中|||
 oto-Filemanager|缺人|filemanager+seafile|||
 快捷键定义setting|缺人|可定义快捷键完成特定功能|||
+系统尺寸配置和报告|缺人|如何汇报给应用一个虚拟的系统尺寸？用于ms office|||
+oto-for-android-6|缺人|开始调研中|||
+android-6-x86-bug-fix|缺人|开始调研中|||
 
 
 
