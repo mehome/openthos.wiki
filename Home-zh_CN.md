@@ -14,7 +14,7 @@
 * 开发者(Developers)
  + [[开发者列表|developer list]]
 * 应用支持情况（supported apps）
- + [[支持的应用列表|应用测试列表]]
+ + [[支持的应用列表|应用测试列表.md]]
 * 进度(Progress)
  + [[20160630前的进展列表|progress-before-20160630]]
  + [[20160531前的进展列表|progress-before-20160531]]
