@@ -40,6 +40,8 @@ oto-Filemanager|缺人|filemanager+seafile|||
 系统尺寸配置和报告|缺人|如何汇报给应用一个虚拟的系统尺寸？用于ms office|||
 oto-for-android-6|缺人|开始调研中|||
 android-6-x86-bug-fix|缺人|开始调研中|||
+多屏显示|缺人|开始调研中|||
+支持linux gui app|缺人|开始调研中|||
 
 
 
