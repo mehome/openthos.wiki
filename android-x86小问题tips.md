@@ -41,3 +41,10 @@ vi grub/menu.lst
 `uvesafb: probe of uvesafb.0 failed with error -22`
 ### 回避方法：
 安装时选择grub引导方式而不要使用grub2方式
+
+# 需要在命令行中开关wifi
+利用am发送广播命令：
+
+am broadcast -a android.net.wifi.WIFI_STATE_CHANGED -e wifi_state 1            禁止WIFI
+
+am broadcast -a android.net.wifi.WIFI_STATE_CHANGED -e wifi_state 3            开启WIFI
