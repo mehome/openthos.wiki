@@ -84,15 +84,18 @@ sudo dd if=android_x86_64.img of=your_usb_device（no partition number e.g. /dev
   
   **Reports of successes or failures on other distributions are welcome.**
 
-### about change kernel
+### about change kernel module
 ```
 source build/envsetup.sh
 lunch $target_build
 cd out/target/product/x86_64/obj/kernel
 make menuconfig
-make
+make modules
 
 cd  oto_dir
+rm -rf $OUT/target/product/x86_64/system/lib/modules
+rm -rf $OUT/target/product/x86_64/system.img
+rm -rf $OUT/target/product/x86_64/system.sfs
 
 make iso_img -j8
 
