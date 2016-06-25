@@ -1,3 +1,4 @@
+
 ### 对于linux睡眠及崩溃相关bug的调试方法
 
 kernel 配置打开：
@@ -13,6 +14,16 @@ panic=N N秒后重启
 panic=0 不重启
 panic=-N 立即重启
 ```
+
+### Enabling in Kernel Config
+To enable the dump_stack() function in the kernel config the following options must be set. You can use make menuconfig or make xconfig to do this.
+
+- Kernel hacking -> Kernel debugging
+- Kernel hacking -> Verbose kernel error messages
+
+Enabling these two options will change the dump_stack() function from a do nothing function to dumping the stack.
+
+You need to rebuild your Linux kernel image after enabling these options.
 
 Referance:
 https://01.org/zh/blogs/rzhang/2015/best-practice-debug-linux-suspend/hibernate-issues
