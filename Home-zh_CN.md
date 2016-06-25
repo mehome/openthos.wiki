@@ -53,7 +53,7 @@
  + [[android-x86-5.1-cts测试|cts测试]]
  + [[android-x86 logcat info|get dmesg logcat info android x86]]
  + [[android-x86 分析|understand-android-x86]]
-
+ + [[kernel panic分析|understand-kernel-panic]]
  
 **[[Troubleshooting]]**
 
