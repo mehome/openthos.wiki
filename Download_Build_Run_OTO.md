@@ -83,4 +83,18 @@ sudo dd if=android_x86_64.img of=your_usb_device（no partition number e.g. /dev
   Boot with grub2：Enter your PC's setup and set all boot selection to disable. After you do that and reboot, you will enter grub2 and you can select a menuentry(openthos,openthos debug,windows) to boot the system you want.
   
   **Reports of successes or failures on other distributions are welcome.**
-   
+
+### about change kernel
+```
+source build/envsetup.sh
+lunch $target_build
+cd out/target/product/x86_64/obj/kernel
+make menuconfig
+make
+
+cd  oto_dir
+
+make iso_img -j8
+
+sudo dd if=$OUT/target/product/x86_64/android_x86_64.iso of=/dev/sdd
+```   
