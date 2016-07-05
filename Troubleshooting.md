@@ -6,3 +6,17 @@
 
 * [[requestBuufer]]  
 keyword: 4.4.0 rc4, crush, requestBuufer
+
+### 同方笔记本T43/T45，EFI安装完成后，启动时出错无法进入系统
+
+默认EFI安装会格式化分区为FAT格式，正确安装方式如下：
+
+1. 电脑bios设置打开UEFI，打开CSM；
+
+2. 电脑硬盘分区使用dos方案而非GTP;
+
+3. U盘使用dd命令烧写android-x86.iso;
+
+4. 安装时，不安装grub，安装uefi;
+
+已在T45测试成功。
