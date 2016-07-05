@@ -7,7 +7,7 @@
 * [[requestBuufer]]  
 keyword: 4.4.0 rc4, crush, requestBuufer
 
-### 同方笔记本T43/T45，EFI安装完成后，启动时出错无法进入系统
+##### 同方笔记本T43/T45，EFI安装完成后，启动时出错无法进入系统
 默认EFI安装会格式化分区为FAT格式，正确安装方式如下：
 
 1. 电脑bios设置打开UEFI，打开CSM；
@@ -17,7 +17,7 @@ keyword: 4.4.0 rc4, crush, requestBuufer
 
 已在T45测试成功。
 
-### 清华同方笔记本T45,android-x86可进入grub，但进入桌面失败
+##### 清华同方笔记本T45,android-x86可进入grub，但进入桌面失败
 现先把“笔记本-清华同方”的多个硬盘分区全部删除，继续测试lollipop-x86 kernel-4.4.4
 可成功进入android-x86桌面。
 
