@@ -1,4 +1,4 @@
-# developer list
+# developer list（before 201601）
 
 | name  | github id  |  git repo | work descript |
 | ----- | --------- | --------- | ------------- |
@@ -22,7 +22,7 @@
 | [[陶琛嵘]] | taocr | printer-analysis | 打印分析　|
 | [[杨茂]] | YangMao111 | printer-analysis | 打印分析　|
 
-# Personal July Plan
+#  developer list (2016.07 Plan)
 
 | Name  | Github Id  |  July Plan|
 | ----- | --------- | --------- |
@@ -45,8 +45,9 @@
 | [[刘畅]]   |  littletigerbj   |  [[个人计划|https://github.com/openthos/multiwin-analysis/issues/262]]   |
 | [[薛海龙]]   |  xhl2791188   |  [[个人计划|https://github.com/openthos/customized-android-analysis/issues/52]]   |
 | [[石智强]]   |  Entiy   |  [[个人计划|https://github.com/openthos/customized-android-analysis/issues/51]]   |
+| [[陈渝]]   |  chyyuu   |  [[个人计划|https://github.com/openthos/kernelci-analysis/issues/39]]   |
 | [[王建兴]]   |  faxiang1230   |  [[个人计划|https://github.com/openthos/multidisp-analysis/issues/18]]   |
 | [[王向军]]   |  hcrack   |  [[个人计划|https://github.com/openthos/multiwin-analysis/issues/263]]   |
 | [[肖络元]]   |  elliott10   |  [[个人计划|https://github.com/openthos/kernelci-analysis/issues/37]]   |
-| [[王琪]]   |  mengyu234@163.com   |  [[个人计划|https://github.com/openthos/multiwin-analysis/issues/261]]   |
+| [[王琪]]   |  mengyu234   |  [[个人计划|https://github.com/openthos/multiwin-analysis/issues/261]]   |
 
