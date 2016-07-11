@@ -33,15 +33,15 @@ alt+tab效果|冯杰|100%<br> 横排显示，还有BUG|
 关机||100%完成|||
 重启||100%完成|||
 声音外放||100% 有声音|||
-oto-appstore|薛海龙|部分完成|||
-oto-OTA|石智强|开始调研中|||
-oto-Filemanager|缺人|filemanager+seafile|||
-快捷键定义setting|缺人|可定义快捷键完成特定功能|||
-系统尺寸配置和报告|缺人|如何汇报给应用一个虚拟的系统尺寸？用于ms office|||
-oto-for-android-6|缺人|开始调研中|||
+oto-appstore|薛海龙|100% 但有BUG|||
+oto-OTA|石智强|10% 开始调研中|||
+oto-Filemanager|朱思敏|5%<br> filemanager+seafile|||
+快捷键定义setting|缺人|0%<br> 可定义快捷键完成特定功能|||
+系统尺寸配置和报告|缺人|0% <br>如何汇报给应用一个虚拟的系统尺寸？用于ms office|||
+oto-for-android-6|冯杰|开始调研中|||
 android-6-x86-bug-fix|缺人|开始调研中|||
-多屏显示|缺人|开始调研中|||
-支持linux gui app|缺人|开始调研中|||
+多屏显示|陈刚|50%<br>不支持同方机器<br>分辨率不对 |||
+支持linux gui app|肖络元|50% 开始调研中|||
 
 
 
