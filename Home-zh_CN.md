@@ -3,6 +3,10 @@
 **概述(Overview)**
 
 我们将从小事一步一步做起，也许就能完成一个有趣的事情--可在桌面上玩的android！
+现在就可以下载一个安装镜像试试！
+
+http://pan.baidu.com/s/1kVauJ5t PW:y48g
+
 * [[小目标|openthos-smallgoal]]
 * [[大目标|openthos的目标]]
 * 计划(Plan)
