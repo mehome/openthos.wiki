@@ -1,4 +1,4 @@
-# How to get an openthos image
+# How to get an current openthos image
 
 If you want to try our system, you can download our images from baidu cloud disk:
 
