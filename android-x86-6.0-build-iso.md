@@ -108,6 +108,13 @@ REPO_URL = 'git://192.168.0.185/git-repo' 或清华大学的源：REPO_URL = 'ht
 repo sync
 ```
 
+注意，如何发现下载速度慢，可能是由于到google站点去取源码了，可以修改 .repo/manifest.xml的第５行为
+```
+   fetch="git://192.168.0.185/marshmallow-x86/" />
+```
+改用下载本地的源码，速度就快了。
+
+
 ## 建立multiwindow开发分支：
 ```
 repo start multiwindow --all 
