@@ -73,7 +73,7 @@ cd build
 make -j8
 ```
 ## Build Android-x86-6.0
-[android-x86-6.0-build-iso] 
+[[android-x86-6.0-build-iso]] 
 ## run
 ```
 /home/chyyuu/develop/qemu-related/qemu/build-2.6/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 1024 -serial stdio -cdrom ./android_x86_64.iso  -device virtio-gpu-pci,virgl
