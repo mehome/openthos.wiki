@@ -1,9 +1,12 @@
+
 Instructions for building Android-x86 Marshmallow using mesa/DRM graphics stack. Currently supported is virtio-gpu on QEMU (x86 KVM).
 
 ### Install dependent packages
 This is for ubuntu and assuming your machine is already setup for building kernel and QEMU.
 
 `sudo apt-get install libgbm-dev libsdl2-dev libgtk-3-dev libgles2-mesa-dev libpixman-1-dev libtool autoconf`
+
+#before qemu-2.6
 
 ### Build virglrenderer
 
@@ -53,3 +56,25 @@ Then press "ctrl-alt-2" to see the GPU-based screen in qemu.
 
 ## Reference
  - https://github.com/robherring/generic_device/wiki/Android-with-DRM-mesa-graphics
+
+# after qemu-2.6
+## get qemu-2.6 sorce code
+From 
+
+```http://wiki.qemu-project.org/download/qemu-2.6.0.tar.bz2```
+
+## compile qemu-2.6
+```
+tar jxf qemu-2.6.0.tar.bz2
+cd qemu-2.6.0
+mkdir build
+cd build
+../configure --target-list=x86_64-softmmu --enable-kvm
+make -j8
+```
+## Build Android-x86-6.0
+ 
+## run
+```
+/home/chyyuu/develop/qemu-related/qemu/build-2.6/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 1024 -serial stdio -cdrom ./android_x86_64.iso  -device virtio-gpu-pci,virgl
+```
