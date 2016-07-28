@@ -61,7 +61,7 @@ Then press "ctrl-alt-2" to see the GPU-based screen in qemu.
 ## get qemu-2.6 sorce code
 From 
 
-```http://wiki.qemu-project.org/download/qemu-2.6.0.tar.bz2```
+http://wiki.qemu-project.org/download/qemu-2.6.0.tar.bz2
 
 ## compile qemu-2.6
 ```
