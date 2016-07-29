@@ -106,6 +106,6 @@ packages/apps没有仓库；
 把本地分支multiwindow代码，也就是头heads的代码，提交到服务器的multiwindow的分支上。
 
 
-第７步：发邮件通知
+- 第７步：发邮件通知
 
 ｀git send-email --To bigandroid@googlegroups.com 0001-frameworks-base-SystemUI-Use-little-fonts-for-notifi.patch｀ 
