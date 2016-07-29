@@ -15,8 +15,8 @@ PassWord: y48g
 * 硬件支持情况（supported hardwares）
  + [硬件支持列表](https://github.com/openthos/app-testing-results/blob/master/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
 
-* 硬件支持情况（supported systems）
- + [系统支持列表](https://github.com/openthos/app-testing-results/blob/master/system-test-list.md)
+* 系统扩展情况（supported systems）
+ + [系统扩展列表](https://github.com/openthos/app-testing-results/blob/master/system-test-list.md)
 
 
 * 应用支持情况（supported apps）
