@@ -44,7 +44,6 @@ PassWord: y48g
  + [[OTO开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
 * 参与openthos
  + [[参与步骤|joinus]]
- + [[2016年的大计划|2016-work-manpower-plan]]
  + [[新挑战|new_task]]
 * 理解android
  + [[理解android系统|understand-android]]
