@@ -7,6 +7,7 @@
 EFIbootloader|sys|N/A|10%|1+1
 DisplayMirror|sys|N/A|50%|1+1
 ImproveSecurity|sys|N/A|10%|1+1
+DevelSupport|sys|N/A|90%|1+1
 [Settings](https://github.com/openthos/setting-analysis)|app|[20160728总结](https://github.com/openthos/setting-analysis/blob/master/setings_implement.md)| 85% | 2+1
 [SystemUI-start/status](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/systemui_on_july.md)| 90% |2+1
 [FileManager+seafile](https://github.com/openthos/oto-filemanager)|app|[20160728总结](https://github.com/openthos/oto-filemanager/blob/master/doc/summary/filemanager_on_july.md)| 45% |2+1
@@ -14,3 +15,4 @@ ImproveSecurity|sys|N/A|10%|1+1
 [Notification](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 40% |2+1
 [recovery](https://github.com/openthos/recovery-win-system)|app|[20160728总结]()|95%|2+1
 Desktop/Launcher|app|N/A|10%|1+1
+Testing|sys|N/A|90%|5+1
