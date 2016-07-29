@@ -39,8 +39,7 @@ http://pan.baidu.com/s/1kVauJ5t PW:y48g
 **开始(Get start)**
 * 新手入门
  + 自学下面提供的学习资料，特别是git/github/markdown，了解AOSP和android-x86
- + [[编译环境搭建指南(Establishing a Build Environment Guide)]]
- + [下载/编译/运行AOSP-6] (AOSP-6.0-x86_64-kernel-3.10-in-ubuntu-15.04)
+ + [[OTO开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
 * 参与openthos
  + [[参与步骤|joinus]]
  + [[2016年的大计划|2016-work-manpower-plan]]
