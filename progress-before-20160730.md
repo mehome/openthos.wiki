@@ -7,7 +7,7 @@
 EFIbootloader|sys|N/A|10%|1+1
 DisplayMirror|sys|N/A|50%|1+1
 Security-Crypt/Authority|sys|N/A|10%|2+1
-DevelSupport|sys|N/A|90%|1+1
+DevelSupport|sys|[20160728总结](https://github.com/openthos/system-analysis/blob/master/other/doc/android-x86%E6%BA%90%E4%BB%A3%E7%A0%81%E5%BC%80%E5%8F%91%E7%9A%84%E9%83%A8%E7%BD%B2.doc)|90%|1+1
 [Settings](https://github.com/openthos/setting-analysis)|app|[20160728总结](https://github.com/openthos/setting-analysis/blob/master/setings_implement.md)| 85% | 2+1
 [SystemUI-start/status](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/systemui_on_july.md)| 80% |2+1
 [FileManager+seafile](https://github.com/openthos/oto-filemanager)|app|[20160728总结](https://github.com/openthos/oto-filemanager/blob/master/doc/summary/filemanager_on_july.md)| 45% |2+1
