@@ -6,6 +6,6 @@
 [multiwin](https://github.com/openthos/multiwin-analysis)|system|[20160728总结](https://github.com/openthos/multiwin-analysis/blob/master/status-20160731.md)|80% |
 [Settings](https://github.com/openthos/setting-analysis)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
 [SystemUI](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
-[FileManager](https://github.com/openthos/printer-analysis)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
+[FileManager](https://github.com/openthos/oto-filemanager)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
 [AppStore](https://github.com/openthos/appstore-ota-analysis)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
 [Notification](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% |
