@@ -3,7 +3,8 @@
 If you want to try our system, you can download our images from baidu cloud disk:
 
  ```
-http://pan.baidu.com/s/1kVauJ5t PW:y48g
+ISO addr: http://pan.baidu.com/s/1kVauJ5t 
+PassWord: y48g
  ```
 
 Then you can watch [[Installation guide|Installation and Running Builds]] to run our images in your PC, or [[try it by virtualbox|How to boot with virtualbox]]
