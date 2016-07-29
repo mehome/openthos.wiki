@@ -12,8 +12,6 @@ PassWord: y48g
 
 * [[小目标|openthos-smallgoal]]
 
-* 开发者(Developers)
- + [[开发者列表|developer list]]
 * 硬件支持情况（supported hardwares）
  + [支持的硬件列表](https://github.com/openthos/app-testing-results/blob/master/%E6%B5%8B%E8%AF%95%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8.md)
 * 应用支持情况（supported apps）
@@ -28,6 +26,9 @@ PassWord: y48g
 * 开发指导--android-x86相关
  + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
  + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
+
+* 开发者(Developers)
+ + [[开发者列表|developer list]]
 
 * 进度(Progress)
  + [[20160630前的进展列表|progress-before-20160630]]
