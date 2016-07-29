@@ -30,7 +30,7 @@ PassWord: y48g
  + [[开发者列表|developer list]]
 
 * 进度(Progress)
- + [[20160630前的进展列表|progress-before-20160630]]
+ + [[20160730前的进展列表|progress-before-20160730]]
 
 * 修复缺陷(bugfix)
  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
