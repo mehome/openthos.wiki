@@ -35,6 +35,4 @@ PassWord: y48g
 * 修复缺陷(bugfix)
  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
 
-**相关(Related)**
-
 **[[各种OTO开发相关信息|archieves]]**
