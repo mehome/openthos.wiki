@@ -4,7 +4,7 @@
 [printer](https://github.com/openthos/printer-analysis)|sys|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% | 2+2
 [sys+kernel](https://github.com/openthos/linux)|sys|[20160728总结](https://github.com/openthos/system-analysis/blob/master/kernel-related/kernel-devel-summary-20160728.md)| 85% | 2+1
 [multiwin](https://github.com/openthos/multiwin-analysis)|sys|[20160728总结] (https://github.com/openthos/multiwin-analysis/blob/master/status-20160731.md)|80% | 3+1
-EFIbootloader|sys|N/A|10%|1+1
+EFIbootloader|sys|[20160728总结](https://github.com/openthos/boto-analysis/blob/master/summary-20160730.md)|70%|1+1
 DisplayMirror|sys|[20160728总结](https://github.com/openthos/system-analysis/issues/46)|50%|1+1
 Security-Crypt/Authority|sys|N/A|10%|2+1
 DevelSupport|sys|[20160728总结](https://github.com/openthos/system-analysis/blob/master/other/doc/android-x86%E6%BA%90%E4%BB%A3%E7%A0%81%E5%BC%80%E5%8F%91%E7%9A%84%E9%83%A8%E7%BD%B2.doc)|90%|1+1
