@@ -71,3 +71,41 @@ packages/apps没有仓库；
  - 命令一：multiwindow是说获取服务器manifest.git 主干下的一个分支multiwindow下代码
 
  - 命令二：multiwindow是说在本地创建一个multiwindow分支，也就是在本地创建一个multiwindow仓库
+
+### 如何提交代码，如何打补丁？
+***提交代码７大步骤***
+
+- 第１步：创建本地multiwindow分支子分支lc
+
+`git  checkout -b lc`
+
+
+- 第２步：创建补丁，打补丁
+
+`git  apply  diff.patch`
+
+- 第３步：提交补丁到本地分支lc
+
+` git commit -a -s`
+
+
+- 第４步：格式化输出补丁至头节点HEAD
+
+`git format-patch -M HEAD^`
+
+
+- 第５步：从子分支lc切换到本地分支multiwindow
+
+`git checkout multiwindow`
+
+
+- 第６步：把代码上传到远程服务器的 multiwindow分支上
+
+`git push  devorg multiwindow:refs/heads/multiwindow`
+
+把本地分支multiwindow代码，也就是头heads的代码，提交到服务器的multiwindow的分支上。
+
+
+第７步：发邮件通知
+
+｀git send-email --To bigandroid@googlegroups.com 0001-frameworks-base-SystemUI-Use-little-fonts-for-notifi.patch｀ 
