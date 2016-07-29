@@ -15,5 +15,5 @@ DevelSupport|sys|N/A|90%|1+1
 [Notification](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 40% |2+1
 [recovery](https://github.com/openthos/recovery-win-system)|app|[20160728总结](https://github.com/openthos/recovery-win-system/blob/master/doc/winrecovery_on_july.md)|95%|2+1
 [firstboot-config](https://github.com/openthos/firtboot-config-analysis)|app|[20160728总结](https://github.com/openthos/firtboot-config-analysis/blob/master/doc/summary/firstboot_on_july.md)|80%|2+1
-Desktop/Launcher|app|N/A|10%|1+1
+Desktop/Launcher|app|NoDevel|10%|1+1
 Testing|sys|[测试情况](https://dev.openthos.org/zentao/zentao/project-bug-1-severity_asc-0-178-20.html)|90%|5+1
