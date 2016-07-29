@@ -4,8 +4,8 @@
 [printer](https://github.com/openthos/printer-analysis)|system|[20160728总结](https://github.com/openthos/printer-analysis/blob/master/doc/zh/OVREVIEW.md)| 95% | 2+2
 [kernel](https://github.com/openthos/linux)|system|[20160728总结](https://github.com/openthos/system-analysis/blob/master/kernel-related/kernel-devel-summary-20160728.md)| 85% | 1
 [multiwin](https://github.com/openthos/multiwin-analysis)|system|[20160728总结] (https://github.com/openthos/multiwin-analysis/blob/master/status-20160731.md)|80% | 3+1
-[Settings](https://github.com/openthos/setting-analysis)|app|[20160728总结](https://github.com/openthos/setting-analysis/blob/master/setings_implement.md)| 85% | 3+1
-[SystemUI](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/systemui_on_july.md)| 90% |1+2
+[Settings](https://github.com/openthos/setting-analysis)|app|[20160728总结](https://github.com/openthos/setting-analysis/blob/master/setings_implement.md)| 85% | 2+1
+[SystemUI](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/systemui_on_july.md)| 90% |1+1
 [FileManager](https://github.com/openthos/oto-filemanager)|app|[20160728总结](https://github.com/openthos/oto-filemanager/blob/master/doc/summary/filemanager_on_july.md)| 45% |2+1
 [AppStore](https://github.com/openthos/appstore-ota-analysis)|app|[20160728总结](https://github.com/openthos/appstore-ota-analysis/blob/master/doc/summary/appstore-ota_on_july.md)| 40% |2+1
-[Notification](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 85% |1+1
+[Notification](https://github.com/openthos/systemui-analysis)|app|[20160728总结](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 85% |2+1
