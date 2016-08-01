@@ -74,7 +74,7 @@ make -j8
 ```
 ## Build Android-x86-6.0
 [[android-x86-6.0-build-iso]] 
-## run
+## run 
 ```
-/home/chyyuu/develop/qemu-related/qemu/build-2.6/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 1024 -serial stdio -cdrom ./android_x86_64.iso  -device virtio-gpu-pci,virgl
+/home/chyyuu/develop/qemu-related/qemu/build-2.6/x86_64-softmmu/qemu-system-x86_64 -enable-kvm -m 1024 -serial stdio -cdrom /backup/android-related/android-x86-related/out/target/product/x86/android_x86.iso -hda /backup/vms/diska.img -device virtio-gpu-pci,virgl
 ```
