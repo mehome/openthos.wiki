@@ -1,4 +1,5 @@
 <b><font size=7>wiki is human's second brain.</font></b>
+[[英文首页|Home]]
 
 **概述(Overview)**
 
