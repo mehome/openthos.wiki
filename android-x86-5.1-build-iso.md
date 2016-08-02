@@ -130,6 +130,19 @@ qemu-system-x86_64 -enable-kvm -m 4G -bios OVMF.fd -hdb android_x86_64.img -vga 
   console=ttyS0  用串口交互
 ```
 
+
+### 通过adb连接qemu进行调试(BIOS模式)
+
+```
+$ qemu-system-x86_64 -enable-kvm -m 4G -cdrom android_x86_64.iso -vga cirrus -serial stdio -redir tcp:5555::5555
+$ adb shell
+```
+### 支持virgl方式（BIOS调试）,qemu-2.6+
+
+```
+qemu-system-x86_64 -enable-kvm -m 3096 -serial stdio -cdrom android_x86＿６４.iso -hda diska.img -device virtio-gpu-pci,virgl -redir tcp:5555::5555
+```
+
 # 实验室android-x86 5.1 lollipop-x86 代码托管服务器
 
 ## 下载 repo 工具:
@@ -187,4 +200,9 @@ git push devorg multiwindow:refs/heads/multiwindow
 ## 将所有project的multiwindow分支提交到远程仓库：
 ```
 repo forall -c git push devorg multiwindow:refs/heads/multiwindow
+```
+### 第三方app
+第三方APP ，均已上传至如下地址。git clone到本地即可
+```
+git://192.168.0.185/openthos-apps
 ```
