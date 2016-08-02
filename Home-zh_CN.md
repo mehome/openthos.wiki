@@ -6,7 +6,7 @@
 现在就可以下载一个安装镜像试试！
 
 
-[下载OTO ISO地址](http://pan.baidu.com/s/1kVauJ5t) PassWord: y48g
+[下载OTO ISO地址](http://pan.baidu.com/s/1kVauJ5t) -- PassWord: y48g
 
 * [[小目标|openthos-smallgoal]]
 
