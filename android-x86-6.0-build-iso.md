@@ -59,6 +59,16 @@ rm -rf $OUT/obj/kernel
 
 ## 用qemu-system-x86_64测试
 
+### (optional) 编译qemu
+```
+git clone git://git.qemu.org/qemu.git
+cd qemu
+mkdir build
+cd build
+../configure --target-list='x86_64-softmmu,i386-softmmu' --enable-sdl --audio-drv-list='oss alsa sdl pa'
+make -j8
+cd ..
+```
 ### BIOS 模式
 ```bash
 qemu-system-x86_64 -enable-kvm -m 4G -cdrom android_x86_64.iso -vga std -serial stdio
