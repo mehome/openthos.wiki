@@ -96,7 +96,10 @@ $ adb shell
 ```
 qemu-system-x86_64 -enable-kvm -m 3096 -serial stdio -cdrom android_x86＿６４.iso -hda diska.img -device virtio-gpu-pci,virgl -redir tcp:5555::5555
 ```
-
+### 支持audio（BIOS调试）,qemu-2.6+
+```
+QEMU_AUDIO_DRV=alsa qemu-system-x86_64 -enable-kvm -m 3096 -serial stdio -cdrom android_x86＿６４.iso -hda diska.img -device virtio-gpu-pci,virgl -soundhw es1370 -redir tcp:5555::5555
+```
 # 实验室android-x86 6.0 marshmallow-x86 代码托管服务器
 
 ## 下载 repo 工具:
