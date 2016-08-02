@@ -1,6 +1,6 @@
 OTO(OPENTHOS) wiki list
 ===
-
+[[Chinese Wiki Page|Home-zh_CN]].
 
 ###Overview
 
