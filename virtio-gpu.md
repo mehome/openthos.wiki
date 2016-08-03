@@ -72,6 +72,9 @@ cd build
 ../configure --target-list=x86_64-softmmu --enable-kvm
 make -j8
 ```
+### virgl
+if you want to build qemu-with-virgl, you also need install virglrenderer
+
 ## Build Android-x86-6.0
 [[android-x86-6.0-build-iso]] 
 ## run 
