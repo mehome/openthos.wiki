@@ -65,7 +65,7 @@ git clone git://git.qemu.org/qemu.git
 cd qemu
 mkdir build
 cd build
-../configure --target-list='x86_64-softmmu,i386-softmmu' --enable-sdl --audio-drv-list='oss alsa sdl pa'
+../configure --target-list=x86_64-softmmu,i386-softmmu --enable-sdl --audio-drv-list=oss,alsa,sdl,pa --enable-spice
 make -j8
 cd ..
 ```
