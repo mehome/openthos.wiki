@@ -65,10 +65,13 @@ git clone git://git.qemu.org/qemu.git
 cd qemu
 mkdir build
 cd build
-../configure --target-list=x86_64-softmmu,i386-softmmu --enable-sdl --audio-drv-list=oss,alsa,sdl,pa --enable-spice
+../configure --target-list=x86_64-softmmu,i386-softmmu --enable-sdl --audio-drv-list=oss,alsa,sdl,pa --enable-spice --enable-gtk --with-gtkabi=3.0
 make -j8
 cd ..
 ```
+
+if you want to build qemu-with-virgl, you also need install virglrenderer
+
 ### BIOS 模式
 ```bash
 qemu-system-x86_64 -enable-kvm -m 4G -cdrom android_x86_64.iso -vga std -serial stdio
