@@ -10,7 +10,7 @@ This is for ubuntu and assuming your machine is already setup for building kerne
 
 ### Build virglrenderer
 
-- `git clone git://people.freedesktop.org/~airlied/virglrenderer`
+- `git clone git://people.freedesktop.org/~airlied/virglrenderer`  OR `git://git.freedesktop.org/git/virglrenderer`
 - `./autogen.sh`
 - HACK: Remove the line with CODE_COVERAGE_RULES in generated Makefile. Alternatively, install the necessary dependency.
 - `make`
