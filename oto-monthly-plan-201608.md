@@ -10,7 +10,7 @@ Security-Crypt/Authority|sys|NoDevel|10%|2+1
 [DevelSupport](https://github.com/openthos/openthos/wiki/%E7%BC%96%E8%AF%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E6%8C%87%E5%8D%97%28Establishing-a-Build-Environment-Guide%29)|sys|[8月计划与人员安排](https://github.com/openthos/system-analysis/blob/master/maintain/develop-maintain.md)|90%|1+1
 [Settings](https://github.com/openthos/setting-analysis)|app|[8月计划与人员安排](https://github.com/openthos/setting-analysis/blob/master/setings_implement.md)| 85% | 2+1
 [SystemUI-start/status](https://github.com/openthos/systemui-analysis)|app|[8月计划与人员安排](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/systemui_on_july.md)| 80% |2+1
-[FileManager+seafile](https://github.com/openthos/oto-filemanager)|app|[8月计划与人员安排](https://github.com/openthos/oto-filemanager/blob/master/doc/summary/filemanager_on_july.md)| 45% |2+1
+[FileManager+seafile](https://github.com/openthos/oto-filemanager)|app|[8月计划与人员安排](https://github.com/openthos/oto-filemanager/blob/master/doc/summary/OVERVIEW.md)| 45% |2+1
 [AppStore+OTA](https://github.com/openthos/appstore-ota-analysis)|app|[8月计划与人员安排](https://github.com/openthos/appstore-ota-analysis/blob/master/doc/summary/appstore-ota_on_july.md)| 40% |2+1
 [Notification](https://github.com/openthos/systemui-analysis)|app|[8月计划与人员安排](https://github.com/openthos/systemui-analysis/blob/master/doc/summary/notification_on_july.md)| 40% |2+1
 [recovery](https://github.com/openthos/recovery-win-system)|app|[8月计划与人员安排](https://github.com/openthos/recovery-win-system/blob/master/doc/winrecovery_on_july.md)|95%|2+1
