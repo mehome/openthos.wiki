@@ -20,7 +20,7 @@
 
 **开始(Get start)**
 * 新手入门
- + [[OTO开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
+ + [[在实验室中的OTO本地开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
 * 参与openthos
  + [[参与步骤|joinus]]
  + [[新挑战|new_task]]
