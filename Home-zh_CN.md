@@ -25,9 +25,7 @@
 * 参与openthos
  + [[参与步骤|joinus]]
  + [[新挑战|new_task]]
-* 开发指导--android-x86相关
- + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
- + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
+
 
 * 开发者(Developers)
  + [[开发者列表|developer list]]
