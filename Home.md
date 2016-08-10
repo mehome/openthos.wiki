@@ -12,9 +12,6 @@ OTO(OPENTHOS) wiki list
 ### Download Build Run
 
 * **[[Requirements]]**
-
-#### OTO(OPENTHOS)
-
 * **[[Download, Build, Run OPENTHOS|Download_Build_Run_OTO]]**
 
 ###Sub Projects
