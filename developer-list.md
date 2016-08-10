@@ -1,3 +1,20 @@
+#  developer list (2016.08 Plan)
+##　Current Sub-Projs and Developers (20160801-20160831)
+- printer:　Yongren Cao
+- multiwin: Gang Chen
+- EFIbootloader/BOTO: Wei Chen
+- multidisplay: Jianxin Wang
+- setting: Bing Li, Lifeng Wang,Yongren Cao
+- Systemui:　Peng Dong, Ning Lu
+- OTA: Peng Yu, Yu Chen, Wei Chen
+- notification: Chang Liu
+- firstboot-config: Bing Li
+- Desktop/Launcher: Zhixu Wang
+- testing: Mingming Liu, Qiangsheng Zhou
+- kernel: Yu Chen
+- develop-maintain: Yu Chen
+- SQA: Lanjuan Yang
+
 #  developer list (2016.07 Plan)
 
 | Name  | Github Id  |  July Plan|
