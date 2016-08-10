@@ -3,7 +3,7 @@ OTO(OPENTHOS) wiki list
 [[Chinese Wiki Page|Home-zh_CN]].
 
 ###Overview
-**Run&Play our home-brew desktop OS wihch can run android apps+linux apps=openthos**
+**OPENTHOS == our home-brew desktop OS wihch can run android apps+linux apps**
 
 ### Getting start
 
