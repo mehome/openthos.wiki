@@ -7,4 +7,4 @@ ISO addr: http://pan.baidu.com/s/1kVauJ5t
 PassWord: y48g
  ```
 
-Then you can watch [[Installation guide|Installation-and-Running--OpenThOs-img]] to run our images in your PC.
+Then you can watch [[Installation Guide|Installation-and-Running--OpenThOs-img]] to run our images in your PC.
