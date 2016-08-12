@@ -8,17 +8,16 @@
     mkdir WORK_DIR
     cd WORK_DIR
     repo init -u https://github.com/openthos/OTO.git -b $branch
-    eg: repo init -u https://github.com/openthos/OTO.git -b multiwindow
+    eg: repo init -u https://github.com/openthos/OTO.git -b multiwin-english
     repo sync
 
-
+We have created different branches based on lollipop-x86 (required openjdk7),
 Where $branch is any branch name described in the list below.  
 
-We have created different branches based on lollipop-x86 (required openjdk7):
+    lollipop-x86     : base version from android-x86
+    multiwin-english : multiwindows english version
+    multiwindow      : multiwindows chinese version
 
-    lollipop-x86
-    multiwindow
-    singlewindow
 
 # Building openthos
 
