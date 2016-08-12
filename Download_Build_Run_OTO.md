@@ -1,4 +1,4 @@
-# Downloading the OpenThOS Source
+# Downloading the OPENTHOS Source
 
 
     git clone https://github.com/openthos/OTO.git 
