@@ -25,7 +25,7 @@ Where $branch is any branch name described in the list below.
     source build/envsetup.sh
     lunch $target_build
     eg: lunch android_x86_64-eng
-    make iso_img -j$ProcessorNum     //for BIOS
+    make iso_img -j$ProcessorNum     //for BIOS (legacy)
     make iso_img -j$ProcessorNum     //if you build first time, plase build it again
 OR
 
