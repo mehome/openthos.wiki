@@ -24,7 +24,7 @@
  + [[在实验室中的OTO本地开发快速入门|编译环境搭建指南(Establishing a Build Environment Guide)]]
 * 参与openthos
  + [[参与步骤|joinus]]
- + [[新挑战|new_task]]
+ + [[## 一些值得尝试实现的小想法|new_task]]
 
 
 * 开发者(Developers)
