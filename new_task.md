@@ -17,5 +17,8 @@
 - alt+tab当停止到带有多个实例的小窗口时，可以展开，对于正在运行的窗口，可以动态看到运行状态的动画效果（这个有难度）
 - 支持Linux版的android studio，实现本地桌面开发
 - 支持Linux版的WPS
+- 支持Linux版的看视频程序
+- 支持Linux版的firefox, chrome browser
 - 对于重要应用支持框选、右键等
 - 支持多显示器的扩展模式
+- 实现linux app和android app的数据交换,可以相互拷贝粘贴
