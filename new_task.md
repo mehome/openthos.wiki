@@ -1,76 +1,21 @@
-## 具体任务（项目）列表
+## 一些想法
+欢迎有兴趣的各位参与来开发,这是你实现的!
 
-### distributed scalable compiling/testing framework
-- 难度：低
-- owner:
-- 通过分布式环境等(ccache, distcc)加快android的编译过程
-
-### performance analysis tools for android system
-- 难度：低
-- owner:
-- 分析android的性能
-
-### debug tools for android system
-- 难度：低
-- owner:
-- 基于qemu-kvm调试android系统
-
-### SSL/SM1/2/3/4 support in android/linux kernel
-- 难度：中
-- owner: 
-- 基于 https://github.com/guanzhi/GmSSL 把GmSSL用于openthos中，代替目前android和linux kernel的SSL相关的库.
-
-### enhanced authority management for android
-- 难度：中
-- owner: quillon
-- 扩展xposed框架，支持基于虚拟权限管理的新型android权限管理机制
-
-### enhanced trusted-chain for android
-- 难度：中
-- owner:fengjinyang
-- 让openthos实现可信计算，第一步是支持对存储数据完整性的检查
-
-### Linux Kernel autotesting framework
-- 难度：中
-- owner:dc3671
-- 根据每次kernel的git commit,自动测试linux kernel是否正常（crash/perf down）
-
-### openthos autotesting framework
-- 难度：中
-- owner:
-- 根据每次openthos的git commit,自动测试openthos是否正常（crash/perf down）
-
-### AMD GPU　support for android
-- 难度：中
-- owner:
-- 让openthos支持amd独显
-
-### android support for ARM-64-based desktop/server computer
-- 难度：高
-- owner:
-- 让openthos支持arm-64
-
-### android support for MIPS-64(loongson)-based desktop/server computer
-- 难度：高
-- owner:
-- 让openthos支持mips-64
-
-### Data mining for running states for android system
-- 难度：中
-- owner:
-- 分析android的运行状态，看其是否有crash/bug/perf down等
-
-### Data mining for running states for linux kernel
-- 难度：中
-- owner:
-- 分析linux kernel的运行状态，看其是否有crash/bug/perf down等
-
-### opensource person/project/community analysis
-- 难度：中
-- owner: hanhy
-- 分析aosp,android-x86,openthos的软件工程特征
-
-### multi-windows support for openthos
-- 难度：中
-- owner:
-- 让openthos（based on android-x86 marshmallow）支持多窗口
+- 程序最大化后，标题栏自动隐藏，鼠标到达顶部时自动显示（准备本月底前完成）
+- 状态栏可以自动隐藏（准备本月底前完成）
+- 支持调整分辨率,用户可自行调整（准备本月底前完成）
+- 支持android-6.0 (multiwin已经有雏形了)
+- 实现全屏模式, 尤其是对于视频类的应用，很多时候都需要全屏模式显示
+- 支持屏保，以及相关的动画和图片
+- 支持换屏幕背景，而且支持幻灯片式的背景（每个特定时间换图片）
+- 复制粘贴的手感要同桌面的一致，不能依旧是手机的触摸模式
+- 支持通用的复制粘贴（不仅只是文字，也包括各类对象的复制粘贴） -- 这个有难度
+- 支持各类快捷键，用户还可以进行定制
+- 各个应用除了能相应鼠标外，也能响应键盘（包括回车按下，tab/shift+tab跳控件等）
+- 用户可以挑选自己的themes，themes可动态切换（窗口标题、按钮、框，状态栏、开始菜单等的显示特色）
+- 支持一个应用可以打开多个实例（至少是某些应用，例如terminal类）
+- alt+tab当停止到带有多个实例的小窗口时，可以展开，对于正在运行的窗口，可以动态看到运行状态的动画效果（这个有难度）
+- 支持Linux版的android studio，实现本地桌面开发
+- 支持Linux版的WPS
+- 对于重要应用支持框选、右键等
+- 支持多显示器的扩展模式
