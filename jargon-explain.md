@@ -18,6 +18,8 @@
 - WindowSession: (IWindowSession.aidl) System private per-application interface to the window manager：也就是说每个App进程都会和WMS建立一个IWindowSession会话。这个会话被App进程用于和WMS通信。
 - Window: (IWindow.aidl) API back to a client window that the Window Manager uses to informit of interesting things happening：这句话的大意是IWindow是WMS用来做事件通知的。每当发生按键、触屏等事件时，WMS就会把这些事告诉某个IWindow。可以把IWindow想象成一个回调函数。WMS所在的SystemServer进程接收到按键事件。一个按键事件被分发的大致的流程: (1) WMS找到UI位于屏幕顶端的进程所对应的IWindow对象，这是一个Bp端对象。(2) 调用这个IWindow对象的dispatchKey。(3)IWindow对象的Bn端位于ViewRoot中，ViewRoot再根据内部View的位置信息找到真正处理这个事件的View，最后调用dispatchKey函数完成按键的处理。
 - ViewRootImpl: 负责管理视图树和与WMS交互，与WMS交互是通过WindowSession。而且ViewRootImpl也负责UI界面的布局与渲染，负责把一些事件分发至Activity，以便Activity可以截获事件。大多数情况下，它管理Activity顶层视图DecorView，它相当于MVC模型中的Controller。
+- WindowManagerGlobal: 是单例模式，所以在一个App里面只会有一个WindowManagerGlobal实例。在WindowManagerGlobal里面维护了三个集合，分别存放添加进来的View（实际上就是DecorView），布局参数params，和刚刚实例化的ViewRootImpl对象. 其实，WindowManagerGlobal是和WindowManagerService(即WMS)通信的。
+-WMS和app的接口：双方都有了对方的接口，WMS中的Session注册到WindowManagerGlobal的成员WindowSession中，ViewRootImpl::W注册到WindowState中的成员mClient中。前者是为了App改变View结构时请求WMS为其更新布局。后者代表了App端的一个添加到WMS中的View，每一个像这样通过WindowManager接口中addView()添加的窗口都有一个对应的ViewRootImpl，也有一个相应的ViewRootImpl::W。它可以理解为是ViewRootImpl中暴露给WMS的接口，这样WMS可以通过这个接口和App端通信。
 
 
 
