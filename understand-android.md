@@ -34,9 +34,7 @@
  * [[Android 之 Window、WindowManager 与窗口管理|http://blog.csdn.net/xieqibao/article/details/6567814]]
  * [[深入理解控件（ViewRoot）系统|http://blog.csdn.net/innost/article/details/47660471]]
  * [[Android 4.4(KitKat)窗口管理子系统 - 体系框架|http://blog.csdn.net/jinzhuojun/article/details/37737439]]
- * [[|]]
- * [[|]]
- * [[|]]
+
 ## InputManagerService(IMS)
  * [[深入理解Android输入系统|http://blog.csdn.net/innost/article/details/47660387]]
  * [[图解Android - Android GUI 系统 (5) - Android的Event Input System|http://www.cnblogs.com/samchen2009/p/3368158.html]]
