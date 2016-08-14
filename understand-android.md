@@ -19,7 +19,6 @@
  * [[框架层理解Activity生命周期(APP启动过程)|http://laokaddk.blog.51cto.com/368606/1206840]]
  * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
  * [[ActivityManagerService分析一：AMS的启动|http://www.xuebuyuan.com/2172927.html]]
- * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
  * [[Activity启动过程全解析|http://blog.csdn.net/zhaokaiqiang1992/article/details/49428287]]
  * [[Activity界面显示全解析|http://blog.csdn.net/zhaokaiqiang1992/article/details/49681321]]
  * [[Android四大组件之Activity|http://duanqz.github.io/2016-01-19-Activity-Guideline]]
@@ -30,12 +29,18 @@
 
 ## WindowManagerService(WMS)
  * [[深入理解WindowManagerService|http://blog.csdn.net/innost/article/details/47660193]]
-
+ * [[图解Android - Android GUI 系统 (1) - 概论|http://www.cnblogs.com/samchen2009/p/3364327.html]]
+ * [[图解Android - Android GUI 系统 (2) - 窗口管理 (View, Canvas, Window Manager)|http://www.cnblogs.com/samchen2009/p/3367496.html]]
+ * [[Android 之 Window、WindowManager 与窗口管理|http://blog.csdn.net/xieqibao/article/details/6567814]]
+ * [[深入理解控件（ViewRoot）系统|http://blog.csdn.net/innost/article/details/47660471]]
+ * [[Android 4.4(KitKat)窗口管理子系统 - 体系框架|http://blog.csdn.net/jinzhuojun/article/details/37737439]]
+ * [[|]]
+ * [[|]]
+ * [[|]]
 ## InputManagerService(IMS)
  * [[深入理解Android输入系统|http://blog.csdn.net/innost/article/details/47660387]]
+ * [[图解Android - Android GUI 系统 (5) - Android的Event Input System|http://www.cnblogs.com/samchen2009/p/3368158.html]]
 
-## viewroot
- *[[深入理解控件（ViewRoot）系统|http://blog.csdn.net/innost/article/details/47660471]]
 
 ## SystemUI
  * [[深入理解SystemUI|http://blog.csdn.net/innost/article/details/47660591]]
