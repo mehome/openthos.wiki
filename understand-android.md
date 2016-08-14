@@ -22,6 +22,11 @@
  * [[Android应用程序窗口设计框架介绍|http://blog.csdn.net/yangwen123/article/details/35987609]]
  * [[Activity启动过程全解析|http://blog.csdn.net/zhaokaiqiang1992/article/details/49428287]]
  * [[Activity界面显示全解析|http://blog.csdn.net/zhaokaiqiang1992/article/details/49681321]]
+ * [[Android四大组件之Activity|http://duanqz.github.io/2016-01-19-Activity-Guideline]]
+ * [[Android四大组件之Activity--启动模式|http://duanqz.github.io/2016-01-21-Activity-LaunchMode]]
+ * [[Android四大组件之Activity--管理方式|http://duanqz.github.io/2016-02-01-Activity-Maintenance]]
+ * [[Android四大组件之Activity--应用进程与系统进程的通信|http://duanqz.github.io/2016-01-29-Activity-IPC]]
+ * [[Android四大组件之Activity--ActivityManagerService的启动过程|http://duanqz.github.io/2016-07-15-AMS-LaunchProcess]]
 
 ## WindowManagerService(WMS)
  * [[深入理解WindowManagerService|http://blog.csdn.net/innost/article/details/47660193]]
