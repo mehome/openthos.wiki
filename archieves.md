@@ -48,7 +48,7 @@ PassWord: y48g
 * 理解android
  + [[理解android系统|understand-android]]
  + [[理解android-x86系统|understand-android-x86]]
-* 开发指导--android-x86相关
+* 开发指导
  + [[android x86 源码获取]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
  + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
@@ -59,6 +59,7 @@ PassWord: y48g
  + [[android-x86 logcat info|get dmesg logcat info android x86]]
  + [[android-x86 分析|understand-android-x86]]
  + [[kernel panic分析|understand-kernel-panic]]
+ + [[android平台打印函数调用栈的方法|http://blog.csdn.net/hp0773/article/details/11567105]]
  
 **[[Troubleshooting]]**
 
