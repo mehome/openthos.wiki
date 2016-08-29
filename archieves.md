@@ -49,17 +49,12 @@ PassWord: y48g
  + [[理解android系统|understand-android]]
  + [[理解android-x86系统|understand-android-x86]]
 * 开发指导
- + [[android x86 源码获取]]
- + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
- + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
- + [[android x86-6.0编译/安装|android-x86-6.0-build-iso]]
- + [[android x86-5.1 ISO生成原理|android x86_iso_img_make]]
- + [[android x86-5.1定制|android x86 iso custom]]
- + [[android-x86-5.1-cts测试|cts测试]]
- + [[android-x86 logcat info|get dmesg logcat info android x86]]
- + [[android-x86 分析|understand-android-x86]]
+
  + [[kernel panic分析|understand-kernel-panic]]
  + [[android平台打印函数调用栈的方法|http://blog.csdn.net/hp0773/article/details/11567105]]
+ + [[Android 系统稳定性 - ANR（一）|http://rayleeya.iteye.com/blog/1955652]]
+ + [[Android 系统稳定性 - ANR（二）|http://rayleeya.iteye.com/blog/1955657]]
+ + [[Android 系统稳定性 - ANR（三）|http://rayleeya.iteye.com/blog/1956056]]
  
 **[[Troubleshooting]]**
 
