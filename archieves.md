@@ -52,6 +52,7 @@ PassWord: y48g
 
  + [[kernel panic分析|understand-kernel-panic]]
  + [[android平台打印函数调用栈的方法|http://blog.csdn.net/hp0773/article/details/11567105]]
+ + [[Android ANR原理分析|http://gityuan.com/2016/07/02/android-anr/]]
  + [[Android 系统稳定性 - ANR（一）|http://rayleeya.iteye.com/blog/1955652]]
  + [[Android 系统稳定性 - ANR（二）|http://rayleeya.iteye.com/blog/1955657]]
  + [[Android 系统稳定性 - ANR（三）|http://rayleeya.iteye.com/blog/1956056]]
