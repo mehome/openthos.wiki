@@ -6,7 +6,6 @@
  - [[gpu/fb启动分析|gpu-fb-startup-analysis]]
  - [[drm/kms/drm_gralloc/drm_hwcomposer分析|drm-ksm-related-analysis]]
  - [[mesa分析|mesa-analysis]]
-
  + [[android x86 源码获取]]
  + [[android x86-4.4编译/安装|android-x86-4.4-build-iso]]
  + [[android x86-5.1编译/安装|android-x86-5.1-build-iso]]
