@@ -36,4 +36,4 @@
 * 修复缺陷(bugfix)
  + [最新bug列表](https://dev.openthos.org/zentao/zentao/bug-browse-1.html)
 
-**[[各种OTO开发相关信息|archieves]]**
+**[[各种Android/Android-x86/OTO开发相关信息和学习资料|archieves]]**
