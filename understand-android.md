@@ -55,3 +55,8 @@
 
 ## Power-Energy
  * [[Android电源管理-休眠简要分析|http://www.cnblogs.com/tangdoudou/p/3807936.html]]
+ * [[Android睡眠唤醒机制--系统架构|http://blog.csdn.net/myarrow/article/details/8137952]]
+ * [[Android睡眠唤醒机制--Kernel态|http://blog.csdn.net/myarrow/article/details/8136691]]
+ * [[Android (Linux) Suspend流程|http://blog.csdn.net/MyArrow/article/details/8837756]]
+ * [[Android睡眠唤醒机制--HAL-->Kernel|http://blog.csdn.net/MyArrow/article/details/8137566]]
+ * [[Android驱动开发之earlysuspend睡眠模式--实现代码|http://blog.csdn.net/myarrow/article/details/8136018]]
