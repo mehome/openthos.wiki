@@ -52,3 +52,6 @@
 
 ## network
  * [[判断网络连接状态并自动界面跳转|http://blog.csdn.net/zhaokaiqiang1992/article/details/19412119]]
+
+## Power-Energy
+ * [[Android电源管理-休眠简要分析|http://www.cnblogs.com/tangdoudou/p/3807936.html]]
