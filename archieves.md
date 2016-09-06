@@ -26,6 +26,7 @@ PassWord: y48g
  + [支持的应用列表](https://github.com/openthos/app-testing-results/blob/master/%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95%E5%88%97%E8%A1%A8.md)
 * 进度(Progress)
  - [[20160830前的进展列表|oto-monthly-plan-201608]]
+ + [[20160730前的进展列表|progress-before-20160730]]
  + [[20160630前的进展列表|progress-before-20160630]]
  + [[20160531前的进展列表|progress-before-20160531]]
  + [[20160423前的进展列表|progress-before-20160423]]
