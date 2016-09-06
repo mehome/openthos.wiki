@@ -1,4 +1,6 @@
 ## oto monthly plan 201609
+- 主要任务：　Fix Bugs.
+
   任务  | 分类 | 现状及计划 | 备注 |其他 |
 ------------- | ------------- |------------- |------------- |-------------
 [multiwin](https://github.com/openthos/multiwin-analysis)|sys|[9月计划与人员安排] (https://github.com/openthos/multiwin-analysis/blob/master/status-20160731.md)|80% | 3+1
