@@ -62,8 +62,10 @@
  * [[Android驱动开发之earlysuspend睡眠模式--实现代码|http://blog.csdn.net/myarrow/article/details/8136018]]
 
 ## performance
- * [[|]]
- * [[|]]
- * [[|]]
- * [[|]]
- * [[|]]
+ * [[Android 系统稳定性 - ANR（一）|http://rayleeya.iteye.com/blog/1955652]]
+ * [[Android 系统稳定性 - ANR（二）|http://rayleeya.iteye.com/blog/1955657]]
+ * [[Android 系统稳定性 - ANR（三）|http://rayleeya.iteye.com/blog/1956056]]
+ * [[Android 系统稳定性 - OOM（一）|http://rayleeya.iteye.com/blog/1956059]]
+ * [[Android 系统稳定性 - OOM（二）|http://rayleeya.iteye.com/blog/1956638]]
+ * [[Android 性能优化（一）|http://rayleeya.iteye.com/blog/1961005]]
+ * [[Android最佳实践之响应灵敏性|http://rayleeya.iteye.com/blog/940086]]
