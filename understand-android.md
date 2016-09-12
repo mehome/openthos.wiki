@@ -60,3 +60,10 @@
  * [[Android (Linux) Suspend流程|http://blog.csdn.net/MyArrow/article/details/8837756]]
  * [[Android睡眠唤醒机制--HAL-->Kernel|http://blog.csdn.net/MyArrow/article/details/8137566]]
  * [[Android驱动开发之earlysuspend睡眠模式--实现代码|http://blog.csdn.net/myarrow/article/details/8136018]]
+
+## performance
+ * [[|]]
+ * [[|]]
+ * [[|]]
+ * [[|]]
+ * [[|]]
