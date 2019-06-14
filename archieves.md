@@ -6,8 +6,8 @@
 现在就可以下载一个安装镜像试试！
 
  ```
-ISO addr: http://pan.baidu.com/s/1kVauJ5t 
-PassWord: y48g
+IMG addr: https://pan.baidu.com/s/1GkRzp3hROcPC6CxnRCbYXw
+PassWord: unx6
  ```
 
 * [[小目标|openthos-smallgoal]]
